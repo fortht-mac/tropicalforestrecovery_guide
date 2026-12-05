@@ -12,7 +12,7 @@ for the course
 
 Below, find an introductory summary of the project and learn how to
 navigate this repository *([jump to
-section](https://github.com/fortht-mac/tropicalforestrecovery-guide#navigating-this-guide))*.
+section](https://github.com/fortht-mac/tropicalforestrecovery_guide#navigating-this-guide))*.
 
 ------------------------------------------------------------------------
 

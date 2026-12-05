@@ -6,7 +6,7 @@ output: github_document
 
 Welcome! This is a methodological guide for studying tropical forest recovery through remote sensing. This is part of an M.Sc. thesis project affiliated with McMaster University's School of Earth, Environment and Society. This repository and guide were created as the final deliverable for the course [GEO-712](https://github.com/paezha/Reproducible-Research-Workflow).
 
-Below, find an introductory summary of the project and learn how to navigate this repository _([jump to section](https://github.com/fortht-mac/tropicalforestrecovery-guide#navigating-this-guide))_.
+Below, find an introductory summary of the project and learn how to navigate this repository _([jump to section](https://github.com/fortht-mac/tropicalforestrecovery_guide#navigating-this-guide))_.
 
 
 ***
