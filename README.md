@@ -36,8 +36,8 @@ This project leverages remote sensing to assess how biomass recovers
 across worldwide tropical forests. We integrate the best available
 biomass data, from 3D satellite laser scanning, in tandem with several
 cutting-edge forest maps that monitor disturbance from historical
-satellite records. Synthesizing these data, we can model the
-relationship between biomass and forest age.
+satellite records. Synthesizing these data, we can **model the
+relationship between biomass and forest age.**
 
 ##### Objectives
 
@@ -84,34 +84,54 @@ order, then proceed out to the next larger folder.
 #### Repository Structure
 
 ``` bash
-tropicalforestrecovery-guide
-├── .gitignore
-├── 01_documentation
-|   └── 01_workflow.Rmd
-|   └── 02_datasets.Rmd
-├── 02_scripts
-|   └── 01_gee_acquire_biomass
-|   └── 02_gee_acquire_height
-|   └── 03_colab_process_results
-├── 03_outputs
-|   └── figures
-|   └── tables
-├── 04_notes
-|   └── repositorysetup.Rmd
-├── README.md
-├── README.Rmd
+# tropicalforestrecovery_guide
+#  ├── .gitignore
+#  ├── 01_Documentation
+#  |   └── 01_Workflow.Rmd
+#  |   └── 02_Datasets.Rmd
+#  ├── 02_Scripts
+#  |   └── 01_GEE_AcquireBiomass.Rmd
+#  |   └── 02_GEE_AcquireHeight.Rmd
+#  |   └── 03_Colab_ProcessResults.Rmd
+#  |   └── RawScriptText
+#  |       └── 01_GEE_AcquireBiomass.txt
+#  |       └── 02_GEE_AcquireBiomass.txt
+#  |       └── 03_Colab_ProcessResults.txt
+#  ├── 03_OutputSamples
+#  |   └── Figures
+#  |   └── Tables
+#  ├── Notes
+#  |   └── RepositorySetup.Rmd
+#  ├── README.md
+#  ├── README.Rmd
 ```
 
 #### Roadmap
 
-README
+README $\rightarrow$
+
+01_Documentation $\rightarrow$ 01_Workflow.Rmd $\rightarrow$
+02_Datasets.Rmd $\rightarrow$
+
+02_Scripts $\rightarrow$ 01_GEE_AcquireBiomass.Rmd $\rightarrow$
+02_GEE_AcquireHeight.Rmd $\rightarrow$ 03_Colab_ProcessResults.Rmd
+$\rightarrow$ *RawScriptText and its contents may be explored if
+needed.* $\rightarrow$
+
+03_Outputs $\rightarrow$ *Explore the Figures and Tables folders as
+desired.*
+
+*The Notes folder and its contents (present for context and
+transparency) may also be explored as desired.*
 
 ### The Outcome
 
 By following all the steps, you will produce report-worthy **statistical
 tables and graphical figures describing the relationship between forest
-age and growth, across all pan-tropical forests.** You can frame growth
-as biomass or as height and compare multiple data sources’ outputs for
-either metric. You can also generate results across different scales:
-ecoregion scale, continent and ecological zone, and global ecological
-zone.
+age and growth, across all pan-tropical forests.** The parameters you
+show can be customized:
+
+- You can frame growth as biomass or as height.
+- You can compare multiple data sources’ outputs for either metric.
+- You can generate results across different scales: ecoregions, global
+  ecological zones, or ecological distinguished by continent.
