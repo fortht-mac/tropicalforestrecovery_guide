@@ -1,7 +1,7 @@
 Tropical Forest Recovery: A Methodological Guide
 ================
-Tessa Forth ([Remote Sensing Laboratory of McMaster
-University](https://remotesensing-mcmaster.org/))
+Tessa Forth ([Remote Sensing Laboratory of
+McMaster](https://remotesensing-mcmaster.org/))
 
 Welcome! This is a methodological guide for studying tropical forest
 recovery through remote sensing. This is part of an M.Sc. thesis project
@@ -71,33 +71,40 @@ study’s methods, as of Fall 2026. It starts with data acquisition, leads
 to data filtering and post-processing, and ends with preliminary
 visualization.
 
-### Repository Structure
+### Getting Started
+
+The first step is to read through this README to learn about the project
+and how to navigate this guide. So, you’re in the right place to start!
+
+Moving forward, this repository is designed for you to open folders and
+files in the order of how they are numbered. You should open each folder
+in sequence, then explore internal files and sub-folders in their own
+order, then proceed out to the next larger folder.
+
+#### Repository Structure
 
 ``` bash
 tropicalforestrecovery-guide
 ├── .gitignore
-├── .Rhistory
-├── documentation
-├── scripts
-|   └── about.Rmd
-|   └── accesslinks.Rmd 
-|   └── rawscripts
-|       └── 01-gee_acquire_biomass.txt
-|       └── 02-gee_acquire_height.txt
-|       └── 03-colab_process_results.txt
-├── x-notes
-|   └── notes-repositorysetup.Rmd
+├── 01_documentation
+|   └── 01_workflow.Rmd
+|   └── 02_datasets.Rmd
+├── 02_scripts
+|   └── 01_gee_acquire_biomass
+|   └── 02_gee_acquire_height
+|   └── 03_colab_process_results
+├── 03_outputs
+|   └── figures
+|   └── tables
+├── 04_notes
+|   └── repositorysetup.Rmd
 ├── README.md
 ├── README.Rmd
-  ├──
-   ├── 
 ```
 
-### How to Start/Follow
+#### Roadmap
 
-1.  Read through the README to learn about the project and how to
-    navigate this guide (Congrats - you’ve already done this step!)
-2.  
+README
 
 ### The Outcome
 
