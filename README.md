@@ -85,7 +85,6 @@ order, then proceed out to the next larger folder.
 
 ``` bash
 # tropicalforestrecovery_guide
-#  ├── .gitignore
 #  ├── 01_Documentation
 #  |   └── 01_Workflow.md
 #  |   └── 02_Datasets.md
@@ -102,7 +101,9 @@ order, then proceed out to the next larger folder.
 #  |   └── Tables
 #  ├── Notes
 #  |   └── RepositorySetup.md
+#  ├── .gitignore
 #  ├── README.md
+#  ├── tropicalforestrecovery_guide.Rproj
 ```
 
 #### Roadmap
