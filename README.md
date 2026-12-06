@@ -1,5 +1,5 @@
-Tropical Forest Recovery: A Methodological Guide
-================
+# Tropical Forest Recovery: A Methodological Guide
+
 Tessa Forth ([Remote Sensing Laboratory of
 McMaster](https://remotesensing-mcmaster.org/))
 
@@ -87,12 +87,12 @@ order, then proceed out to the next larger folder.
 # tropicalforestrecovery_guide
 #  ├── .gitignore
 #  ├── 01_Documentation
-#  |   └── 01_Workflow.Rmd
-#  |   └── 02_Datasets.Rmd
+#  |   └── 01_Workflow.md
+#  |   └── 02_Datasets.md
 #  ├── 02_Scripts
-#  |   └── 01_GEE_AcquireBiomass.Rmd
-#  |   └── 02_GEE_AcquireHeight.Rmd
-#  |   └── 03_Colab_ProcessResults.Rmd
+#  |   └── 01_GEE_AcquireBiomass.md
+#  |   └── 02_GEE_AcquireHeight.md
+#  |   └── 03_Colab_ProcessResults.md
 #  |   └── RawScriptText
 #  |       └── 01_GEE_AcquireBiomass.txt
 #  |       └── 02_GEE_AcquireBiomass.txt
@@ -101,20 +101,19 @@ order, then proceed out to the next larger folder.
 #  |   └── Figures
 #  |   └── Tables
 #  ├── Notes
-#  |   └── RepositorySetup.Rmd
+#  |   └── RepositorySetup.md
 #  ├── README.md
-#  ├── README.Rmd
 ```
 
 #### Roadmap
 
 README $\rightarrow$
 
-01_Documentation $\rightarrow$ 01_Workflow.Rmd $\rightarrow$
-02_Datasets.Rmd $\rightarrow$
+01_Documentation $\rightarrow$ 01_Workflow.md $\rightarrow$
+02_Datasets.md $\rightarrow$
 
-02_Scripts $\rightarrow$ 01_GEE_AcquireBiomass.Rmd $\rightarrow$
-02_GEE_AcquireHeight.Rmd $\rightarrow$ 03_Colab_ProcessResults.Rmd
+02_Scripts $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
+02_GEE_AcquireHeight.md $\rightarrow$ 03_Colab_ProcessResults.md
 $\rightarrow$ *RawScriptText and its contents may be explored if
 needed.* $\rightarrow$
 
