@@ -1,8 +1,5 @@
-------------------------------------------------------------------------
-
-## output: html_document
-
-# Datasets
+Datasets
+================
 
 Below, find a list of all datasets used in the analysis, grouped by the
 study variable they pertain to. All are acquired through Google Earth
