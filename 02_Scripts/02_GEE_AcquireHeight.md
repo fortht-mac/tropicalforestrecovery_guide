@@ -13,7 +13,7 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
       - If you have not yet set up a GEE account/project, you may register [here](https://console.cloud.google.com/earth-engine/configuration).
 
 2.  Select an Ecoregion by its ID (see EcoregionReference.csv for a
-    complete list), by modifying the following line:
+    complete list), by modifying the following line in GEE:
 
 ```         
 // >>> CHOOSE ONE ECOREGION BY ITS ID NUMBER >>>
@@ -25,9 +25,9 @@ var ECO_ID = 1; // Update for each new ecoregion (no leading zeroes)
 4.  Click to open the **Tasks** tab on the right. You will see that two
     tasks are pending:
 
-- EXP\_\_\_Ecoregion_XXX_Height_Pri: All point data (height and
+  - EXP\_\_\_Ecoregion_XXX_Height_Pri: All point data (height and
   context) within Primary Forest pixels
-- EXP\_\_\_Ecoregion_XXX_Height_TMF: All point data (height, age, and
+  - EXP\_\_\_Ecoregion_XXX_Height_TMF: All point data (height, age, and
   context) within Tropical Moist Forest Regrowth pixels
 
 5.  Click **Run All** to begin processing both data tables. This can
@@ -842,17 +842,17 @@ var gedi_footprints_foranalysis_tmf = ee.FeatureCollection(gedi_footprints_cumul
 /// Primary Forests: Benchmark
 Export.table.toDrive({
   collection: gedi_footprints_foranalysis_pri,
-  description: 'EXP___Ecoregion_'+ECO_ID+'_Height_Pri_V3',
+  description: 'EXP___Ecoregion_'+ECO_ID+'_Height_Pri',
   folder: 'Exports_Height',
-  fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_Pri_V3',
+  fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_Pri',
   fileFormat: 'CSV'
 });
 /// TMF: Years-Of-Regrowth
 Export.table.toDrive({
   collection: gedi_footprints_foranalysis_tmf,
-  description: 'EXP___Ecoregion_'+ECO_ID+'_Height_TMF_V3',
+  description: 'EXP___Ecoregion_'+ECO_ID+'_Height_TMF',
   folder: 'Exports_Height',
-  fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_TMF_V3',
+  fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_TMF',
   fileFormat: 'CSV'
 });
 ```

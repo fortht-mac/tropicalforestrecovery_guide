@@ -13,7 +13,7 @@ In this step, you will export a table of Aboveground Biomass, Years-Of-Regrowth,
       - If you have not yet set up a GEE account/project, you may register [here](https://console.cloud.google.com/earth-engine/configuration).
 
 2.  Select an Ecoregion by its ID (see EcoregionReference.csv for a
-    complete list), by modifying the following line:
+    complete list), by modifying the following line in GEE:
 
 ```         
 // >>> CHOOSE ONE ECOREGION BY ITS ID NUMBER >>>
@@ -25,9 +25,9 @@ var ECO_ID = 1; // Update for each new ecoregion (no leading zeroes)
 4.  Click to open the **Tasks** tab on the right. You will see that two
     tasks are pending:
 
-- EXP\_\_\_Ecoregion_XXX_Biomass_Pri: All point data (biomass and
+  - EXP\_\_\_Ecoregion_XXX_Biomass_Pri: All point data (biomass and
   context) within Primary Forest pixels
-- EXP\_\_\_Ecoregion_XXX_Biomass_TMF: All point data (biomass, age, and
+  - EXP\_\_\_Ecoregion_XXX_Biomass_TMF: All point data (biomass, age, and
   context) within Tropical Moist Forest Regrowth pixels
 
 5.  Click **Run All** to begin processing both data tables. This can
