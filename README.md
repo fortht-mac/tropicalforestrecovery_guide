@@ -79,8 +79,8 @@ and how to navigate this guide. So, you’re in the right place to start!
 Moving forward, this repository is designed for you to open folders and
 files in the order of how they are numbered. You should open each folder
 in sequence, then explore internal files and sub-folders in their own
-order, then proceed out to the next larger folder. Anything not numbered can be
-explored as needed, in any order.
+order, then proceed out to the next larger folder. Anything not numbered
+can be explored as needed, in any order.
 
 #### Repository Structure
 
@@ -97,10 +97,6 @@ explored as needed, in any order.
 #  |   └── 01_GEE_AcquireBiomass.md
 #  |   └── 02_GEE_AcquireHeight.md
 #  |   └── 03_Colab_ProcessResults.md
-#  |   └── RawScriptText
-#  |       └── 01_GEE_AcquireBiomass.txt
-#  |       └── 02_GEE_AcquireBiomass.txt
-#  |       └── 03_Colab_ProcessResults.txt
 #  ├── 03_OutputSamples
 #  |   └── Figures
 #  |   └── Tables
@@ -113,17 +109,19 @@ explored as needed, in any order.
 
 #### Roadmap
 
-README $\rightarrow$
+Below are all the required elements for following through this guide:
 
-01_Documentation $\rightarrow$ 01_Workflow.md $\rightarrow$
-02_Datasets.md $\rightarrow$ 03_ScriptConventions.md $\rightarrow$
-
-02_Scripts $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
-02_GEE_AcquireHeight.md $\rightarrow$ 03_Colab_ProcessResults.md
-$\rightarrow$
-
-03_OutputSamples $\rightarrow$ *Explore the Figures and Tables folders
-as desired.*
+- README.md $\rightarrow$
+- **01_Documentation:** Get familiar with the workflow, datasets, and how to
+  navigate the scripts.
+  - $\rightarrow$ 01_Workflow.md $\rightarrow$ 02_Datasets.md
+    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$
+- **02_Scripts:** Read and run data acquisition scripts in Google Earth
+  Engine (GEE) and a results processing script in Google Colab.
+  - $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
+    02_GEE_AcquireHeight.md $\rightarrow$ 03_Colab_ProcessResults.md
+    $\rightarrow$
+- **03_OutputSamples:** Explore example figures and tables as desired.
 
 ### The Outcome
 
@@ -132,7 +130,7 @@ tables and graphical figures describing the relationship between forest
 age and growth, across all pan-tropical forests.** The parameters you
 show can be customized:
 
-- You can frame growth as biomass or as height.
+- You can frame growth as Biomass or as Height.
 - You can compare multiple data sources’ outputs for either metric.
-- You can generate results across different scales: ecoregions, global
-  ecological zones, or ecological distinguished by continent.
+- You can generate results across different scales: Ecoregions, Global
+  Ecological Zones, or Ecological Zones distinguished by Continent.
