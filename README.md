@@ -118,7 +118,7 @@ README $\rightarrow$
 $\rightarrow$ *RawScriptText and its contents may be explored if
 needed.* $\rightarrow$
 
-03_Outputs $\rightarrow$ *Explore the Figures and Tables folders as
+03_OutputSamples $\rightarrow$ *Explore the Figures and Tables folders as
 desired.*
 
 *The Notes folder and its contents (present for context and
