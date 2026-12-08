@@ -100,6 +100,9 @@ can be explored as needed, in any order.
 #  ├── 03_OutputSamples
 #  |   └── Figures
 #  |   └── Tables
+#  ├── AccompanyingFiles
+#  |   └── SpatialUnits.csv
+#  |   └── SpatialUnits.zip
 #  ├── Notes
 #  |   └── RepositorySetup.md
 #  ├── .gitignore
