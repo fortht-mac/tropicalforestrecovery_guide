@@ -101,8 +101,8 @@ can be explored as needed, in any order.
 #  |   └── Figures
 #  |   └── Tables
 #  ├── AccompanyingFiles
-#  |   └── SpatialUnits.csv
-#  |   └── SpatialUnits.zip
+#  |   └── ScaleUnits.csv
+#  |   └── ScaleUnits.zip
 #  ├── Notes
 #  |   └── RepositorySetup.md
 #  ├── .gitignore

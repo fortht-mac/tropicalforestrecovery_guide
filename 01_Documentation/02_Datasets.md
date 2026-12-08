@@ -5,9 +5,9 @@ study variable they pertain to. All are acquired through Google Earth
 Engine (GEE), whether directly through its Data Catalog or by
 referencing a GEE asset made available by the source authors.
 
-## Spatial Units of Analysis
+## Scale Units of Analysis
 
-| Spatial Unit | Dataset | About | Usage |
+| Scale Unit | Dataset | About | Usage |
 |------------------|------------------|------------------|------------------|
 | Ecoregion | [RESOLVE Ecoregions and Biomes (2017)](https://www.arcgis.com/home/item.html?id=37ea320eebb647c6838c23f72abae5ef#overview) ([Dinerstein et al., 2017](https://doi.org/10.1093/biosci/bix014)) | Global terrestrial Ecoregions delineated by biodiversity and ecological function. | 291 Tropical Ecoregions were selected as the finest scale of analysis. Google Earth Engine processing was handled at the per-Ecoregion level. |
 | Ecological Zone | [FAO Global Ecological Zones (second edition)](https://data.apps.fao.org/catalog/dataset/2fb209d0-fd34-4e5e-a3d8-a13c241eb61b) ([FAO, 2012](https://www.fao.org/4/ap861e/ap861e00.pdf)) | Broad zones with homogeneous vegetation formations, similar physiognomy, and approximate alignment with Köppen-Trewartha climatic types. | Ecoregions were categorized by Ecological Zones to align with IPCC Tier 1 reporting standards ([Hunka et al., 2024](https://doi.org/10.1038/s41597-024-03930-9)). Zones were used for analyses at the scales: Global Ecological Zones, or Climate Zones by Continent. |

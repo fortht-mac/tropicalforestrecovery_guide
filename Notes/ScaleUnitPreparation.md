@@ -1,4 +1,4 @@
-# Notes on Preparing Data for the Spatial Units of Analysis
+# Notes on Preparing Data for the Scale Units of Analysis
 
 ## Datasets
 
