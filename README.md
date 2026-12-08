@@ -133,4 +133,4 @@ show can be customized:
 - You can frame growth as Biomass or as Height.
 - You can compare multiple data sources’ outputs for either metric.
 - You can generate results across different scales: Ecoregions, Global
-  Ecological Zones, or Ecological Zones distinguished by Continent.
+  Ecological Zones, Ecological Zones by Continent, Climate Zones, or Climate Zones by Continent.
