@@ -136,9 +136,9 @@ max([('Tropical, rainforest',!VALUE_1!),('Tropical, monsoon',!VALUE_2!),('Tropic
 ------------------------------------------------------------------------
 
 The complete resultant table is available as both a
-[shapefile](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/SpatialUnits.zip)
+[shapefile](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip)
 (with .shp and dependencies in a .zip folder) and an exported [.csv
-table](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/SpatialUnits.csv)
+table](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.csv)
 , both in the AccompanyingFiles folder in this repository.
 
 The shapefile was used in an ArcGIS Pro project for cartographic

@@ -16,7 +16,7 @@ referencing a GEE asset made available by the source authors.
 
 *For details on acquisition/preprocessing these datasets, see the Notes*
 $\rightarrow$
-[SpatialUnitPreparation.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/Notes/SpatialUnitPreparation.md)
+[ScaleUnitPreparation.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/Notes/ScaleUnitPreparation.md)
 *document.*
 
 ## Forest Classifications
