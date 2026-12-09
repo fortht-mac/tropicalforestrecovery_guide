@@ -6,28 +6,43 @@ In this step, you will export a table of Canopy Top Height,
 Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
 1.  Open [this code
-    link](https://code.earthengine.google.com/8cf0594af5f44fa5d68896b8709516be).
+    link](https://code.earthengine.google.com/df8795960919d024fc6dd1542f484164).
+
     - See the full code below if the link does not work ([jump to
-    section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md#full-code)).
-    - *** ASSET ACQUISITION!!!
-      - If you have not yet set up a GEE account/project, you may register [here](https://console.cloud.google.com/earth-engine/configuration).
+      section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md#full-code)).
+    - \*\*\* ASSET ACQUISITION!!!
+      - If you have not yet set up a GEE account/project, you may
+        register
+        [here](https://console.cloud.google.com/earth-engine/configuration).
 
-2.  Select an Ecoregion by its ID (see EcoregionReference.csv for a
-    complete list), by modifying the following line in GEE:
+2.  Modify the lines marked with "\>\>\>" at the top of the GEE script
+    to set key conditions:
 
-```         
-// >>> CHOOSE ONE ECOREGION BY ITS ID NUMBER >>>
-var ECO_ID = 1; // Update for each new ecoregion (no leading zeroes)
-```
+    - Set the export location in your Google Drive (if you have not made
+      a folder yet, it will create one anew)
+
+    ```         
+    // >>> Set the Google Drive folder for storing exports >>>
+    var EXPORTFOLDER = 'Exports_Height';       
+    ```
+
+    - Select the Ecoregion you will run this script for by its ID (see
+      [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
+      for a complete list)
+
+    ```         
+    // >>> Choose the Ecoregion to process >>>
+    var ECO_ID = 1; // Assign the Ecoregion's unique ID number (no leading zeroes), update to run for each new Ecoregion
+    ```
 
 3.  Click **Run** at the top right of the Code Editor.
 
 4.  Click to open the **Tasks** tab on the right. You will see that two
     tasks are pending:
 
-  - EXP\_\_\_Ecoregion_XXX_Height_Pri: All point data (height and
-  context) within Primary Forest pixels
-  - EXP\_\_\_Ecoregion_XXX_Height_TMF: All point data (height, age, and
+- EXP\_\_\_Ecoregion_XXX_Height_Pri: All point data (height and context)
+  within Primary Forest pixels
+- EXP\_\_\_Ecoregion_XXX_Height_TMF: All point data (height, age, and
   context) within Tropical Moist Forest Regrowth pixels
 
 5.  Click **Run All** to begin processing both data tables. This can
@@ -43,65 +58,70 @@ var ECO_ID = 1; // Update for each new ecoregion (no leading zeroes)
 You may wish to copy/paste the entire code text into GEE's JavaScript
 API (it will not run here).
 
-```
-// ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-    
-// Export a table of Canopy Top Height, Years-Of-Regrowth, & context data for one Ecoregion.
+```         
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+/*
+TROPICAL FOREST RECOVERY: HEIGHT BY ECOREGION
 
-// Values from quality-filtered 2020 GEDI footprint points, excluding any areas with Anthropogenic Influence or slopes over 20 degrees.
-// Exports for both within Primary Forests only, and within TMF Regrowth pixels that were continuously regrowing through 2020.
+Acquire ~2020 forest Height and Age point data (among other context) for one Ecoregion at a time.
+Export 2 CSV tables to drive: points within Primary Forests and points with forest Regrowth.
 
-// Data included:
-//
-// Spatial Unit ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
-// - RESOLVE Ecoregions (Dinerstein et al., 2017)
-//
-// Forest Classifications ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
-// Primary Forest Agreement overlap:
-// - IPCC Tier 1 Classifications - Primary class (Hunka et al., 2024)
-// - JRC Global Forest Subtypes - Primary class (Bourgoin et al., 2026)
-// - JRC Tropical Moist Forest Annual Change Collection - Undisturbed class (Vancutsem et al., 2021)
-// - Google ForTy - Primary class (Neumann et al., 2026)
-// Additional context:
-// - GLAD Intact Forest Landscapes (Potapov et al., 2017)
-// - GLAD LCLUC - Terra Firma Forest classes (Potapov et al., 2022)
-//
-// Anthropogenic Influence ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~
-// - JRC Global Forest Subtypes - Planted class (Bourgoin et al., 2026)
-// - Google ForTy - Planted, Plantation, and Tree Crops/Agroforestry classes (Neumann et al., 2026)
-// - GLAD Cropland (Khan et al., 2026)
-// - BIOPAMA Global Oil Palm (Descals et al., 2024)
-// - Global Pasture Watch (Parente et al., 2024)
-//
-// Slope Filtering ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
-// - NASA/CGIAR SRTM DEM (Jarvis et al., 2008)
-//
-// Age / Disturbance Year ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-
-// - JRC Tropical Moist Forest Annnual Change Collection - Regrowth classes (Vancutsem et al., 2021)
-// - Hansen/GLAD Global Forest Change > Loss Year (Hansen et al., 2013)
-//
-// Canopy Height ~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~-~
-// - GEDI L2A V3 (Dubayah et al., 2021)
-// - GLAD LCLUC - Terra Firma Forest Height classes (Potapov et al., 2022)
+All points come from quality-filtered 2020 GEDI footprints.
+Areas with Anthropogenic Influence and/or Slopes > 20 degrees are excluded.
 
-// ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Data included:
+Scale Unit
+ - RESOLVE Ecoregions (Dinerstein et al., 2017)
+Forest Classifications
+ - Primary Forest Agreement overlap:
+   - IPCC Tier 1 Classifications - Primary class (Hunka et al., 2024)
+   - JRC Global Forest Subtypes - Primary class (Bourgoin et al., 2026)
+   - JRC Tropical Moist Forest Annual Change Collection - Undisturbed class (Vancutsem et al., 2021)
+   - Google ForTy - Primary class (Neumann et al., 2026)
+ - Additional context:
+   - GLAD Intact Forest Landscapes (Potapov et al., 2017)
+   - GLAD LCLUC - Terra Firma Forest classes (Potapov et al., 2022)
+Anthropogenic Influence
+   - JRC Global Forest Subtypes - Planted class (Bourgoin et al., 2026)
+   - Google ForTy - Planted, Plantation, and Tree Crops/Agroforestry classes (Neumann et al., 2026)
+   - GLAD Cropland (Khan et al., 2026)
+   - BIOPAMA Global Oil Palm (Descals et al., 2024)
+   - Global Pasture Watch (Parente et al., 2024)
+Slope Filtering
+   - NASA/CGIAR SRTM DEM (Jarvis et al., 2008)
+Age / Disturbance Year
+   - JRC Tropical Moist Forest Annual Change Collection - Regrowth classes (Vancutsem et al., 2021)
+   - Hansen/GLAD Global Forest Change - Loss Year (Hansen et al., 2013)
+Canopy Height
+   - GEDI L2A V3 (Dubayah et al., 2021)
+   - GLAD LCLUC - Terra Firma Forest Height classes (Potapov et al., 2022)
+*/
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+
+// >>> Set the Google Drive folder for storing exports >>>
+var EXPORTFOLDER = 'Exports_Height';
+
+// >>> Choose the Ecoregion to process >>>
+var ECO_ID = 1; // Assign the Ecoregion's unique ID number (no leading zeroes), update to run for each new Ecoregion
+
+// ========================================================================================================================================
 
 // Set the map to satellite view
-Map.setOptions('SATELLITE');  
+Map.setOptions('SATELLITE'); 
 
 
 
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ESTABLISH SPATIAL EXTENT/UNIT OF ANALYSIS/AOI ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+// Establish analysis extent (Scale Unit)
+// ========================================================================================================================================
 
-// RESOLVE ECOREGIONS (Queried to include "Tropical" and "Forests," but not "Coastal" - 291 total)
-// Source: GEE Imported Cloud Asset <-- Esri Living Atlas ID:37ea320eebb647c6838c23f72abae5ef
- 
-// >>> CHOOSE ONE ECOREGION BY ITS ID NUMBER >>>
-var ECO_ID = 151; // Update for each new ecoregion (no leading zeroes)
+// RESOLVE ECOREGIONS
+// Source: GEE Imported Cloud Asset <-- From Esri's Living Atlas + attribute query for Tropical/Forests Biome & no Coastal
 
-// Create a Feature from that ecoregion
+// Create a Feature from the Ecoregion chosen above
 var ecoregion = ee.Feature(RESOLVE_Ecoregions_Tropical
   .filter(ee.Filter.eq('ECO_ID', ECO_ID))
   .first()
@@ -110,41 +130,38 @@ var ecoregion = ee.Feature(RESOLVE_Ecoregions_Tropical
 // Add leading 0s to the ECO_ID number for future file sorting
 ECO_ID = ee.Number(ECO_ID).format('%03d').getInfo();
 
-// Print + Map
-//print('Reference list of all RESOLVE Ecoregions:', RESOLVE_Ecoregions_Tropical);
+// Display (optional)
 print('RESOLVE Ecoregion:', ECO_ID, ecoregion.get('ECO_NAME'));
 Map.addLayer(ecoregion, {color:'black'}, 'RESOLVE Ecoregion');
 Map.centerObject(ecoregion, 7);
 
 
 
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// PREPARE LANDSCAPE DATA +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+// Prepare landscape data
+// ========================================================================================================================================
 
 // ========================================================================================================================================
-// DATA FOR FOREST CLASSIFICATIONS
+// DATA FOR FOREST CLASSIFICATIONS: PRIMARY FORESTS |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 // ========================================================================================================================================
 
 print('Forest Classifications:'); // Header for Console printing
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-// PRIMARY FORESTS (+ OTHER CONTEXT)
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // IPCC TIER 1 CLASSIFICATIONS
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/NASA_ORNL_global_forest_classification_2020_V1
 
-// All forest classifications (mosaic to a single image)
+// All forest classifications (mosaic to a single Image)
 var forest_ipcc_all = ee.ImageCollection('NASA/ORNL/global_forest_classification_2020/V1').mosaic();
 
-// Unmask to -1 values for full spatial continuity + Clip to ecoregion
+// Unmask to -1 values for full spatial continuity + Clip to Ecoregion
 var forest_ipcc_forsampling = forest_ipcc_all
   .unmask(-1) // Areas not mapped as forest now defined by class value = -1
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- IPCC Tier 1 Classifications', '  (30m; 2020)');
 /// Visualization parameters:
 /// (-1) No Forest Mapped: Black
@@ -152,15 +169,14 @@ print('- IPCC Tier 1 Classifications', '  (30m; 2020)');
 var vis_forest_ipcc = {bands: ['classification'], min:-1, max:3, palette: ['black', 'black', '7766ff', 'bbff14', '5dd9ee']};
 //Map.addLayer(forest_ipcc_forsampling, vis_forest_ipcc, 'Forest Classifications: IPCC Tier 1 (2020)')
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // JRC GLOBAL FOREST SUBTYPES
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/JRC_GFC2020_subtypes_V1#citations
 
 // All forest classifications
 var forest_jrc_all = ee.Image('JRC/GFC2020_subtypes/V1');
 
-// Unmask + Remap class values + Clip to ecoregion
+// Unmask + Remap class values + Clip to Ecoregion
 var forest_jrc_forsampling = forest_jrc_all
   .unmask(-1)
   .remap([1, 10, 20], // Original classes for Naturally Regenerating, Primary, and Planted/Plantation
@@ -169,7 +185,7 @@ var forest_jrc_forsampling = forest_jrc_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- JRC Global Forest Subtypes', '  (10m; 2020)');
 /// Visualization parameters:
 /// (-1) No Forest Mapped: Black
@@ -177,16 +193,15 @@ print('- JRC Global Forest Subtypes', '  (10m; 2020)');
 var vis_forest_jrc = {bands: ['remapped'], min:-1, max:4, palette: ['black', 'black', '7766ff', '7be9a4', 'black', 'orange']};
 //Map.addLayer(forest_jrc_forsampling, vis_forest_jrc, 'Forest Classifications/Anthropogenic: JRC Global Forest Subtypes (2020)')
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // JRC TROPICAL MOIST FOREST - ANNUAL CHANGE COLLECTION
 // Data Access: https://forobs.jrc.ec.europa.eu/TMF/data
 // Code Reference: https://code.earthengine.google.com/9dcd136447873402ed2b69f80038ad70
 
-// All TMF annual change classifications (mosaic as a single image)
+// All TMF annual change classifications (mosaic as a single Image)
 var forest_tmf_all = ee.ImageCollection('projects/JRC/TMF/v1_2025/AnnualChanges').mosaic();
 
-// Select 2020 data + Unmask + Remap classes + Clip to ecoregion
+// Select 2020 data + Unmask + Remap classes + Clip to Ecoregion
 var forest_tmf_forsampling = forest_tmf_all
   .select('Dec2020')
   .unmask(-1)
@@ -196,7 +211,7 @@ var forest_tmf_forsampling = forest_tmf_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- JRC Tropical Moist Forest', '  (30m; 2020)')
 /// Visualization parameters:
 /// (-1) Other/No Forest Mapped: Black
@@ -204,12 +219,11 @@ print('- JRC Tropical Moist Forest', '  (30m; 2020)')
 var vis_forest_tmf = {bands: ['remapped'], min:-1, max: 8, palette: ['black', 'black', '7766ff', '7be9a4', 'black', 'black', 'black', 'black', 'cba547', '4e2a20']};
 //Map.addLayer(forest_tmf_forsampling, vis_forest_tmf, 'Forest Classifications: Tropical Moist Forest (2020)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GOOGLE FORTY (FOREST TYPOLOGY)
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/projects_nature-trace_assets_forest_typology_forest_typology_2020_v1_0_collection
 
-// All Google ForTy class probability scores (mosaic as a single image)
+// All Google ForTy class probability scores (mosaic as a single Image)
 var forest_forty_all = ee.ImageCollection('projects/nature-trace/assets/forest_typology/forest_typology_2020_v1_0_collection').mosaic();
 
 // Convert to simple classes based on the class with the highest probability at a given pixel
@@ -219,7 +233,7 @@ var forest_forty_band = ee.Image(250)
     .select([0, 1, 2, 3, 4])
   .reduce('sum'))
 ;
-/// Create a properly classified image
+/// Create a properly classified Image
 var forest_forty_class = forest_forty_all
   .addBands(forest_forty_band)
   .toArray()
@@ -228,7 +242,7 @@ var forest_forty_class = forest_forty_all
   .add(1)
 ;
 
-// Unmask + Remap Classes + Clip to ecoregion
+// Unmask + Remap Classes + Clip to Ecoregion
 var forest_forty_forsampling = forest_forty_class
   .unmask(-1)
   .remap([1, 2, 3, 4, 5, 6],
@@ -237,7 +251,7 @@ var forest_forty_forsampling = forest_forty_class
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- Google ForTy', '  (10m; 2020)')
 /// Visualization parameters:
 /// (-1) Other/No Forest Mapped: Black
@@ -246,12 +260,11 @@ print('- Google ForTy', '  (10m; 2020)')
 var vis_forest_forty = {min: -1, max: 6, palette: ['black', 'black', '7766ff', '7be9a4', 'black', 'orange', 'red', 'f9b3a7']};
 //Map.addLayer(forest_forty_forsampling, vis_forest_forty, 'Forest Classifications: Google ForTy (2020)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// ========================================================================================================================================
 // COLLECT ALL PRIMARY FOREST AGREEMENT PIXELS
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// Create an image that shows where IPCC Tier 1, JRC Subtypes, TMF, and Google ForTy ALL classify Primary/Undisturbed forest
-var forest_pri = ee.Image(-1) // Start with "empty" -1 only image
+// Create an Image that shows where IPCC Tier 1, JRC Subtypes, TMF, and Google ForTy ALL classify Primary/Undisturbed forest
+var forest_pri = ee.Image(-1) // Start with "empty" -1 only Image
   .where(forest_ipcc_forsampling.select('classification').eq(1)
     .and(forest_jrc_forsampling.select('remapped').eq(1))
     .and(forest_tmf_forsampling.select('remapped').eq(1)) // Not explicitly "primary," but no disturbance recorded since 1990
@@ -261,7 +274,7 @@ var forest_pri = ee.Image(-1) // Start with "empty" -1 only image
           ['forest_pri']) // Rename band
 ;
 
-// Handle nodata/mask pixels + Clip to ecoregion
+// Handle nodata/mask pixels + Clip to Ecoregion
 var forest_pri_forsampling = forest_pri
   .updateMask(forest_pri.select('forest_pri').eq(1)) 
   .unmask(-1)
@@ -274,17 +287,18 @@ var forest_pri_forconstraint = forest_pri
   .clip(ecoregion)
 ;
 
-// Map
+// Display (optional)
 // Visualization parameters:
 // (-1) No Primary Forest Agreement: Black
 // (1) Overlap between all datasets as Primary Forest: Purple
 var vis_forest_pri = {bands:['forest_pri'], min:-1, max:1, palette:['black', 'black', '7766ff']};
 //Map.addLayer(forest_pri_forsampling, vis_forest_pri, 'Forest Classifications: Primary Forest Agreement');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-// OTHER FOREST CONTEXT
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// ========================================================================================================================================
+// DATA FOR FOREST CLASSIFICATIONS: OTHER FOREST CONTEXT ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+// ========================================================================================================================================
 
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GLAD INTACT FOREST LANDSCAPES
 // Data Access: https://intactforests.org/data.ifl.html
 /// Note that 2020 is not available in GEE, but IFL cannot be gained - only lost. Therefore, 2025 is a more conservative proxy.
@@ -292,7 +306,7 @@ var vis_forest_pri = {bands:['forest_pri'], min:-1, max:1, palette:['black', 'bl
 // All IFL coverage in 2025 (2020 extent minus anything lost - anything that's IFL in 2025 was IFL in 2020)
 var forest_ifl_all = ee.Image('projects/ee-potapovpeter/assets/IFL/IFL_2025m');
 
-// Unmask + Remap classes + Clip to ecoregion
+// Unmask + Remap classes + Clip to Ecoregion
 var forest_ifl_forsampling = forest_ifl_all
   .unmask(-1)
   .remap([0, 1],
@@ -301,7 +315,7 @@ var forest_ifl_forsampling = forest_ifl_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- GLAD Intact Forest Landscapes', '  (30m; 2025)');
 /// Visualization parameters:
 /// (-1) No IFL Mapped: Black
@@ -309,8 +323,7 @@ print('- GLAD Intact Forest Landscapes', '  (30m; 2025)');
 var vis_forest_ifl = {bands: ['remapped'], min:-1, max:1, palette: ['black', 'red', '7766ff']};
 //Map.addLayer(forest_ifl_forsampling, vis_forest_ifl, 'Forest Classifications: GLAD Intact Forest Landscapes (2025)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GLAD LCLUC
 // Data Access: https://code.earthengine.google.com/f9f56ceb38ed9e911767c4014eeb536d
 
@@ -326,14 +339,14 @@ var forest_lclucforest = ee.Image(-1)       // Start with an "empty" -1 only Ima
   .rename('forest_lclucforest')
 ;
 
-// Add the isforest band + Unmask + Clip to ecoregion 
+// Add the isforest band + Unmask + Clip to Ecoregion 
 var forest_gladlcluc_forsampling = forest_gladlcluc_all
   .addBands(forest_lclucforest)
   .unmask(-1)
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- GLAD LCLUC', '  (30m; 2020)');
 /// All LCLUC: Visualization parameters:
 /// Original Legend: https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/legend.xlsx
@@ -345,25 +358,22 @@ var vis_forest_gladlcluc = {bands: ['b1'], min:0, max:255, palette: ["FEFECC","F
 var vis_forest_lclucforest = {bands: 'forest_lclucforest', min:-1, max:1, palette: ['black', 'black', 'green']};
 //Map.addLayer(forest_gladlcluc_forsampling, vis_forest_lclucforest, 'Forest Classifications: GLAD LCLUC Forest Only (2020)');
 
-
-
 // ========================================================================================================================================
-// DATA FOR DISTINGUISHING ANTHROPOGENIC INFLUENCES
+// DATA FOR ANTHROPOGENIC INFLUENCE |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 // ========================================================================================================================================
 
 print('Anthropogenic Influence:');
 print('- JRC Global Forest SubTypes - Planted Class', '  (10m; 2020)');
 print('- Google ForTy - Planted, Plantation, Tree Crops/Agroforestry Classes', '  (10m; 2020)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // BIOPAMA GLOBAL CLOSED-CANOPY OIL PALM PLANTATIONS 
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/BIOPAMA_GlobalOilPalm_v1_2
 
-// All oil palm classifications (classification band only + mosaic to a single image)
+// All oil palm classifications (classification band only + mosaic to a single Image)
 var anthro_oilpalm_all = ee.ImageCollection('BIOPAMA/GlobalOilPalm/v1_2').select('classification').mosaic();
 
-// Unmask + Clip to ecoregion
+// Unmask + Clip to Ecoregion
 var anthro_oilpalm_forsampling = anthro_oilpalm_all
   .unmask(-1)
   .remap([1, 2, 3],
@@ -372,7 +382,7 @@ var anthro_oilpalm_forsampling = anthro_oilpalm_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- BIOPAMA Closed-Canopy Global Oil Palm Plantations', '  (10m; 1990-2021)'); 
 /// Visualization parameters:
 /// (-1) No Plantation Mapped: Black
@@ -380,15 +390,14 @@ print('- BIOPAMA Closed-Canopy Global Oil Palm Plantations', '  (10m; 1990-2021)
 var vis_anthro_oilpalm = {bands: ['remapped'], min:-1, max:2, palette: ['black', 'black', 'red', 'magenta']};
 //Map.addLayer(anthro_oilpalm_forsampling, vis_anthro_oilpalm, 'Anthropogenic: BIOPAMA Oil Palm Plantations (1990-2021)')
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GLAD GLOBAL ANNUAL CROPLAND DYNAMICS
 // Data Access: https://glad.umd.edu/dataset/annual-croplands
 
-// All mapped cropland for 2020 (mosaic to a single image)
+// All mapped cropland for 2020 (mosaic to a single Image)
 var anthro_crop_all = ee.ImageCollection('projects/glad/Cropland_Annual_2015_2024/2020').mosaic();
 
-// Unmask + Remap classes + Clip to ecoregion
+// Unmask + Remap classes + Clip to Ecoregion
 var anthro_crop_forsampling = anthro_crop_all
   .unmask(-1)
   .remap([100],
@@ -397,7 +406,7 @@ var anthro_crop_forsampling = anthro_crop_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- GLAD Global Annual Cropland Dynamics', '  (30m; 2020)'); 
 /// Visualization parameters:
 /// (-1) No Cropland Mapped: Black
@@ -405,15 +414,14 @@ print('- GLAD Global Annual Cropland Dynamics', '  (30m; 2020)');
 var vis_anthro_crop = {bands: ['remapped'], min:-1, max:1, palette: ['black', 'black', 'yellow']};
 //Map.addLayer(anthro_crop_forsampling, vis_anthro_crop, 'Anthropogenic: GLAD Cropland Dynamics (2020)')
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GLOBAL PASTURE WATCH DOMINANT GRASSLAND CLASSES
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/projects_global-pasture-watch_assets_ggc-30m_v1_grassland_c#bands
 
 // All GPW grasslands for 2000-2023
 var anthro_gpw_all = ee.ImageCollection("projects/global-pasture-watch/assets/ggc-30m/v1/grassland_c");
 
-// Filter to select 2020 only + Unmask + Remap classes + Clip to ecoregion
+// Filter to select 2020 only + Unmask + Remap classes + Clip to Ecoregion
 var anthro_gpw_forsampling = anthro_gpw_all
   .filterDate('2020-01-01', '2021-01-01')
   .first()
@@ -424,7 +432,7 @@ var anthro_gpw_forsampling = anthro_gpw_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- Global Pasture Watch Grasslands', '  (30m; 2020)');
 /// Visualization parameters:
 /// (-1) No Grassland Mapped: Black
@@ -432,11 +440,10 @@ print('- Global Pasture Watch Grasslands', '  (30m; 2020)');
 var vis_anthro_gpw = {bands: ['remapped'], min:-1, max:2, palette:['black', 'black', 'ffcd73', 'd1ff93']};
 //Map.addLayer(anthro_gpw_forsampling, vis_anthro_gpw, 'Anthropogenic: Global Pasture Watch Grasslands (2020)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-// COLLECT ALL ANTHROPOGENIC INFLUENCE DATA IN ONE CLASSIFIED IMAGE
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// ========================================================================================================================================
+// COLLECT ALL ANTHROPOGENIC INFLUENCE PIXELS
 
-/// New schema for this comprehensive, single-band image:
+/// New schema for a single-band Image broadly classifying Anthropogenic Influence:
 /// (-1) No Anthropogenic Influence Mapped
 /// (1) Grassland (cultivated or natural/semi-natural, via GPW): Light Green
 /// (2) Cropland (via GLAD Cropland): Yellow
@@ -444,7 +451,7 @@ var vis_anthro_gpw = {bands: ['remapped'], min:-1, max:2, palette:['black', 'bla
 /// (4) Planted/Plantation Forest (via JRC Planted/Plantation and/or ForTy Planted): Orange
 /// (5) Plantations (via ForTy Plantation and/or BIOPAMA Oil Palm Plantations): Red
 
-// Create a composite image collecting any instance of Anthropogenic Influence + Clip to ecoregion
+// Create a composite Image collecting any instance of Anthropogenic Influence + Clip to Ecoregion
 /// - Note that this only partially preserves class overlap for general context, but overlap between broad classes gets hierarchically superseded
 /// - Will later filter to only footprints with -1, which effectively masks out all general Anthropogenic Influence
 var anthro_all_forconstraint = ee.Image(-1)                  // Start with an Image of all -1 values
@@ -470,17 +477,18 @@ var anthro_all_forconstraint = ee.Image(-1)                  // Start with an Im
   .rename('anthro_all')
 ;
 
-// Map
+// Display (optional)
 /// Visualization parameters (as above):
 var vis_anthro_all = {bands: ['anthro_all'], min:-1, max:5, palette:['black', 'black', 'd8ffb1', 'yellow', 'f9b3a7', 'orange', 'red']};
 //Map.addLayer(anthro_all_forconstraint, vis_anthro_all, 'Anthropogenic Influence');
 
-
-
 // ========================================================================================================================================
-// DATA FOR SLOPE FILTERING
+// DATA FOR SLOPE FILTERING |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 // ========================================================================================================================================
 
+print('Slope Filtering:');
+
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // NASA/CGIAR SRTM DEM
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/CGIAR_SRTM90_V4#citations
 
@@ -489,46 +497,42 @@ var slope_srtm_all = ee.Terrain.slope(
   ee.Image('CGIAR/SRTM90_V4').select('elevation')
 );
 
-// Unmask + Clip to ecoregion
+// Unmask + Clip to Ecoregion
 var slope_srtm_forsampling = slope_srtm_all
   .unmask(-1)
   .clip(ecoregion)
 ;
 
-// Print + Map
-print('Slope Filtering:'); print('- NASA/CGIAR SRTM DEM', '  (90m; 2000)');
+// Display (optional)
+print('- NASA/CGIAR SRTM DEM', '  (90m; 2000)');
 /// Visualization parameters:
 /// Low slope: Green | Medium slope: Yellow | High slope: Red
 var vis_slope_srtm = {min:-1, max:20, palette:['green', 'yellow', 'red']};
 //Map.addLayer(slope_srtm_forsampling, vis_slope_srtm, 'Slope Filtering: SRTM (2000)');
 
-
-
-
 // ========================================================================================================================================
-// DATA FOR DERIVING AGE
+// DATA FOR DERIVING AGE ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 // ========================================================================================================================================
 
 print('Age:');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // JRC TROPICAL MOIST FOREST > YEARS-OF-REGROWTH
 // Data Access: https://forobs.jrc.ec.europa.eu/TMF/data
 // Code Reference: https://forobs.jrc.ec.europa.eu/TMF/resources/tutorial/gee#tutorial6
 
 // All TMF Regrowth via Annual Change dataset (first accessed in Forest Classifications)
-/// Create a Boolean image where Regrowth = 1; no Regrowth = 0
+/// Create a Boolean Image where Regrowth = 1; no Regrowth = 0
 var age_tmf_regrowth = forest_tmf_all
   .eq(4) // Original data's class value for Regrowth
 ;
 
 // Calculate years of consecutive Regrowth, stopping at most recent non-Regrowth
 
-/// Initialize "blank" image of all 0 values to tally up Regrowth years from
+/// Initialize "blank" Image of all 0 values to tally up Regrowth years from
 var age_tmf_yearsofregrowth = ee.Image.constant(0);
 
-/// Initialize baseline image to compare consecutive years to (starting 2020)
+/// Initialize baseline Image to compare consecutive years to (starting 2020)
 //// Will next check where 2019 AND 2020 have true/non-zero Regrowth pixels, then add 1 there, then next year
 var consecutiveregrowth = age_tmf_regrowth.select('Dec2020');
 
@@ -545,7 +549,7 @@ for (var year = 2020; year >= 1990; year--) { // By starting at 2020, Regrowth i
   
 }
 
-// Mask out 0 non-Regrowth values and clip to ecoregion
+// Mask out 0 non-Regrowth values and clip to Ecoregion
 var age_tmf_yearsofregrowth_forsampling = age_tmf_yearsofregrowth
   .updateMask(age_tmf_yearsofregrowth.select('constant').gt(0))
   .unmask(-1) 
@@ -558,22 +562,21 @@ var age_tmf_yearsofregrowth_forconstraint = age_tmf_yearsofregrowth
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- TMF Consecutive Regrowth', '  (30m; 1990-2020)');
 /// Visualization parameters:
 /// From most recent to earliest: black (if masked out) yellow, orange, pink, dark purple 
 var vis_age_tmf_yearsofregrowth = {bands:['constant'], min:-1 , max:30, palette:['black', '#FFF36E', '#FFF36E', '#FFF36E', '#FDA237', '#FDA237', '#FDA237', '#E76F57', '#E76F57', '#E76F57', '#CF4C74', '#CF4C74', '#CF4C74', '#9712A1', '#9712A1', '#9712A1', '#44019F', '#44019F', '#44019F']};
 //Map.addLayer(age_tmf_yearsofregrowth_forsampling, vis_age_tmf_yearsofregrowth, 'Age: TMF Years of Regrowth (1990-2020)');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // HANSEN/GLAD GLOBAL FOREST CHANGE > YEARS-POST-LOSS
 // Data Access: https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13
 
 // All Global Forest Change data from 2000-2025
 var age_gfc_all = ee.Image('UMD/hansen/global_forest_change_2025_v1_13');
 
-// Filter to 2000-2020 + Prepare age bands + Unmask + Clip to ecoregion
+// Filter to 2000-2020 + Prepare age bands + Unmask + Clip to Ecoregion
 
 var age_gfc_forsampling = age_gfc_all
 
@@ -592,27 +595,24 @@ var age_gfc_forsampling = age_gfc_all
   .clip(ecoregion)
 ;
 
-// Print + Map
+// Display (optional)
 print('- Hansen/GLAD Global Forest Change', '  (30m; 2000-2020)');
 /// Visualization parameters:
 /// From earliest to most recent: dark purple, pink, orange, yellow
 var vis_age_gfc_lossyear = {bands:['lossyear'], min:-1 , max:20, palette:['black', '#44019F', '#9712A1', '#CF4C74', '#E76F57', '#FDA237', '#FFF36E']};
 //Map.addLayer(age_gfc_forsampling, vis_age_gfc_lossyear, 'Age: GLAD Forest Loss Year (2000-2020)');
 
-
-
 // ========================================================================================================================================
-// DATA FOR ALTERNATIVE CANOPY HEIGHT
+// DATA FOR ALTERNATIVE HEIGHT METRIC |||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 // ========================================================================================================================================
 
 print('Canopy Height:');
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GLAD LCLUC, including height classes (first accessed in Forest Classifications)
 var height_gladlcluc_all = forest_gladlcluc_all.select(['b1']);
 
-// Unmask + Remap classes + Clip to ecoregion
+// Unmask + Remap classes + Clip to Ecoregion
 var height_gladlcluc_forsampling = height_gladlcluc_all
   .unmask(-1)
 .remap([25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
@@ -621,8 +621,8 @@ var height_gladlcluc_forsampling = height_gladlcluc_all
   .clip(ecoregion)
 ;
 
-// Print + Map
-print('- GLAD LCLUC Terra Firma Stable Forest Height Classes (30m; 2020)')
+// Display (optional)
+print('- GLAD LCLUC Terra Firma Stable Forest Height Classes', ' (30m; 2020)')
 /// All LCLUC: Visualization parameters:
 /// Original Legend: https://storage.googleapis.com/earthenginepartners-hansen/GLCLU2000-2020/v2/legend.xlsx
 //var vis_height_gladlcluc = {bands: ['remapped'], min:-1, max:26, palette: ["black","black","black","black", "609C60","5C985C","589558","549254","508E50","4C8B4C","488848","448544","408140","3C7E3C","387B38","347834","317431","2D712D","296E29","256B25","216721","1D641D","196119","155E15","115A11","0D570D","095409","065106"]};
@@ -630,10 +630,13 @@ var vis_height_gladlcluc = {bands: ['remapped'], min:-1, max:26, palette: ["0000
 //Map.addLayer(height_gladlcluc_forsampling, vis_height_gladlcluc, 'Height: GLAD LCLUC Forest Heights (2020)');
 
 
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// CREATE COMBINED SAMPLING IMAGES OF ABOVE DATA LAYERS ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+// Create Sampling Images that combine all above data layers
+// ========================================================================================================================================
+
+// Primary Forests
 var sampling_image_pri = forest_ipcc_forsampling // Dataset to sample from
     .select(['classification'],                  // Select band to sample
             ['forest_ipcc'])                     // New name for table
@@ -672,6 +675,7 @@ var sampling_image_pri = forest_ipcc_forsampling // Dataset to sample from
             ['height_lcluc']))
 ;
 
+// TMF Regrowth
 var sampling_image_tmf = forest_ipcc_forsampling 
     .select(['classification'],                  
             ['forest_ipcc'])                     
@@ -712,20 +716,19 @@ var sampling_image_tmf = forest_ipcc_forsampling
 
 
 
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// HEIGHT & POINT SAMPLING +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+// Acquire GEDI footprints/Height and sample at all points
+// ========================================================================================================================================
 
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+// ----------------------------------------------------------------------------------------------------------------------------------------
 // GEDI L2A CANOPY TOP HEIGHT V3
 // Data Access (granules): https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_003_INDEX
 // Data Access (footprints): https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_003
 
-// ----------------------------------------------------------------------------------------------------------------------------------------
-// 1) Get granules to take footprints from
+// Get granules to take footprints from ---------------------------------------------------------------------------------------------------
 
-/// Get a collection of granules from 2020 within the ecoregion
+/// Get a Collection of granules from 2020 within the Ecoregion
 var gedi_granules = ee.FeatureCollection('LARSE/GEDI/GEDI02_A_003_INDEX')
   .filter('time_start > "2020-01-01T00:00:00Z" && time_end < "2021-01-01T00:00:00Z"') 
   .filterBounds(ecoregion.geometry())
@@ -740,8 +743,7 @@ var gedi_granule_ids = gedi_granules
 // Print to Console
 print('- GEDI L2A V3 Vector Footprints', '  (Jan-Dec 2020, ~25m)');
 
-// ----------------------------------------------------------------------------------------------------------------------------------------
-// 2) Acquire & Preprocess all GEDI footprint points, granule by granule
+// Acquire/Preprocess footprint points, granule by granule --------------------------------------------------------------------------------
 
 // Initialize empty JavaScript arrays to contain all the footprint data - one for Primary Forests, one for TMF
 var gedi_footprints_cumulative_pri = [];
@@ -750,14 +752,10 @@ var gedi_footprints_cumulative_tmf = [];
 /// Create a client-side loop to handle footprints within each granule
 gedi_granule_ids.forEach(function(thisgranule) {
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2A) Get footprints from this granule, within this ecoregion 
+  //// Get all footprints from this granule - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
   var thisgranule_footprints = ee.FeatureCollection(thisgranule)
-    .filterBounds(ecoregion.geometry())
-    
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2B) Set up properties of interest (instead of keeping GEDI's entire catalog)
-    ///// Select properties from the GEDI data itself
+    .filterBounds(ecoregion.geometry()) // Ensure footprints fall within the Ecoregion only
+    ///// Select properties of interest from the GEDI dataset
     .select(['degrade_flag',
              'delta_time',
              'quality_flag',
@@ -773,7 +771,7 @@ gedi_granule_ids.forEach(function(thisgranule) {
              'height_gedi_rh92', 'height_gedi_rh95', 'height_gedi_rh98', // include height tag for the main variables
              'gedi_selected_algorithm', 'gedi_sensitivity', 'gedi_solar_elevation', 'gedi_tandem_urban_proportion']
             )
-    ///// Add properties for source granule, associated ecoregion, lat/lon
+    ///// Add properties for source granule, associated Ecoregion, lat/lon
     .map(function(footprint) {
       return footprint.set({
         'gedi_granule_id': thisgranule,
@@ -783,18 +781,16 @@ gedi_granule_ids.forEach(function(thisgranule) {
       });
   });
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2C) Filter footprints for quality
-  /// Footprints must meet GEDI quality/non-degradation thresholds
+  //// Filter footprints for quality - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+  //// - Footprints must meet GEDI quality/non-degradation thresholds
   var thisgranule_footprints_qualityfilter = thisgranule_footprints
     .filter(ee.Filter.eq('gedi_quality_flag', 1)) // Meets criteria based on energy, sensitivity, amplitude, real-time surface tracking quality and difference to a DEM. 
     .filter(ee.Filter.eq('gedi_degrade_flag', 0)) // Not flagged as degraded data with low geolocation performance
   ;
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2D) Sample other data layers from the respective sampling_images at each footprint
-  /// - This skips masked pixels for the spatial constraint layer (with unmask() commented out)
-  /// - Note that scale is 30m - this does nearest neighbor resampling for any non-30m layers
+  //// Sample values from the Sampling Images at each point - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+  //// - This skips masked pixels for the spatial constraint layer (with unmask() commented out)
+  //// - Note that scale is 30m - this does nearest neighbor resampling for any non-30m layers
   var thisgranule_footprints_sampled_pri = sampling_image_pri
     .sampleRegions({collection: thisgranule_footprints_qualityfilter, scale: 30, geometries: true})
   ;
@@ -802,8 +798,7 @@ gedi_granule_ids.forEach(function(thisgranule) {
     .sampleRegions({collection: thisgranule_footprints_qualityfilter, scale: 30, geometries: true})
   ;
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2E) Filter to remove footprints with Anthropogenic Influence
+  //// Filter out footprint with Anthropogenic Influence - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
   var thisgranule_footprints_anthrofilter_pri = thisgranule_footprints_sampled_pri
     .filter(ee.Filter.eq('anthro_all', -1))
   ;
@@ -811,8 +806,7 @@ gedi_granule_ids.forEach(function(thisgranule) {
     .filter(ee.Filter.eq('anthro_all', -1))
   ;
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2F) Filter to remove footprints with slopes greater than 20 degrees
+  //// Filter out footprint with Slopes > 20 degrees - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
   var thisgranule_footprints_slopefilter_pri = thisgranule_footprints_anthrofilter_pri
     .filter(ee.Filter.lte('slope_srtm', 20))
   ;
@@ -820,38 +814,37 @@ gedi_granule_ids.forEach(function(thisgranule) {
     .filter(ee.Filter.lte('slope_srtm', 20))
   ;
   
-  // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-  // 2G) Add this granule's footprints to the main, cumulative footprint arrays
+  //// Append this granule's footprints to the cumulative footprint arrays - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
   gedi_footprints_cumulative_pri.push(thisgranule_footprints_slopefilter_pri);
   gedi_footprints_cumulative_tmf.push(thisgranule_footprints_slopefilter_tmf);
   
 });
 
-// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-// 2H) Flatten the footprint arrays into simpler-to-process Feature Collections
+// Flatten the cumulative footprint arrays into Feature Collections for processing -------------------------------------------------------------
 var gedi_footprints_foranalysis_pri = ee.FeatureCollection(gedi_footprints_cumulative_pri).flatten();
 var gedi_footprints_foranalysis_tmf = ee.FeatureCollection(gedi_footprints_cumulative_tmf).flatten();
 
 
 
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// EXPORT THE DATA ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-// ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// ________________________________________________________________________________________________________________________________________
+// ========================================================================================================================================
+// Export all the Ecoregion's analysis-ready point data to Drive
+// ========================================================================================================================================
 
-// Export data for all the ecoregion's analysis-ready footprints to Drive
-/// Primary Forests: Benchmark
+// Primary Forests
 Export.table.toDrive({
   collection: gedi_footprints_foranalysis_pri,
   description: 'EXP___Ecoregion_'+ECO_ID+'_Height_Pri',
-  folder: 'Exports_Height',
+  folder: EXPORTFOLDER,
   fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_Pri',
   fileFormat: 'CSV'
 });
-/// TMF: Years-Of-Regrowth
+
+// TMF Regrowth
 Export.table.toDrive({
   collection: gedi_footprints_foranalysis_tmf,
   description: 'EXP___Ecoregion_'+ECO_ID+'_Height_TMF',
-  folder: 'Exports_Height',
+  folder: EXPORTFOLDER,
   fileNamePrefix: 'Ecoregion_'+ECO_ID+'_Height_TMF',
   fileFormat: 'CSV'
 });
