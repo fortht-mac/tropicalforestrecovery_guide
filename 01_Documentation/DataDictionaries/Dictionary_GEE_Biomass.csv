@@ -30,6 +30,6 @@ gedi_solar_elevation,Solar elevation angle,Degrees,,"GEDI L4A (Dubayah et al., 2
 gedi_tandem_urban_proportion,The percentage proportion of land area within a focal area surrounding each shot that is urban land cover. Urban land cover was derived from the DLR 12 m resolution TanDEM-X Global Urban Footprint Product,Percent,,"GEDI L4A (Dubayah et al., 2020)"
 lat,Latitude of a point,Decimal degrees,,"Calculated from GEDI footprint point (Dubayah et al., 2020)"
 lon,Longitude of a point,Decimal degrees,,"Calculated from GEDI footprint point (Dubayah et al., 2020)"
-resolve_ecoregion_id,Unique identifier of the RESOLVE Ecoregion that a point pertains to,Identifier,,"RESOLVE Ecoregions ((Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+resolve_ecoregion_id,Unique identifier of the RESOLVE Ecoregion that a point pertains to,Identifier,,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
 slope_srtm,"Terrain slope, based on SRTM elevation values",Degrees,,"NASA/CGIAR SRTM DEM (Jarvis et al., 2008)"
 .geo,"Geographic information about the point record: geodesic, type, and coordinates",Metadata,,GEE

@@ -29,6 +29,6 @@ height_gedi_rh98,Relative height metrics at 98%,Meters,,"GEDI L2A V3 (Dubayah et
 height_lcluc,Forest height as classified by a full land cover classification dataset,Meters,1m intervals of height classes from 3-25m. 26 indicates any >25m height.,"GLAD LCLUC - Terra Firma Forest Height classes (Potapov et al., 2022)"
 lat,Latitude of a point,Decimal degrees,,"Calculated from GEDI footprint point (Dubayah et al., 2021)"
 lon,Longitude of a point,Decimal degrees,,"Calculated from GEDI footprint point (Dubayah et al., 2021)"
-resolve_ecoregion_id,Unique identifier of the RESOLVE Ecoregion that a point pertains to,Identifier,,"RESOLVE Ecoregions ((Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+resolve_ecoregion_id,Unique identifier of the RESOLVE Ecoregion that a point pertains to,Identifier,,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
 slope_srtm,"Terrain slope, based on SRTM elevation values",Degrees,,"NASA/CGIAR SRTM DEM (Jarvis et al., 2008)"
 .geo,"Geographic information about the point record: geodesic, type, and coordinates",Metadata,,GEE

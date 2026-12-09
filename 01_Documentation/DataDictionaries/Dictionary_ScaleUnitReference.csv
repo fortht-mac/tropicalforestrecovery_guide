@@ -1,0 +1,12 @@
+Field,Description,Source
+OBJECTID,OBJECTID generated from the Feature Class this table came from on ArcGIS Pro. Kept for records,ArcGIS Pro
+ECO_ID,Numeric identifier for each Ecoregion,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+ECO_NAME,Descriptive name of each Ecoregion,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+BIOME_NUM,Numeric identifier for the Biome ascribed to each Ecoregion,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+BIOME_NAME,Biome ascribed to each Ecoregion,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+REALM,Realm ascribed to each Ecoregion,"RESOLVE Ecoregions (Dinerstein et al., 2017) - Accessed through Esri's Living Atlas (esri_landscape2)"
+ECOL_ZONE,Dominant FAO Global Ecological Zone each Ecoregion falls within (Zone that takes up the greatest area within the Ecoregion),"FAO Global Ecological Zones (second edition) (FAO, 2012)"
+CLIM_ZONE,Dominant Köppen-Geiger Climate Zone each Ecoregion falls within (Zone that takes up the greatest area within the Ecoregion),"Köppen-Geiger Climate Zones (v3) (Beck et al., 2023)"
+CONTINENT,Dominant Continent each Ecoregion falls within,"World Countries (Esri, 2026)"
+Shape__Are,Area of the Ecoregion each record pertains to,ArcGIS Pro
+Shape__Len,Length of the perimeter of the Ecoregion each record pertains to,ArcGIS Pro
