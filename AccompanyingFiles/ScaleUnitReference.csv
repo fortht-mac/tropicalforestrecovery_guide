@@ -1,0 +1,292 @@
+OBJECTID,ECO_ID,ECO_NAME,BIOME_NUM,BIOME_NAME,REALM,ECOL_ZONE,CLIM_ZONE,CONTINENT,Shape__Are,Shape__Len
+14,1,Albertine Rift montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Tropical, savannah",Africa,12.24979264,193.5617407
+93,2,Cameroon Highlands forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Tropical, savannah",Africa,3.097088172,29.49269067
+137,3,Central Congolian lowland forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, rainforest",Africa,33.56355422,59.60133824
+176,4,Comoros forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical moist forest,"Tropical, monsoon",Africa,0.1706595242,5.345254249
+189,6,Cross-Niger transition forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,1.683360991,5.990132839
+212,8,East African montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Temperate, no dry season, warm summer",Africa,4.997095749,156.6905926
+224,9,Eastern Arc forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Temperate, dry winter, warm summer",Africa,0.9128882984,36.30822084
+230,10,Eastern Congolian swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, rainforest",Africa,7.501538844,63.88256384
+235,11,Eastern Guinean forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, savannah",Africa,15.44122933,35.12807549
+258,12,Ethiopian montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Temperate, dry summer, warm summer",Africa,5.546813889,155.4849995
+281,13,Granitic Seychelles forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical moist forest,"Tropical, rainforest",Africa,0.02511807285,3.150799761
+297,14,Guinean montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical moist forest,"Tropical, savannah",Africa,2.551485972,30.83030123
+378,15,Knysna-Amatole montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Subtropical humid forest,"Temperate, no dry season, warm summer",Africa,0.201714967,8.17940462
+401,17,Madagascar humid forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, rainforest",Africa,9.599841044,40.10164793
+404,18,Madagascar subhumid forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Temperate, dry winter, warm summer",Africa,17.10533971,79.37402403
+426,20,Mascarene forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Tropical, rainforest",Africa,0.427806893,3.96293805
+454,21,Mount Cameroon and Bioko montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical mountain system,"Tropical, monsoon",Africa,0.09294143408,1.929236352
+479,22,Niger Delta swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,1.16980098,4.984903497
+480,23,Nigerian lowland forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, savannah",Africa,5.484883614,11.6499863
+501,24,Northeast Congolian lowland forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,41.66764591,58.58519175
+529,26,Northwest Congolian lowland forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, savannah",Africa,35.15077035,61.65359861
+610,27,"São Tomé, Príncipe, and Annobón forests",1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,0.08386191206,2.114534734
+784,29,Western Congolian swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,10.40783605,43.7351621
+788,30,Western Guinean lowland forests,1,Tropical & Subtropical Moist Broadleaf Forests,Afrotropic,Tropical rainforest,"Tropical, monsoon",Africa,16.7163179,40.30368329
+100,31,Cape Verde Islands dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Afrotropic,Tropical dry forest,"Arid, desert, hot",Africa,0.3838193312,7.628533869
+399,32,Madagascar dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Afrotropic,Tropical moist forest,"Tropical, savannah",Africa,12.86340003,70.2514213
+817,33,Zambezian evergreen dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Afrotropic,Tropical moist forest,"Tropical, savannah",Africa,2.634908357,88.22606877
+2,135,Admiralty Islands lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.1705989787,4.800349284
+66,136,Banda Sea Islands moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, savannah",Asia,0.6139274068,20.37453605
+73,137,Biak-Numfoor rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.2282894061,4.513030393
+85,138,Buru rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.6987400687,4.118069948
+147,139,Central Range Papuan montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,13.96581096,53.20416349
+303,140,Halmahera rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,2.173254222,30.28323017
+328,141,Huon Peninsula montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,1.343832814,9.192820454
+391,142,Lord Howe Island subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Subtropical humid forest,"Temperate, no dry season, hot summer",Oceania,0.001363381386,0.2394127087
+392,143,Louisiade Archipelago rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.1330781007,6.589930652
+472,144,New Britain-New Ireland lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,2.847669867,50.88310223
+473,145,New Britain-New Ireland montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.9854592735,13.63513697
+475,146,New Caledonia rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Oceania,1.264149489,20.05477993
+484,147,Norfolk Island subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Subtropical humid forest,"Temperate, no dry season, hot summer",Oceania,0.003850588363,0.3195258273
+516,148,Northern New Guinea lowland rain and freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,10.9611768,49.6496899
+517,149,Northern New Guinea montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,1.88595626,17.13699334
+587,150,Queensland tropical rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Temperate, dry winter, hot summer",Oceania,2.968902441,69.34737651
+621,151,Seram rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,1.56844928,16.64402614
+641,152,Solomon Islands rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Oceania,2.930113457,44.87725353
+669,153,Southeast Papuan rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,6.332353025,25.79578035
+684,154,Southern New Guinea freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,8.14126963,83.2284067
+685,155,Southern New Guinea lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,10.0004869,51.47551982
+848,156,Sulawesi lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,9.422096888,150.744361
+706,157,Sulawesi montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical mountain system,"Tropical, rainforest",Asia,6.137469842,48.68177333
+756,158,Trobriand Islands rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.3440919079,10.37650041
+769,159,Vanuatu rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Oceania,1.110756306,24.09725711
+776,160,Vogelkop montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,1.775770367,9.480659385
+775,161,Vogelkop-Aru lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,6.269929643,77.72878973
+806,162,Yapen rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, rainforest",Asia,0.195608926,4.896805029
+388,163,Lesser Sundas deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, savannah",Asia,3.226333211,41.81733053
+474,164,New Caledonia dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, savannah",Oceania,0.3838525374,14.10388247
+713,165,Sumba deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Australasia,Tropical rainforest,"Tropical, savannah",Asia,0.8834223649,5.391685115
+743,166,Timor and Wetar deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Australasia,Tropical moist forest,"Tropical, savannah",Asia,2.746666601,19.11594026
+27,218,Andaman Islands rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,0.473332251,15.71842174
+78,219,Borneo lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,34.61136936,167.9195021
+79,220,Borneo montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,9.662369441,46.87679156
+80,221,Borneo peat swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,5.461924045,77.52227626
+81,222,Brahmaputra Valley semi-evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Temperate, dry winter, hot summer",Asia,5.141017138,17.6517449
+103,223,Cardamom Mountains rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,3.660684774,24.02252167
+157,224,Chao Phraya freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,3.26113614,20.00580209
+158,225,Chao Phraya lowland moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,1.697794975,21.93059527
+167,226,Chin Hills-Arakan Yoma montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical mountain system,"Temperate, dry winter, hot summer",Asia,2.588875392,15.14630635
+170,227,Christmas and Cocos Islands tropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,0.01107052624,0.8974643322
+236,228,East Deccan moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,29.47464314,56.69210071
+240,229,Eastern Java-Bali montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,1.298388116,11.55957211
+241,230,Eastern Java-Bali rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,4.397380527,40.6346349
+287,231,Greater Negros-Panay rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,2.881533172,31.4265866
+302,232,Hainan Island monsoon rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Temperate, dry winter, hot summer",Asia,1.330231588,6.110175458
+314,233,Himalayan subtropical broadleaf forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Temperate, dry winter, hot summer",Asia,3.486497358,140.0861871
+342,234,Irrawaddy freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,1.280704086,6.364682683
+343,235,Irrawaddy moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,12.00922842,47.49460292
+354,236,Jian Nan subtropical evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Subtropical humid forest,"Temperate, no dry season, hot summer",Asia,59.7450225,104.0907024
+366,237,Kayah-Karen montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,10.18547474,30.97764796
+394,238,Lower Gangetic Plains moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Temperate, dry winter, hot summer",Asia,22.61487877,47.60925933
+395,239,Luang Prabang montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, savannah",Asia,6.126322292,24.48198125
+396,240,Luzon montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.6999061106,13.93770451
+397,241,Luzon rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,8.004539375,72.40119914
+413,242,Malabar Coast moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,2.950220538,34.70838075
+414,243,Maldives-Lakshadweep-Chagos Archipelago tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, monsoon",Asia,0.04478012841,9.657588886
+433,244,Meghalaya subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Temperate, dry winter, hot summer",Asia,3.744685149,10.46736058
+434,245,Mentawai Islands rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.5260292512,10.05404683
+443,246,Mindanao montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical mountain system,"Tropical, rainforest",Asia,1.484832164,21.61155423
+442,247,Mindanao-Eastern Visayas rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,8.600483251,88.88286618
+444,248,Mindoro rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, monsoon",Asia,0.8396115395,6.427924824
+448,249,Mizoram-Manipur-Kachin rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Temperate, dry winter, hot summer",Asia,11.99935041,43.99579411
+464,251,Nansei Islands subtropical evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Subtropical humid forest,"Temperate, no dry season, hot summer",Asia,0.3714148774,12.48346397
+478,252,Nicobar Islands rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.1383260708,5.495885755
+494,253,North Western Ghats moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,4.088272283,37.61191487
+495,254,North Western Ghats montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,2.595216251,18.47106877
+508,255,Northern Annamites rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,4.008680581,13.63106796
+513,256,Northern Indochina subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical mountain system,"Temperate, dry winter, hot summer",Asia,38.18081756,56.19928365
+514,257,Northern Khorat Plateau moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,1.432369203,11.4695451
+521,258,Northern Thailand-Laos moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,3.595284422,26.24473885
+522,259,Northern Triangle subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Temperate, dry winter, hot summer",Asia,4.861705303,15.9247041
+524,260,Northern Vietnam lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,1.925412848,21.9850101
+545,261,Orissa semi-evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,1.921864356,7.869775429
+550,262,Palawan rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, monsoon",Asia,1.177521452,25.82670865
+563,263,Peninsular Malaysian montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,1.393955623,16.70447358
+564,264,Peninsular Malaysian peat swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.2937437533,8.093449506
+565,265,Peninsular Malaysian rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,10.17758492,74.58387301
+591,266,Red River freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Temperate, dry winter, hot summer",Asia,0.9306273391,8.289435495
+650,267,South China Sea Islands,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, savannah",Asia,0.002554110768,0.907902106
+649,268,South China-Vietnam subtropical evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Subtropical humid forest,"Temperate, dry winter, hot summer",Asia,19.60002847,104.8721582
+658,269,South Taiwan monsoon rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Subtropical humid forest,"Tropical, monsoon",Asia,0.2253830133,2.738002781
+660,270,South Western Ghats moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical shrubland,"Tropical, savannah",Asia,1.957327974,23.21356263
+661,271,South Western Ghats montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,1.864770559,12.52865993
+675,272,Southern Annamites montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,3.878865867,33.02935264
+695,273,Southwest Borneo freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,2.976011747,47.88515441
+698,274,Sri Lanka lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,1.022502236,9.503800995
+699,275,Sri Lanka montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.250869665,6.051687542
+707,276,Sulu Archipelago rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,0.1898523069,9.918684556
+708,277,Sumatran freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,1.46361802,34.34539971
+709,278,Sumatran lowland rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,21.01292324,135.9304605
+710,279,Sumatran montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical mountain system,"Tropical, rainforest",Asia,5.908674555,55.30811182
+711,280,Sumatran peat swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,7.082190356,51.72495048
+715,281,Sundaland heath forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,6.19497569,80.47237712
+716,282,Sundarbans freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,1.276816733,8.146492367
+722,283,Taiwan subtropical evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Subtropical humid forest,"Temperate, no dry season, hot summer",Asia,2.953674848,8.892664683
+733,284,Tenasserim-South Thailand semi-evergreen rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, monsoon",Asia,8.009319277,49.05411889
+747,285,Tonle Sap freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,2.149644043,23.57131126
+746,286,Tonle Sap-Mekong peat swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,2.42033293,23.43763674
+763,287,Upper Gangetic Plains moist deciduous forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical shrubland,"Temperate, dry winter, hot summer",Asia,23.89535968,24.67781771
+793,288,Western Java montane rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,2.142115027,10.61238141
+794,289,Western Java rain forests,1,Tropical & Subtropical Moist Broadleaf Forests,Indomalayan,Tropical rainforest,"Tropical, rainforest",Asia,3.394154062,27.8195179
+138,290,Central Deccan Plateau dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical shrubland,"Tropical, savannah",Asia,20.5287997,32.15853395
+141,291,Central Indochina dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,26.87339578,128.771591
+161,292,Chhota-Nagpur dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical moist forest,"Temperate, dry winter, hot summer",Asia,10.80760672,22.841039
+216,293,East Deccan dry-evergreen forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,2.110824258,11.71961228
+341,294,Irrawaddy dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,3.034955188,14.06264107
+374,295,Khathiar-Gir dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical shrubland,"Arid, steppe, hot",Asia,23.73419918,30.91839987
+467,296,Narmada Valley dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical dry forest,"Temperate, dry winter, hot summer",Asia,14.90638635,37.99472147
+512,297,North Deccan dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical dry forest,"Tropical, savannah",Asia,5.036012512,16.17644459
+651,298,South Deccan Plateau dry deciduous forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical shrubland,"Tropical, savannah",Asia,6.794621311,18.07441038
+668,299,Southeast Indochina dry evergreen forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,10.32475371,70.3793263
+689,300,Southern Vietnam lowland dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, monsoon",Asia,2.915910098,28.66429395
+697,301,Sri Lanka dry-zone dry evergreen forests,2,Tropical & Subtropical Dry Broadleaf Forests,Indomalayan,Tropical moist forest,"Tropical, savannah",Asia,3.952736433,13.45532035
+315,302,Himalayan subtropical pine forests,3,Tropical & Subtropical Coniferous Forests,Indomalayan,Subtropical mountain system,"Temperate, dry winter, hot summer",Asia,7.172968536,142.2219013
+398,303,Luzon tropical pine forests,3,Tropical & Subtropical Coniferous Forests,Indomalayan,Tropical mountain system,"Temperate, dry winter, warm summer",Asia,0.5983973519,5.91341988
+497,304,Northeast India-Myanmar pine forests,3,Tropical & Subtropical Coniferous Forests,Indomalayan,Tropical mountain system,"Temperate, dry winter, hot summer",Asia,0.8694958104,7.11310003
+712,305,Sumatran tropical pine forests,3,Tropical & Subtropical Coniferous Forests,Indomalayan,Tropical mountain system,"Tropical, rainforest",Asia,0.2237238704,5.584653588
+643,324,Sonoran-Sinaloan subtropical dry forest,2,Tropical & Subtropical Dry Broadleaf Forests,Nearctic,Tropical dry forest,"Arid, steppe, hot",North America,4.670305392,51.8198853
+72,325,Bermuda subtropical conifer forests,3,Tropical & Subtropical Coniferous Forests,Nearctic,Subtropical humid forest,"Temperate, no dry season, hot summer",North America,0.003771452835,0.7460254202
+631,326,Sierra Madre Occidental pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Nearctic,Subtropical mountain system,"Temperate, dry winter, warm summer",North America,19.60170212,218.0233649
+632,327,Sierra Madre Oriental pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Nearctic,Subtropical mountain system,"Arid, steppe, cold",North America,5.845673791,123.1738559
+22,439,Alto Paraná Atlantic forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Temperate, no dry season, hot summer",South America,42.7425629,205.7409394
+39,440,Araucaria moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Subtropical humid forest,"Temperate, no dry season, warm summer",South America,19.521012,68.50344937
+48,441,Atlantic Coast restingas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Temperate, no dry season, hot summer",South America,0.7008391211,21.93713496
+59,443,Bahia interior forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,19.60618304,90.97787058
+77,444,Bolivian Yungas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",South America,7.609316251,27.52588743
+87,445,Caatinga Enclaves moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",South America,0.3891081024,7.94703762
+102,446,Caqueta moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,14.89993586,104.7266113
+111,447,Catatumbo moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,1.871314835,25.01820703
+113,448,Cauca Valley montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",South America,2.602889592,39.89582467
+115,449,Cayos Miskitos-San Andrés and Providencia moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, monsoon",North America,0.007913906191,0.797686193
+119,450,Central American Atlantic moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,7.495781613,68.53990626
+121,451,Central American montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",North America,1.112008228,46.090911
+163,452,Chiapas montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",North America,0.4883428209,15.96627154
+166,453,Chimalapas montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, savannah",North America,0.1759353991,3.486233419
+169,454,Chocó-Darién moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,5.989172819,46.34013994
+173,455,Cocos Island moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical shrubland,"Tropical, rainforest",North America,0.002021068457,0.2264025198
+183,456,Cordillera La Costa montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,1.178531032,15.08281279
+184,457,Cordillera Oriental montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, monsoon",South America,5.525292193,69.89909075
+186,458,Costa Rican seasonal moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,0.8797167419,14.00948902
+194,459,Cuban moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",North America,1.857124464,56.54070706
+231,460,Eastern Cordillera Real montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",South America,8.306144445,119.5523388
+244,461,Eastern Panamanian montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,0.2486407781,11.42292223
+266,462,Fernando de Noronha-Atol das Rocas moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,0.001532696382,0.2371707237
+290,463,Guianan freshwater swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, rainforest",South America,0.6277978636,7.105586821
+291,464,Guianan Highlands moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,11.89485147,275.358254
+292,465,Guianan lowland moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,38.80595669,77.14766304
+293,466,Guianan piedmont moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,18.73099894,193.810862
+301,467,Gurupa várzea,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,0.8032061538,12.69790444
+318,468,Hispaniolan moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,3.929610408,42.41271589
+340,469,Iquitos várzea,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,9.362606026,241.136827
+345,470,Isthmian-Atlantic moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,4.816350179,51.1873926
+346,471,Isthmian-Pacific moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,2.395494727,31.21713713
+351,472,Jamaican moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,0.706242315,5.115833439
+352,473,Japurá-Solimões-Negro moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,21.82050709,78.18952215
+358,474,Juruá-Purus moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,19.70891998,66.89478162
+387,475,Leeward Islands moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,0.08352929988,3.82612916
+406,476,Madeira-Tapajós moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",South America,58.99584357,115.8439997
+410,477,Magdalena Valley montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",South America,8.540413367,86.46280983
+408,478,Magdalena-Urabá moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,6.274238078,48.5742828
+422,479,Marañón dry forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, savannah",South America,0.925466607,12.29944801
+420,480,Marajó várzea,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,7.175933983,53.83165411
+427,481,Mato Grosso tropical dry forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",South America,34.04026193,166.3303558
+452,482,Monte Alegre várzea,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,5.422302549,77.52659288
+465,483,Napo moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,20.37900855,136.6316556
+469,484,Negro-Branco moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,16.34128624,67.399261
+500,485,Northeast Brazil restingas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,0.8142550738,11.08894789
+528,486,Northwest Andean montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, rainforest",South America,6.578102752,93.16857979
+537,487,Oaxacan montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",North America,0.6476822497,16.23632568
+543,488,Orinoco Delta swamp forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, rainforest",South America,2.303733243,17.97065899
+556,489,Pantanos de Centla,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,1.464108001,8.879024245
+557,490,Pantepui forests & shrublands,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, rainforest",South America,4.131773211,97.5977172
+567,492,Pernambuco interior forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",South America,1.85829428,19.53314588
+568,493,Peruvian Yungas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",South America,15.38677783,135.2808458
+569,494,Petén-Veracruz moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,12.62532363,57.48000316
+577,495,Puerto Rican moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,0.6411087648,5.109333223
+580,496,Purus várzea,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,14.41017122,274.4176787
+579,497,Purus-Madeira moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,14.18181631,41.06265781
+598,498,Rio Negro campinarana,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,7.801425622,82.13310205
+608,499,Santa Marta montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",South America,0.3939492413,12.70661869
+627,501,Sierra de los Tuxtlas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,0.332494311,3.21062545
+628,502,Sierra Madre de Chiapas moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",North America,0.942549384,13.65483963
+640,503,Solimões-Japurá moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,13.57269306,103.530662
+674,504,Southern Andean Yungas,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, hot summer",South America,6.640495354,53.24389936
+690,505,Southwest Amazon moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,61.58659966,247.1532878
+724,506,Talamancan montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,1.339367708,36.135686
+727,507,Tapajós-Xingu moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,27.3803363,33.07292584
+836,508,Tocantins/Pindare moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,15.6842916,25.34800641
+840,509,Trindade-Martin Vaz Islands tropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,0.0008014296206,0.1653171224
+754,510,Trinidad and Tobago moist forest,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,0.3899353045,4.927199825
+761,511,Uatumã-Trombetas moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,38.19651472,87.25094538
+762,512,Ucayali moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",South America,9.380075133,87.27936326
+770,513,Venezuelan Andes montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, savannah",South America,2.405430542,37.29648654
+772,514,Veracruz moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,6.030820967,34.59559154
+773,515,Veracruz montane forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Subtropical mountain system,"Temperate, dry winter, hot summer",North America,0.4282915267,6.432334921
+785,516,Western Ecuador moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",South America,2.759087053,32.32053081
+800,517,Windward Islands moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, rainforest",North America,0.1687566346,4.259741518
+803,518,Xingu-Tocantins-Araguaia moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,21.64946588,87.89853145
+810,519,Yucatán moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,5.968649511,27.74110462
+37,520,Apure-Villavicencio dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,5.587564523,44.5407816
+61,521,Bajío dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Subtropical steppe,"Temperate, dry winter, hot summer",North America,3.236377222,28.6823086
+63,522,Balsas dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,5.324417969,67.20694452
+76,523,Bolivian montane dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",South America,6.241568261,53.04227904
+820,524,Brazilian Atlantic dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",South America,9.54132399,80.04492818
+86,525,Caatinga,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Arid, steppe, hot",South America,60.15558118,113.6964549
+112,526,Cauca Valley dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, rainforest",South America,0.5962340378,19.56997897
+120,527,Central American dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,5.654780132,96.74905205
+162,528,Chiapas Depression dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,1.181290127,13.57449336
+168,529,Chiquitano dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,19.41697489,86.08905715
+193,530,Cuban dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,5.737271802,68.76002774
+245,531,Ecuadorian dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",South America,1.721887909,14.68237255
+317,532,Hispaniolan dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,1.324415884,29.19762213
+344,533,Islas Revillagigedo dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Arid, steppe, hot",North America,0.01828535468,0.8872033164
+349,534,Jalisco dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,2.243022977,32.97648019
+350,535,Jamaican dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, monsoon",North America,0.1970781894,7.763266676
+386,536,Lara-Falcón dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",South America,1.395106535,6.197471789
+844,537,Lesser Antillean dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, rainforest",North America,0.05340682075,6.348067087
+409,538,Magdalena Valley dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, monsoon",South America,1.59185033,22.5035022
+419,539,Maracaibo dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",South America,2.48138889,23.22044204
+421,540,Maranhão Babaçu forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,11.53896904,28.05098922
+553,541,Panamanian dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,0.4174316893,8.143050343
+562,542,Patía valley dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical mountain system,"Tropical, monsoon",South America,0.1837504582,7.458199868
+576,543,Puerto Rican dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,0.1084765662,4.883473181
+625,544,Sierra de la Laguna dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Arid, desert, hot",North America,0.3515626889,7.908788694
+635,545,Sinaloan dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Arid, steppe, hot",North America,6.884547586,112.3430556
+636,546,Sinú Valley dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",South America,2.052206555,20.89708391
+686,547,Southern Pacific dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical dry forest,"Tropical, savannah",North America,3.581219379,53.82886427
+843,548,Trinidad and Tobago dry forest,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, monsoon",South America,0.02234002923,1.687165436
+759,549,Tumbes-Piura dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical shrubland,"Arid, desert, hot",South America,3.352795858,27.09599067
+771,550,Veracruz dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical rainforest,"Tropical, savannah",North America,0.567820158,4.060014137
+809,551,Yucatán dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,4.29582393,17.04470401
+833,552,Bahamian pineyards,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,0.6107934864,38.34189803
+122,553,Central American pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical moist forest,"Tropical, savannah",North America,9.312384727,130.8311693
+195,554,Cuban pine forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical mountain system,"Tropical, savannah",North America,0.5599232836,19.93460782
+319,555,Hispaniolan pine forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical mountain system,"Temperate, no dry season, warm summer",North America,0.9909923325,11.39225831
+626,556,Sierra de la Laguna pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical dry forest,"Arid, steppe, hot",North America,0.09376217396,1.593231748
+629,557,Sierra Madre de Oaxaca pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical mountain system,"Temperate, dry winter, warm summer",North America,1.21525336,24.17389326
+630,558,Sierra Madre del Sur pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Tropical mountain system,"Tropical, savannah",North America,5.184471129,68.95220499
+751,559,Trans-Mexican Volcanic Belt pine-oak forests,3,Tropical & Subtropical Coniferous Forests,Neotropic,Subtropical mountain system,"Temperate, dry winter, warm summer",North America,7.935811893,105.2582183
+106,618,Carolines tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.04725113888,4.826498536
+146,619,Central Polynesian tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, savannah",Oceania,0.049811343,6.03252226
+178,620,Cook Islands tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.01838390149,1.659267802
+243,621,Eastern Micronesia tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.04330569946,18.41977579
+268,622,Fiji tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.9844643357,32.38076141
+308,623,Hawai'i tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical mountain system,"Tropical, rainforest",North America,0.5815044895,10.94309576
+371,624,Kermadec Islands subtropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Temperate, no dry season, hot summer",Oceania,0.003134465505,0.3758766827
+424,625,Marquesas tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.08841730849,4.637366455
+538,626,Ogasawara subtropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Subtropical humid forest,"Temperate, no dry season, hot summer",Oceania,0.008698854102,1.632945733
+549,627,Palau tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.03765837991,2.990107266
+590,628,Rapa Nui and Sala y Gómez subtropical forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Subtropical humid forest,"Tropical, rainforest",Oceania,0.01620589104,0.6099794077
+604,629,Samoan tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.2576476,5.255970083
+638,630,Society Islands tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.1378117413,6.677181865
+745,631,Tongan tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.0807927639,6.739067568
+757,632,Tuamotu tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.08042501058,24.50801548
+758,633,Tubuai tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.01261504272,1.48456785
+795,634,Western Polynesian tropical moist forests,1,Tropical & Subtropical Moist Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.007572188189,2.731114739
+267,635,Fiji tropical dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.5856708583,10.07930702
+305,636,Hawai'i tropical dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Oceania,Tropical mountain system,"Tropical, savannah",North America,0.5714728792,19.26429142
+423,637,Marianas tropical dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.08657572617,4.311752512
+805,638,Yap tropical dry forests,2,Tropical & Subtropical Dry Broadleaf Forests,Oceania,Tropical rainforest,"Tropical, rainforest",Oceania,0.008354724209,0.9608555137
+298,642,Guizhou Plateau broadleaf and mixed forests,1,Tropical & Subtropical Moist Broadleaf Forests,Palearctic,Subtropical humid forest,"Temperate, no dry season, hot summer",Asia,24.73046904,39.02952429
+811,643,Yunnan Plateau subtropical evergreen forests,1,Tropical & Subtropical Moist Broadleaf Forests,Palearctic,Subtropical mountain system,"Temperate, dry winter, warm summer",Asia,21.52938439,29.7124087

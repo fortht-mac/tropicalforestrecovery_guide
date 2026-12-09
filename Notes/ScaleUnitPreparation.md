@@ -138,12 +138,15 @@ max([('Tropical, rainforest',!VALUE_1!),('Tropical, monsoon',!VALUE_2!),('Tropic
 The complete resultant table is available as both a
 [shapefile](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip)
 (with .shp and dependencies in a .zip folder) and an exported [.csv
-table](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.csv)
-, both in the AccompanyingFiles folder in this repository.
+table](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.csv),
+both in the AccompanyingFiles folder in this repository.
 
 The shapefile was used in an ArcGIS Pro project for cartographic
 visualization. It was also imported into Google Earth Engine as an
 asset, through which each Ecoregion was selected and processed.
 
-The .csv table was stored in Google Drive, which is necessary for
-referencing it through the Google Colab processing script.
+The .csv table has been cleaned so that ID numbers are stored as text
+(to avoid decimals) and the table is sorted by ascending Ecoregion ID.
+The table must be stored in Google Drive (or manually imported into
+Google Colab) so that it can be referenced through the Google Colab
+processing script.
