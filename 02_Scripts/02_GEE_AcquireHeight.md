@@ -5,15 +5,23 @@
 In this step, you will export a table of Canopy Top Height,
 Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
+- If you have not yet set up a GEE account/project, you may register
+  [here](https://console.cloud.google.com/earth-engine/configuration).
+
 1.  Open [this code
     link](https://code.earthengine.google.com/df8795960919d024fc6dd1542f484164).
 
     - See the full code below if the link does not work ([jump to
       section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md#full-code)).
-    - \*\*\* ASSET ACQUISITION!!!
-      - If you have not yet set up a GEE account/project, you may
-        register
-        [here](https://console.cloud.google.com/earth-engine/configuration).
+    - Import the following asset to the top of your script:
+      [RESOLVE_Ecoregions_Tropical](https://code.earthengine.google.com/?asset=projects/ee-tessaforth/assets/RESOLVE_Ecoregions_Tropical).
+      - *Note: this contains the same Ecoregion-level spatial data as in
+        [ScaleUnits.zip](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip),
+        but the table is an older version - still using currently during
+        preliminary project phases. If you would like to modify the GEE
+        code with cleaner Zone or Continent data considerations, you may
+        download ScaleUnits.zip and upload it independently as an asset
+        in GEE, substituting that in the script.*
 
 2.  Modify the lines marked with "\>\>\>" at the top of the GEE script
     to set key conditions:
