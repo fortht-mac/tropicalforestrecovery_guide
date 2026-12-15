@@ -91,8 +91,13 @@ can be explored as needed, in any order.
 #  |   └── 02_Datasets.md
 #  |   └── 03_ScriptConventions.md
 #  |   └── DataDictionaries
+#  |       └── DataDictionaryGuide.md
+#  |       └── Dictionary_Colab_Results.csv
+#  |       └── Dictionary_Colab_Sensitivity.csv
+#  |       └── Dictionary_Colab_YearlyStats.csv
 #  |       └── Dictionary_GEE_Biomass.csv
 #  |       └── Dictionary_GEE_Height.csv
+#  |       └── Dictionary_ScaleUnitReference.csv
 #  ├── 02_Scripts
 #  |   └── 01_GEE_AcquireBiomass.md
 #  |   └── 02_GEE_AcquireHeight.md

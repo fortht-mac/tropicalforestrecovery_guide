@@ -1,0 +1,40 @@
+Field,Description,Unit
+scriptconditions,"Scale of analysis (e.g. Ecoregion), Forest growth Metric (e.g. Biomass), Metric data source (e.g. GEDI), Metric parameter (e.g. AGBD)",Metadata
+scaleunit,"The Scale Unit (e.g. a given Ecoregion, a given Continent/Ecological Zone pair) that the following fields pertain to",Identifier
+pri_n,Count of points within Primary Forests for the Scale Unit,Count
+pri_median,"Primary Forest Median: Median Metric value calculated across all Primary Forests, used as the key growth benchmark",Mg/ha (for Biomass) or m (for Height)
+pri_ci95_lower,Lower 95% Confidence Interval of the Primary Forest Median (calculated via the binomial order-statistic method),Mg/ha (for Biomass) or m (for Height)
+pri_ci95_upper,Upper 95% Confidence Interval of the Primary Forest Median (calculated via the binomial order-statistic method),Mg/ha (for Biomass) or m (for Height)
+tmf_n,Count of points within TMF Regrowth forests for the Scale Unit,Count
+reg_slope,Linear Regression slope calculated across Metric medians per year,Mg/ha/yr (for Biomass) or m/yr (for Height)
+reg_slope_se,Standard error of the Linear Regression slope,Mg/ha/yr (for Biomass) or m/yr (for Height)
+reg_int,Linear Regression intercept calculated across Metric medians per year,Mg/ha (for Biomass) or m (for Height)
+reg_int_se,Standard error of the Linear Regression intercept,Mg/ha (for Biomass) or m (for Height)
+reg_r2,"R^2 of the Linear Regression model: general measure of model fitness; how well the age explains the Metric (0-1, the higher, the better)",Unitless
+reg_rmse,"Root Mean Square Error of the Linear Regression model: measure of how far model-predicted values are from measured values (the lower, the better)",Mg/ha (for Biomass) or m (for Height)
+reg_nrmse,Normalized Root Mean Square Error of the Linear Regression model: normalized by the Scale Unit's Primary Forest Median,Ratio
+reg_2p,2-tailed P-value of the Linear Regression model: confidence that there is a significant nonzero trend (<0.05 rejects null hypothesis that the slope is zero),Unitless
+reg_1p,1-tailed right P-value of the Linear Regression model: confidence that there is a significant positive trend (<0.05 rejects null hypothesis that the slope is zero),Unitless
+reg_yr20,"Predicted Metric value after 20 years-of-regrowth, via the Linear Regression model",Mg/ha (for Biomass) or m (for Height)
+reg_yr20_pct,"Predicted percent of the Primary Forest Median reached after 20 years-of-regrowth, via the Linear Regression model",%
+reg_timeto_50pct,"Estimated time taken for Metric values to reach 50% of the Primary Forest Median, via the Linear Regression predicted trajectory",Years
+reg_timeto_75pct,"Estimated time taken for Metric values to reach 75% of the Primary Forest Median, via the Linear Regression predicted trajectory",Years
+reg_timeto_95pct,"Estimated time taken for Metric values to reach 95% of the Primary Forest Median, via the Linear Regression predicted trajectory",Years
+crg_A,"Maximum asymptote value that the Chapman-Richards Growth curve trends towards, set to equal the Primary Forest Median",Mg/ha (for Biomass) or m (for Height)
+crg_k,"Rate parameter of the Chapman-Richards Growth model, influences how quickly the curve reaches the maximum",yr^-1
+crg_k_se,Standard error of the Chapman-Richards Growth k parameter,yr^-1
+crg_m,"Allometric constant of the Chapman-Richards Growth model, influences the shape of the curve and its inflection point",Unitless
+crg_m_se,Standard error of the Chapman-Richards Growth m parameter,Unitless
+crg_b,"Biological constraint of the Chapman-Richards Growth model, influenced by the size at the beginning (similar to the intercept)",Unitless
+crg_b_se,Standard error of the Chapman-Richards Growth b parameter,Unitless
+crg_rmse,"Root Mean Square Error of the Chapman-Richards Growth model: measure of how far model-predicted values are from measured values (the lower, the better)",Mg/ha (for Biomass) or m (for Height)
+crg_nrmse,"Normalized Root Mean Square Error of the Chapman-Richards Growth model: normalized by the Scale Unit's Primary Forest Median, or A parameter",Ratio
+crg_yr20,"Predicted Metric value after 20 years-of-regrowth, via the Chapman-Richards Growth model",Mg/ha (for Biomass) or m (for Height)
+crg_yr20_pct,"Predicted percent of the Primary Forest Median reached after 20 years-of-regrowth, via the Chapman-Richards Growth model",%
+crg_yr20_rate,"Approximate rate of average yearly regrowth between Metric values for years 1 and 20, as they were predicted by the Chapman-Richards Growth model",Mg/ha/yr (for Biomass) or m/yr (for Height)
+crg_timeto_50pct,"Estimated time taken for Metric values to reach 50% of the Primary Forest Median, via the Chapman-Richards Growth predicted trajectory",Years
+crg_timeto_75pct,"Estimated time taken for Metric values to reach 75% of the Primary Forest Median, via the Chapman-Richards Growth predicted trajectory",Years
+crg_timeto_95pct,"Estimated time taken for Metric values to reach 95% of the Primary Forest Median, via the Chapman-Richards Growth predicted trajectory",Years
+data_quality,"Quality Flag for data representation: require sufficient count of Primary and TMF points, sufficient years with >5 footprints, yearly points below Primary Forest Median",Quality Flag
+reg_quality,"Quality Flag for Linear Regression model: require quality data, positive trend, non-minimal growth rate, feasible recovery timeline, passing p-values",Quality Flag
+crg_quality,"Quality Flag for Chapman-Richards Growth model: require quality data, successful curve, positive trend, non-minimal growth rate, feasible recovery timeline",Quality Flag
