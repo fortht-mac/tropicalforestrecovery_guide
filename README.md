@@ -110,6 +110,7 @@ can be explored as needed, in any order.
 #  |   └── ScaleUnits.csv
 #  |   └── ScaleUnits.zip
 #  ├── Notes
+#  |   └── Glossary.md
 #  |   └── RepositorySetup.md
 #  |   └── ScaleUnitPreparation.md
 #  ├── .gitignore
