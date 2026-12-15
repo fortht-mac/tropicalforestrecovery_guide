@@ -26,8 +26,18 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 2.  Modify the lines marked with "\>\>\>" at the top of the GEE script
     to set key conditions:
 
-    - Set the export location in your Google Drive (if you have not made
-      a folder yet, it will create one anew)
+    - Ensure the export location is set appropriately in your Google
+      Drive.
+      - If you followed the [Google Drive setup
+        guidelines](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md)
+        (recommended), the folder location already exists as
+        *YourParentFolder*/GEE/Exports_Height, and there is no need to
+        modify the code.
+        - If there is no pre-existing Exports_Height folder, running the
+          script in GEE will create a new folder, but this may have to
+          be moved in order to run the [Results Processing
+          script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+          in Colab.
 
     ```         
     // >>> Set the Google Drive folder for storing exports >>>
@@ -36,7 +46,7 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
     - Select the Ecoregion you will run this script for by its ID (see
       [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
-      for a complete list)
+      for a complete list).
 
     ```         
     // >>> Choose the Ecoregion to process >>>
@@ -63,8 +73,9 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
 ### Full Code
 
-You may wish to copy/paste the entire code text into GEE's JavaScript
-API (it will not run here).
+You can load this code in GEE using the link above, or you may wish to
+copy/paste the entire code text into GEE's JavaScript API (it will not
+run here).
 
 ```         
 // ________________________________________________________________________________________________________________________________________
