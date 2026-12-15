@@ -71,7 +71,11 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
     GEE will only run 1-3 export tasks at a time, but you can submit
     many at once so that they queue up.
 
-### Full Code
+## Script Outputs
+
+You can find the output tables under your Google Drive, in *YourParentFolder*/GEE/Export_Height.
+
+## Full Code
 
 You can load this code in GEE using the link above, or you may wish to
 copy/paste the entire code text into GEE's JavaScript API (it will not
