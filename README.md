@@ -111,6 +111,7 @@ can be explored as needed, in any order.
 #  |   └── ScaleUnits.zip
 #  ├── Notes
 #  |   └── RepositorySetup.md
+#  |   └── ScaleUnitPreparation.md
 #  ├── .gitignore
 #  ├── README.md
 #  ├── tropicalforestrecovery_guide.Rproj
