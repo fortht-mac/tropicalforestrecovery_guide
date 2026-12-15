@@ -6,7 +6,7 @@ exported as outcomes. They describe the broad shared structure of tables
 that can vary between script runs. See below for a full breakdown of
 what types of tables pertain to each Dictionary.
 
-### Scale Unit Reference
+## Scale Unit Reference
 
 - Dictionary:
   [Dictionary_ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_ScaleUnitReference.csv)
@@ -18,9 +18,9 @@ what types of tables pertain to each Dictionary.
   - File Storage in Google Drive: Save to
     *YourParentFolder*/ReferenceData
 
-### Google Earth Engine Exports
+## Google Earth Engine Exports
 
-#### Biomass
+### Biomass
 
 - Dictionary:
   [Dictionary_GEE_Biomass.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_GEE_Biomass.csv)
@@ -37,7 +37,7 @@ what types of tables pertain to each Dictionary.
     (GEE will automatically create the Exports_Biomass folder, but the
     folder's location should be verified)
 
-#### Height
+### Height
 
 - Dictionary:
   [Dictionary_GEE_Height.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_GEE_Height.csv)
@@ -53,9 +53,9 @@ what types of tables pertain to each Dictionary.
     (GEE will automatically create the Exports_Height folder, but the
     folder's location should be verified)
 
-### Google Colab Exports
+## Google Colab Exports
 
-#### Results
+### Results
 
 - Dictionary:
   [Dictionary_Colab_Results.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_Results.csv)
@@ -71,7 +71,7 @@ what types of tables pertain to each Dictionary.
     *YourParentFolder*/Results/Tables/Biomass or
     *YourParentFolder*/Results/Tables/Height
 
-#### Sensitivity Analyses
+### Sensitivity Analyses
 
 - Dictionary:
   [Dictionary_Colab_Sensitivity.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_Sensitivity.csv)
@@ -87,7 +87,7 @@ what types of tables pertain to each Dictionary.
     *YourParentFolder*/Results/Tables/Biomass or
     *YourParentFolder*/Results/Tables/Height
 
-#### Yearly Statistics
+### Yearly Statistics
 
 - Dictionary:
   [Dictionary_Colab_YearlyStats.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_YearlyStats.csv)
