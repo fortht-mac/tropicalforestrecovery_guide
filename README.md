@@ -90,6 +90,7 @@ can be explored as needed, in any order.
 #  |   └── 01_Workflow.md
 #  |   └── 02_Datasets.md
 #  |   └── 03_ScriptConventions.md
+#  |   └── 04_GoogleDriveStructure.md
 #  |   └── DataDictionaries
 #  |       └── DataDictionaryGuide.md
 #  |       └── Dictionary_Colab_Results.csv
@@ -123,7 +124,7 @@ Below are all the required elements for following through this guide:
 - **01_Documentation:** Get familiar with the workflow, datasets, and how to
   navigate the scripts.
   - $\rightarrow$ 01_Workflow.md $\rightarrow$ 02_Datasets.md
-    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$
+    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$ 04_GoogleDriveStructure.md $\rightarrow$
 - **02_Scripts:** Read and run data acquisition scripts in Google Earth
   Engine (GEE) and a results processing script in Google Colab.
   - $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
