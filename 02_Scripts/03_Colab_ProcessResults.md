@@ -599,7 +599,7 @@ def run_results(SCALEUNIT):
 
 # Establish subsampling conditions 
 ## Number of iterations to run through
-iterations_subsampling = 10
+iterations_subsampling = 100
 ## Fraction of points to sample on each run
 samplefraction_subsampling = 0.1
 
@@ -719,7 +719,7 @@ def run_sensitivity_subsampling(SCALEUNIT, pri_df, tmf_df):
 # Establish bootstrap conditions 
 
 ## Number of iterations to run through
-iterations_bootstrap = 10
+iterations_bootstrap = 100
 
 ## Fraction of points to sample on each run (100% for bootstrap)
 samplefraction_bootstrap = 1.0
