@@ -17,8 +17,6 @@ data sources and clear descriptors, separated_with_underscores. Major
 variable/table field output conventions are detailed in the [Data
 Dictionaries](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation/DataDictionaries).
 
-------------------------------------------------------------------------
-
 ## Prompts / Code to Change
 
 Any prompt for the user to adjust code is indicated near the top with
@@ -49,8 +47,6 @@ variabletochange = 1 # Edit the value
 #variabletotoggle = TRUE # Comment one of these out
 variabletotoggle = FALSE
 ```
-
-------------------------------------------------------------------------
 
 ## Section Breaks, Headers, and Comments
 

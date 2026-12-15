@@ -2,8 +2,8 @@
 
 ## Datasets
 
-*For detailed information on each dataset, see the Documentation*
-$\rightarrow$
+*For detailed information on each dataset included, see the
+Documentation* $\rightarrow$
 [02_Datasets.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/02_Datasets.md)
 *document.*
 
@@ -11,12 +11,11 @@ $\rightarrow$
 
 ### Ecoregions
 
-1.  RESOLVE Ecoregion data was accessed from [Esri's Living
-    Atlas](https://www.arcgis.com/home/item.html?id=37ea320eebb647c6838c23f72abae5ef#overview)
-    (Item ID: 37ea320eebb647c6838c23f72abae5ef).
-2.  The full Ecoregion Feature Class layer (Biomes and Ecoregions 2017)
-    was imported into ArcGIS Pro (Geographic Coordinate System: WGS
-    1984).
+1.  RESOLVE Ecoregion data was accessed from Esri's Living Atlas
+    ([Biomes and Ecoregions
+    2017](https://www.arcgis.com/home/item.html?id=37ea320eebb647c6838c23f72abae5ef#overview)).
+2.  The full Ecoregion Feature Class layer was imported into ArcGIS Pro
+    (Geographic Coordinate System: WGS 1984).
 3.  The dataset was queried to only include Ecoregions in Tropical
     Biomes that were not dominated by Coastal influences:
     - The **Select by Attributes** tool was used to perform an attribute
@@ -30,10 +29,10 @@ $\rightarrow$
 
 ### Ecological Zones
 
-1.  FAO Global Ecological Zone data (2010 second edition) were accessed
-    from the [FAO Data
-    Catalog](https://data.apps.fao.org/catalog/dataset/2fb209d0-fd34-4e5e-a3d8-a13c241eb61b),
-    using the "Download Ecozones 2010 (ESRI Shapefile)" link.
+1.  [FAO Global Ecological Zone data (2010 second
+    edition)](https://data.apps.fao.org/catalog/dataset/2fb209d0-fd34-4e5e-a3d8-a13c241eb61b)
+    were accessed from the FAO Data Catalog, using the "Download
+    Ecozones 2010 (ESRI Shapefile)" link.
 2.  The downloaded .zip file was extracted and imported into ArcGIS Pro
     (Geographic Coordinate System: WGS 1984).
 3.  The **Select by Location** tool was used to select the Ecological
@@ -46,8 +45,8 @@ $\rightarrow$
 
 ### Climate Zones
 
-1.  Köppen-Geiger Climate Zone (v3) data were accessed from the [GLOH20
-    site](https://www.gloh2o.org/koppen/), under "Data access."
+1.  [Köppen-Geiger Climate Zone (v3)](https://www.gloh2o.org/koppen/)
+    data were accessed from the GLOH20 site, under "Data access."
 2.  The downloaded .zip file was extracted and imported into ArcGIS Pro
     (Geographic Coordinate System: WGS 1984). This yielded several
     GeoTIFF files representative of Climate Zones for different year
@@ -56,9 +55,9 @@ $\rightarrow$
 
 ### Continents
 
-1.  World Countries data were accessed from [Esri's Living
-    Atlas](https://mcmaster.maps.arcgis.com/home/item.html?id=ac80670eb213440ea5899bbf92a04998#overview)
-    (Item ID: ac80670eb213440ea5899bbf92a04998).
+1.  [World
+    Countries](https://mcmaster.maps.arcgis.com/home/item.html?id=ac80670eb213440ea5899bbf92a04998#overview)
+    data were accessed from Esri's Living Atlas.
 2.  The Feature Class was reprojected to the WGS 1984 Geographic
     Coordinate System using the Geoprocessing tool **Project.**
 
@@ -137,7 +136,8 @@ max([('Tropical, rainforest',!VALUE_1!),('Tropical, monsoon',!VALUE_2!),('Tropic
 
 The complete resultant table is available as both a
 [shapefile](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip)
-(with .shp and dependencies in a .zip folder) and an exported [.csv
+(with .shp and its associated files in a .zip folder) and an exported
+[.csv
 table](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.csv),
 both in the AccompanyingFiles folder in this repository.
 
@@ -147,6 +147,7 @@ asset, through which each Ecoregion was selected and processed.
 
 The .csv table has been cleaned so that ID numbers are stored as text
 (to avoid decimals) and the table is sorted by ascending Ecoregion ID.
-The table must be [stored in Google Drive](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md) (or manually imported into
-Google Colab) so that it can be referenced through the Google Colab
-processing script.
+The table must be [stored in Google
+Drive](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md)
+(or manually imported into Google Colab) so that it can be referenced
+through the Google Colab processing script.

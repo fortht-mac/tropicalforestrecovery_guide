@@ -86,17 +86,17 @@ Google Drive structure to store your files in.
 #  |           └── SCALE_Height_Source_YearlyStats.csv
 ```
 
-\* XXX is a placeholder for a 3-digit unique Ecoregion ID. There will be
-repeat files for each of many Ecoregions, as the GEE script is
-iteratively run.
+*\* XXX is a placeholder for a 3-digit unique Ecoregion ID. There will
+be repeat files for each of many Ecoregions, as the GEE script is
+iteratively run.*
 
-\*\* Each folder, broken down by Metric and Scale, will contain many PNG
-images of results figures, following a naming structure that lists an an
-abbreviation for the Scale (e.g. ECO for Ecoregion, CEZ for
+*\*\* Each folder, broken down by metric and scale, will contain many
+PNG images of results figures, following a naming structure that lists
+an an abbreviation for the scale (e.g. ECO for Ecoregion, CEZ for
 Continent/Ecological Zone), a unique identifier for a Scale Unit being
-processed, the Metric (Biomass or Height), the Source (e.g. GEDI or an
+processed, the metric (Biomass or Height), the source (e.g. GEDI or an
 Alternative source), and the statistical model used to generate trends
-and trajectory results.
+and trajectory results.*
 
-\*\*\* Will repeat for each unique permutation of Scale, Metric, and
-Source (e.g. ECO_Biomass_GEDI_Results.csv)
+*\*\*\* Will repeat for each unique permutation of scale, metric, and
+source (e.g. ECO_Biomass_GEDI_Results.csv)*

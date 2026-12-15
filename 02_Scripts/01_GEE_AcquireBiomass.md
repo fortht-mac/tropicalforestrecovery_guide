@@ -73,7 +73,8 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
 ## Script Outputs
 
-You can find the output tables under your Google Drive, in *YourParentFolder*/GEE/Export_Biomass.
+You can find the output tables under your Google Drive, in
+*YourParentFolder*/GEE/Export_Biomass.
 
 ## Full Code
 

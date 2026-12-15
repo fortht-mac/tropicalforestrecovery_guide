@@ -14,29 +14,63 @@ use for the analysis.
   project Parent Folder, so if you choose to make changes to the
   recommended structure, you must update the Colab code accordingly.
 
-1. Open [this code link](https://colab.research.google.com/drive/1wS-8xJMoJv5QhnMSQDxW_PxQgs4JhCkA?usp=sharing).
+1.  Open [this code
+    link](https://colab.research.google.com/drive/1wS-8xJMoJv5QhnMSQDxW_PxQgs4JhCkA?usp=sharing).
 
     - See the full code below if the link does not work ([jump to
       section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md#full-code)).
 
-2. Modify the lines marked with "\>\>\>" near the top of the Colab script to set key conditions:
+2.  Modify the lines marked with "\>\>\>" near the top of the Colab
+    script to set key conditions. Keep the condition you'd like enabled
+    active, and comment out the rest.
 
-3. Click "Run All" at the top of the IDE.
+```         
+# >>> Choose the forest growth metric >>>
+metric = 'biomass'
+#metric = 'height'
+```
 
-4. You will be prompted to connect your Google Drive to the script. Accept and proceed so that the script runs. This can take up to 30 minutes depending on the chosen scale of analysis and sensitivity analysis parameters.
+```         
+# >>> Choose the data source for the growth metric >>>
+source = 'gedi' # GEDI L4A for biomass, GEDI L2A for height
+#source = 'alternative' # CCI for biomass, LCLUC for height
+```
 
-5. When the script finishes, you can also continue to run the script after tweaking different conditions at the top. If you run the same script twice (with the same conditions), any existing output files will refresh (or be updated if any script conditions were changed or new Ecoregions were exported from GEE).
+```         
+# >>> Choose the scale of analysis >>>
+#scale = 'Ecoregion'
+scale = 'Ecological Zone'
+#scale = 'Continent/Ecological Zone'
+#scale = 'Climate Zone'
+#scale = 'Continent/Climate Zone'
+```
+
+3.  Click "Run All" at the top of the IDE.
+
+4.  You will be prompted to connect your Google Drive to the script.
+    Accept and proceed so that the script runs. This can take up to 30
+    minutes depending on the chosen scale of analysis and sensitivity
+    analysis parameters.
+
+5.  When the script finishes, you can also continue to run the script
+    after tweaking different conditions at the top. If you run the same
+    script twice (with the same conditions), any existing output files
+    will refresh (or be updated if any script conditions were changed or
+    new Ecoregions were exported from GEE).
 
 ## Script Outputs
 
-You can find the output tables and figures under your Google Drive, in *YourParentFolder*/Results.
+You can find the output tables and figures under your Google Drive, in
+*YourParentFolder*/Results.
 
 ## Full Code
 
-You can load this code in Colab's Python IDE using the link above, or for an internal reference, you may wish to view the code here (it will not
-run here). Note that the version pasted below approximates for the code blocks that the original script is broken up into.
+You can load this code in Colab's Python IDE using the link above, or
+for an internal reference, you may wish to view the code here (it will
+not run here). Note that the version pasted below approximates for the
+code blocks that the original script is broken up into.
 
-```
+```         
 # >>> Set the parent folder >>>
 
 PARENTFOLDER = '/content/drive/MyDrive/Education/.McMaster/Thesis/TropicalForestRecovery' # Google Drive file path where all GEE exports and reference tables are stored
@@ -1485,5 +1519,4 @@ plt.show()
 # ==================== Next Cell ====================
 
 Sensitivity_All
-
 ```

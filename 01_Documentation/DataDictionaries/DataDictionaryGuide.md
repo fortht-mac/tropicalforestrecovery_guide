@@ -1,10 +1,10 @@
 # Data Dictionary Guide
 
-The CSV files in this folder provide detailed context, descriptions, and
-units for all fields within the major tables used in this analysis, and
-exported as outcomes. They describe the broad shared structure of tables
-that can vary between script runs. See below for a full breakdown of
-what types of tables pertain to each Dictionary.
+The CSV files in this subfolder provide detailed context, descriptions,
+and units for all fields within the major tables used in this analysis,
+and exported as outcomes. They describe the broad shared structure of
+tables that can vary between script runs. See below for a full breakdown
+of what types of tables pertain to each Dictionary.
 
 ## Scale Unit Reference
 

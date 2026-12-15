@@ -29,7 +29,7 @@
 
 - **Metric:** Variable that forest regrowth is measured through, either
   Biomass or Height.
-- **Metric Source:** Data source that Metric values are derived from,
+- **Metric Source:** Data source that metric values are derived from,
   primarily GEDI, or an alternative source.
 - **Scale:** Scale of analysis. From finest to coarsest: Ecoregion,
   Continent/Ecological Zone, Continent/Climate Zone, Ecological Zone,

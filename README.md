@@ -3,15 +3,15 @@
 Tessa Forth ([Remote Sensing Laboratory of
 McMaster](https://remotesensing-mcmaster.org/))
 
-Welcome! This is a methodological guide for studying tropical forest
-recovery through remote sensing. This is part of an M.Sc. thesis project
-affiliated with McMaster University’s School of Earth, Environment and
-Society. This repository and guide were created as the final deliverable
-for the course
+Welcome! This is a guide for studying tropical forest recovery via
+remote sensing. This is part of an M.Sc. thesis project affiliated with
+McMaster University’s School of Earth, Environment and Society. This
+repository and guide were created as the final deliverable for the
+course
 [GEO-712](https://github.com/paezha/Reproducible-Research-Workflow).
 
 Below, find an introductory summary of the project and learn how to
-navigate this repository *([jump to
+navigate this guide *([jump to
 section](https://github.com/fortht-mac/tropicalforestrecovery_guide#navigating-this-guide))*.
 
 ------------------------------------------------------------------------
@@ -59,28 +59,28 @@ and will bring novel pan-tropical detail to offer unprecedented insight
 into why some tropical forests may fail to recover. The biomass-age
 modelling approach and multi-source synthesis expand how far back we can
 monitor biomass at large scales. Findings will support the global need
-for dynamic forest C inventories and inform ecoregion-specific
-priorities for conservation and restoration.
+for dynamic forest C inventories and inform region-specific priorities
+for conservation and restoration.
 
 ------------------------------------------------------------------------
 
 ## Navigating this Guide
 
-This repository provides all the resources needed to replicate the
-study’s methods, as of Fall 2026. It starts with data acquisition, leads
-to data filtering and post-processing, and ends with preliminary
-visualization.
+This repository provides resources to replicate the study’s methods, as
+of Fall 2026. It starts with data acquisition, leads to data filtering
+and post-processing, and ends with generating preliminary results and
+visuals.
 
 ### Getting Started
 
 The first step is to read through this README to learn about the project
 and how to navigate this guide. So, you’re in the right place to start!
 
-Moving forward, this repository is designed for you to open folders and
-files in the order of how they are numbered. You should open each folder
-in sequence, then explore internal files and sub-folders in their own
-order, then proceed out to the next larger folder. Anything not numbered
-can be explored as needed, in any order.
+Moving forward, this repository is designed for you to open numbered
+folders and files in order. Follow the order of outermost folders first,
+then if there are numbered items within, explore these in order before
+proceeding back out. Items without numbers can be explored as needed, in
+any order.
 
 #### Repository Structure
 
@@ -123,16 +123,23 @@ can be explored as needed, in any order.
 Below are all the required elements for following through this guide:
 
 - README.md $\rightarrow$
-- **01_Documentation:** Get familiar with the workflow, datasets, and how to
-  navigate the scripts.
+- **01_Documentation:** Get familiar with the workflow, datasets, and
+  how to navigate the scripts and set up file storage.
   - $\rightarrow$ 01_Workflow.md $\rightarrow$ 02_Datasets.md
-    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$ 04_GoogleDriveStructure.md $\rightarrow$
+    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$
+    04_GoogleDriveStructure.md $\rightarrow$
 - **02_Scripts:** Read and run data acquisition scripts in Google Earth
   Engine (GEE) and a results processing script in Google Colab.
   - $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
     02_GEE_AcquireHeight.md $\rightarrow$ 03_Colab_ProcessResults.md
     $\rightarrow$
 - **03_OutputSamples:** Explore example figures and tables as desired.
+
+Additional files include data dictionaries (useful for navigating
+tabular data), a glossary of terms, accompanying files with spatial data
+and metadata for processing at different scales, notes on how the
+aforementioned data was prepared, and notes on how this repository was
+set up.
 
 ### The Outcome
 
@@ -143,5 +150,6 @@ show can be customized:
 
 - You can frame growth as Biomass or as Height.
 - You can compare multiple data sources’ outputs for either metric.
-- You can generate results across different scales: Ecoregions, Global
-  Ecological Zones, Ecological Zones by Continent, Climate Zones, or Climate Zones by Continent.
+- You can generate results across different scales of analysis:
+  Ecoregions, Global Ecological Zones, Ecological Zones by Continent,
+  Climate Zones, or Climate Zones by Continent.
