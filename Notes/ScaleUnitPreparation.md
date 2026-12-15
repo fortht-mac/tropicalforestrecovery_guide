@@ -147,6 +147,6 @@ asset, through which each Ecoregion was selected and processed.
 
 The .csv table has been cleaned so that ID numbers are stored as text
 (to avoid decimals) and the table is sorted by ascending Ecoregion ID.
-The table must be stored in Google Drive (or manually imported into
+The table must be [stored in Google Drive](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md) (or manually imported into
 Google Colab) so that it can be referenced through the Google Colab
 processing script.
