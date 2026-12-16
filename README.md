@@ -161,7 +161,8 @@ tables and graphical figures describing the relationship between forest
 age and growth, across all pan-tropical forests. The parameters you show
 can be customized:
 
-- You can frame growth as Biomass or as Height.
+- You can frame growth through one of two "metrics:" Biomass or Height
+  (a key predictor of Biomass).
 - You can compare multiple data sources’ outputs for either metric.
 - You can generate results across different scales of analysis:
   Ecoregions, Global Ecological Zones, Ecological Zones by Continent,
@@ -169,4 +170,12 @@ can be customized:
 
 ------------------------------------------------------------------------
 
-$\rightarrow$ *Next Step: Read [01_Workflow.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)* $\rightarrow$
+------------------------------------------------------------------------
+
+$\rightarrow$ *Next Step: Read
+**01_Documentation/[01_Workflow.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)***
+$\rightarrow$
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------

@@ -63,12 +63,31 @@ scale = 'Ecological Zone'
 You can find the output tables and figures under your Google Drive, in
 *YourParentFolder*/Results.
 
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+$\rightarrow$ *Next Step: Explore your results in Google Drive, or view
+examples of results under*
+[**04_OutputSamples**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/04_OutputSamples).
+See
+**OtherContext/[DataDictionaries](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/OtherContext/DataDictionaries)**
+to help interpret tabular results. $\rightarrow$
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
 ## Full Code
 
 You can load this code in Colab's Python IDE using the link above, or
 for an internal reference, you may wish to view the code here (it will
 not run here). Note that the version pasted below approximates for the
 code blocks that the original script is broken up into.
+
+[*See
+here*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/ScriptConventions.md)
+*for a breakdown of script conventions*.
 
 ```         
 # >>> Set the parent folder >>>

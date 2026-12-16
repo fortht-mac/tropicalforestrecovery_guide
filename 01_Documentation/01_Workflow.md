@@ -1,20 +1,25 @@
 # Workflow
 
-In this workflow, you will acquire data on forest age and biomass (or
-height, a key predictor of biomass) within naturally regrowing tropical
-forests, as well as biomass (or height) for nearby primary forests. You
-will use these data to model trends in forest regrowth by year, and
-relate these to primary forest values to quantify recovery trajectories.
+In this workflow, you will acquire data on growth metric (biomass or
+height) within naturally regrowing tropical forests of different ages,
+as well as for nearby primary forests. You will use these data to model
+trends in forest regrowth by year, and relate these to primary forest
+values to quantify recovery trajectories.
 
-Data acquisition and preprocessing occurs on Google Earth Engine (GEE).
-Processing results and visualizations occurs on Google Colab.
+Data acquisition and preprocessing occurs on [Google Earth
+Engine](https://code.earthengine.google.com/) (GEE) using JavaScript.
+Processing results and visualizations occurs on [Google
+Colab](https://colab.research.google.com/) using a Python Jupyter
+notebook.
 
 When you have familiarized yourself with this project's conventions (by
-reading all the files in
-[**01_Documentation**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation)),
+reading all the files in the
+[**01_Documentation**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation)folder),
 you may proceed to carry out the following workflow:
 
-## Data Acquisition on Google Earth Engine
+------------------------------------------------------------------------
+
+## Data Acquisition on GEE
 
 *There are two scripts, one for Biomass and one for Height. Their
 function is essentially equivalent, but they reference [different
@@ -34,8 +39,9 @@ to retrieve their respective metrics.*
             any pixel with Anthropogenic Influence is kept.
         4.  Gather raster data for deriving forest age. The key dataset
             for this is the [EC JRC Tropical Moist Forests (TMF) Annual
-            Change Collection](#0), which is processed in the following
-            way:
+            Change
+            Collection](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/02_Datasets.md),
+            which is processed in the following way:
             1.  Select pixels that were classified as Regrowth in 2020.
             2.  Loop through years in descending order (2020, 2019,
                 2018, ..., 1990) and collect pixels where Regrowth was
@@ -130,3 +136,15 @@ to retrieve their respective metrics.*
         9.  Export all results tables and figures to Google Drive.
 2.  Repeat running the script for any combination of growth metric,
     metric data source, and scale of analysis, as desired.
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+$\rightarrow$ *Next Step: Read
+**01_Documentation/[02_Datasets.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/02_Datasets.md)***
+$\rightarrow$
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------

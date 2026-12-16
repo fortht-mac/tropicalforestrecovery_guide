@@ -2,8 +2,10 @@
 
 ## Process
 
-In this step, you will export a table of Aboveground Biomass,
-Years-Of-Regrowth, & context data for one Ecoregion at a time.
+This step will will export tables of Aboveground Biomass,
+Years-Of-Regrowth, & context data for Primary Forests and TMF Regrowth
+forests, running a script for one Ecoregion at a time. Biomass is the
+key variable in this project.
 
 - If you have not yet set up a GEE account/project, you may register
   [here](https://console.cloud.google.com/earth-engine/configuration).
@@ -11,31 +13,33 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 1.  Open [this code
     link](https://code.earthengine.google.com/80099ef27cfaac92d96a0146d0c7faa0).
 
-    - See the full code below if the link does not work ([jump to
-      section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md#full-code)).
-    - Import the following asset to the top of your script:
-      [RESOLVE_Ecoregions_Tropical](https://code.earthengine.google.com/?asset=projects/ee-tessaforth/assets/RESOLVE_Ecoregions_Tropical).
-      - *Note: this contains the same Ecoregion-level spatial data as in
-        [ScaleUnits.zip](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip),
-        but the table is an older version - still using currently during
-        preliminary project phases. If you would like to modify the GEE
-        code with cleaner Zone or Continent data considerations, you may
-        download ScaleUnits.zip and upload it independently as an asset
-        in GEE, substituting that in the script.*
+    - See the full code below if the link does not work ([*jump to
+      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md#full-code)).
+    - Import the following asset to the top of the script:
+      [**RESOLVE_Ecoregions_Tropical**](https://code.earthengine.google.com/?asset=projects/ee-tessaforth/assets/RESOLVE_Ecoregions_Tropical)**.**
+      - *Note: this asset contains the same Ecoregion-level spatial data
+        as in
+        [**ScaleUnits.zip**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip)**,**
+        but the asset's table is an older version - still using
+        currently during preliminary project phases. If you would like
+        to modify the GEE code with cleaner Zone or Continent data
+        considerations, you may download **ScaleUnits.zip** and upload
+        it independently as an asset in GEE, substituting that in the
+        script.*
 
-2.  Modify the lines marked with "\>\>\>" at the top of the GEE script
-    to set key conditions:
+2.  Modify the lines marked with `>>>` at the top of the GEE script to
+    set key conditions:
 
     - Ensure the export location is set appropriately in your Google
       Drive.
       - If you followed the [Google Drive setup
         guidelines](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md)
         (recommended), the folder location already exists as
-        *YourParentFolder*/GEE/Exports_Biomass, and there is no need to
-        modify the code.
+        ***ParentFolder*****/GEE/Exports_Biomass**, and there is no need
+        to modify the code.
         - If there is no pre-existing Exports_Biomass folder, running
           the script in GEE will create a new folder, but this may have
-          to be moved in order to run the [Results Processing
+          to be moved in order to run the [results processing
           script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
           in Colab.
 
@@ -45,7 +49,7 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
     ```
 
     - Select the Ecoregion you will run this script for by its ID (see
-      [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
+      [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
       for a complete list).
 
     ```         
@@ -58,10 +62,10 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 4.  Click to open the **Tasks** tab on the right. You will see that two
     tasks are pending:
 
-- EXP\_\_\_Ecoregion_XXX_Biomass_Pri: All point data (biomass and
+- **EXP\_\_\_Ecoregion_XXX_Biomass_Pri:** All point data (biomass and
   context) within Primary Forest pixels
-- EXP\_\_\_Ecoregion_XXX_Biomass_TMF: All point data (biomass, age, and
-  context) within Tropical Moist Forest Regrowth pixels
+- **EXP\_\_\_Ecoregion_XXX_Biomass_TMF:** All point data (biomass, age,
+  and context) within Tropical Moist Forest Regrowth pixels
 
 5.  Click **Run All** to begin processing both data tables. This can
     take anywhere from a few minutes to several hours, depending on how
@@ -69,18 +73,44 @@ Years-Of-Regrowth, & context data for one Ecoregion at a time.
 
 6.  You can continue running this script for different Ecoregion IDs.
     GEE will only run 1-3 export tasks at a time, but you can submit
-    many at once so that they queue up.
+    many at once so that they queue up. Note that to export every
+    Ecoregion efficiently, a [GEE Partner
+    Tier](https://developers.google.com/earth-engine/guides/noncommercial_tiers)
+    project may be necessary - but subsamples of the full Ecoregion list
+    should run fine on any tier account.
 
 ## Script Outputs
 
 You can find the output tables under your Google Drive, in
-*YourParentFolder*/GEE/Export_Biomass.
+***ParentFolder*****/GEE/Export_Biomass.**
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+$\rightarrow$ *Next Step:* $\rightarrow$
+
+- *Proceed to
+  **03_Scripts/[02_GEE_AcquireHeight.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/02_GEE_AcquireHeight.md)**
+  if you would like to supplement a Biomass analysis with Height values,
+  too (optional).*
+
+- *Otherwise, proceed to
+  **03_Scripts/[03_Colab_ProcessResults.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)***.
+
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------
 
 ## Full Code
 
 You can load this code in GEE using the link above, or you may wish to
 copy/paste the entire code text into GEE's JavaScript API (it will not
 run here).
+
+[*See
+here*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/ScriptConventions.md)
+*for a breakdown of script conventions*.
 
 ```         
 // ________________________________________________________________________________________________________________________________________
