@@ -18,7 +18,7 @@ use for the analysis.
     link](https://colab.research.google.com/drive/1wS-8xJMoJv5QhnMSQDxW_PxQgs4JhCkA?usp=sharing).
 
     - See the full code below if the link does not work ([*jump to
-      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md#full-code)).
+      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md#full-code)).
 
 2.  Modify the lines marked with `>>>` near the top of the Colab
     script to set key conditions. Keep the condition you'd like enabled
