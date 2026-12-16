@@ -141,7 +141,7 @@ Below are all the required elements for following through this guide:
   - **ScaleUnits.zip** is provided for context, and may be downloaded,
     extracted, and uploaded to Google Earth Engine as an asset (or
     another GIS software for visualization), but is not required.
-- $\rightarrow$ **02_Scripts:** Read and run data acquisition scripts in
+- $\rightarrow$ **03_Scripts:** Read and run data acquisition scripts in
   Google Earth Engine (GEE) and a results processing script in Google
   Colab.
   - $\rightarrow$ **01_GEE_AcquireBiomass.md** $\rightarrow$
@@ -166,3 +166,7 @@ can be customized:
 - You can generate results across different scales of analysis:
   Ecoregions, Global Ecological Zones, Ecological Zones by Continent,
   Climate Zones, or Climate Zones by Continent.
+
+------------------------------------------------------------------------
+
+#### $\rightarrow$ *Next Step: Read [01_Workflow.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)* $\rightarrow$
