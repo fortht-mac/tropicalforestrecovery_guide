@@ -40,7 +40,7 @@ to retrieve their respective metrics.*
         4.  Gather raster data for deriving forest age. The key dataset
             for this is the [EC JRC Tropical Moist Forests (TMF) Annual
             Change
-            Collection](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/02_Datasets.md),
+            Collection](https://forobs.jrc.ec.europa.eu/TMF/data),
             which is processed in the following way:
             1.  Select pixels that were classified as Regrowth in 2020.
             2.  Loop through years in descending order (2020, 2019,
@@ -110,7 +110,7 @@ to retrieve their respective metrics.*
             Chapman-Richards Growth model.
             1.  Calculate model parameters according to their
                 [respective
-                functions](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/Notes/Glossary.md).
+                functions](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/Glossary.md).
             2.  Calculate statistical measures of model performance
                 (e.g. standard error, Root Mean Square Error, etc.).
             3.  Use the models to predict regrowth trajectories: growth
