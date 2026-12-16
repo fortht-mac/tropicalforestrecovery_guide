@@ -110,7 +110,7 @@ to retrieve their respective metrics.*
             Chapman-Richards Growth model.
             1.  Calculate model parameters according to their
                 [respective
-                functions](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/Glossary.md).
+                functions](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/Glossary.md#used-in-results-processing).
             2.  Calculate statistical measures of model performance
                 (e.g. standard error, Root Mean Square Error, etc.).
             3.  Use the models to predict regrowth trajectories: growth
