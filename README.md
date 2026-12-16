@@ -169,4 +169,4 @@ can be customized:
 
 ------------------------------------------------------------------------
 
-#### $\rightarrow$ *Next Step: Read [01_Workflow.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)* $\rightarrow$
+$\rightarrow$ *Next Step: Read [01_Workflow.md](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)* $\rightarrow$
