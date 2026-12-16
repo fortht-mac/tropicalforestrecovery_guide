@@ -9,21 +9,21 @@ of what types of tables pertain to each Dictionary.
 ## Scale Unit Reference
 
 - Dictionary:
-  [Dictionary_ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_ScaleUnitReference.csv)
+  [Dictionary_ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_ScaleUnitReference.csv)
 - File Described:
-  [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
+  [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv)
   - File Access: In this repository, in the
-    [AccompanyingFiles](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/)
+    [02_FilesToDownload](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/02_FilesToDownload)
     folder
   - File Storage in Google Drive: Save to
-    *YourParentFolder*/ReferenceData
+    **ParentFolder/ReferenceData**
 
 ## Google Earth Engine Exports
 
 ### Biomass
 
 - Dictionary:
-  [Dictionary_GEE_Biomass.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_GEE_Biomass.csv)
+  [Dictionary_GEE_Biomass.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_GEE_Biomass.csv)
 - Files Described: Any GEE-exported table of footprint point-level
   Biomass observations across one full Ecoregion, broken down into
   tables for Primary Forests and for Tropical Moist Forest Regrowth
@@ -31,25 +31,25 @@ of what types of tables pertain to each Dictionary.
   - File Naming Structure: Ecoregion_XXX_Biomass_Pri.csv or
     Ecoregion_XXX_Biomass_TMF.csv
   - File Access: Run the
-    [GEE_AcquireBiomass](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md)
+    [GEE_AcquireBiomass](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/01_GEE_AcquireBiomass.md)
     script in Google Earth Engine
-  - File Storage in Google Drive: *YourParentFolder*/GEE/Exports_Biomass
+  - File Storage in Google Drive: **ParentFolder/GEE/Exports_Biomass**
     (GEE will automatically create the Exports_Biomass folder, but the
     folder's location should be verified)
 
 ### Height
 
 - Dictionary:
-  [Dictionary_GEE_Height.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_GEE_Height.csv)
+  [Dictionary_GEE_Height.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_GEE_Height.csv)
 - Files Described: Any GEE-exported table of footprint point-level
   Height observations across one full Ecoregion, broken down into tables
   for Primary Forests and for Tropical Moist Forest Regrowth pixels.
   - File Naming Structure: Ecoregion_XXX_Height_Pri.csv or
     Ecoregion_XXX_Height_TMF.csv
   - File Access: Run the
-    [GEE_AcquireHeight](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireHeight.md)
+    [GEE_AcquireHeight](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/02_GEE_AcquireHeight.md)
     script in Google Earth Engine
-  - File Storage in Google Drive: *YourParentFolder*/GEE/Exports_Height
+  - File Storage in Google Drive: **ParentFolder/GEE/Exports_Height**
     (GEE will automatically create the Exports_Height folder, but the
     folder's location should be verified)
 
@@ -58,47 +58,47 @@ of what types of tables pertain to each Dictionary.
 ### Results
 
 - Dictionary:
-  [Dictionary_Colab_Results.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_Results.csv)
+  [Dictionary_Colab_Results.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_Colab_Results.csv)
 - Files Described:
   - File Naming Structure: SCALE_Metric_Source_Results.csv (e.g.
     ECO_Biomass_GEDI_Results.csv)
   - File Access: Run the
-    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)
     script in Google Colab (the script will create subfolders for
     Biomass and Height, provided there is an existing Results/Tables
     folder)
   - File Storage in Google Drive:
-    *YourParentFolder*/Results/Tables/Biomass or
-    *YourParentFolder*/Results/Tables/Height
+    **ParentFolder/Results/Tables/Biomass** or
+    **ParentFolder/Results/Tables/Height**
 
 ### Sensitivity Analyses
 
 - Dictionary:
-  [Dictionary_Colab_Sensitivity.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_Sensitivity.csv)
+  [Dictionary_Colab_Sensitivity.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_Colab_Sensitivity.csv)
 - Files Described:
   - File Naming Structure: SCALE_Metric_Source_Sensitivity.csv (e.g.
     ECO_Biomass_GEDI_Sensitivity.csv)
   - File Access: Run the
-    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)
     script in Google Colab (the script will create subfolders for
     Biomass and Height, provided there is an existing Results/Tables
     folder)
   - File Storage in Google Drive:
-    *YourParentFolder*/Results/Tables/Biomass or
-    *YourParentFolder*/Results/Tables/Height
+    **ParentFolder/Results/Tables/Biomass** or
+    **ParentFolder/Results/Tables/Height**
 
 ### Yearly Statistics
 
 - Dictionary:
-  [Dictionary_Colab_YearlyStats.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/DataDictionaries/Dictionary_Colab_YearlyStats.csv)
+  [Dictionary_Colab_YearlyStats.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/OtherContext/DataDictionaries/Dictionary_Colab_YearlyStats.csv)
 - Files Described:
   - File Naming Structure: SCALE_Metric_Source_YearlyStats.csv (e.g.
     ECO_Biomass_GEDI_YearlyStats.csv)
   - File Access: Run the
-    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+    [Colab_ProcessResults](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)
     script in Google Colab (the script will create subfolders for
     Biomass and Height, provided there is an existing Results/Tables
     folder)
   - File Storage in Google Drive:
-    *YourParentFolder*/Results/Tables/Biomass or
-    *YourParentFolder*/Results/Tables/Height
+    **ParentFolder/Results/Tables/Biomass** or
+    **ParentFolder/Results/Tables/Height**
