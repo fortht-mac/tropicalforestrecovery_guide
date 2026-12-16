@@ -172,6 +172,9 @@ can be customized:
   Ecoregions, Global Ecological Zones, Ecological Zones by Continent,
   Climate Zones, or Climate Zones by Continent
 
+See an example below of GEDI Biomass recovery trajectories across global
+Ecological Zones:
+
 ![Ecoregions colored by their dominant Ecological
 Zones](OtherContext/ScaleMaps/Map_EcologicalZones.png)
 
