@@ -15,7 +15,7 @@ conventions between scripts.
 Variable naming conventions are also designed to be legible, including
 data sources and clear descriptors, separated_with_underscores. Major
 variable/table field output conventions are detailed in the [Data
-Dictionaries](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation/DataDictionaries).
+Dictionaries](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/OtherContext/DataDictionaries).
 
 ## Prompts / Code to Change
 
