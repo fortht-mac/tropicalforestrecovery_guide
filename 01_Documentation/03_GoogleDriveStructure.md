@@ -136,9 +136,9 @@ depending on the combination chosen.*
 $\rightarrow$ *Next Steps:* $\rightarrow$
 
 - *If you have not done so already, navigate to
-  [**02_FilesToDownload**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/01_Workflow.md)
+  [**02_FilesToDownload**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/02_FilesToDownload)
   to download
-  [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
+  [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv)
   and store it in Google Drive as indicated above.*
 
   - *You may also choose to explore the geospatial data files in
