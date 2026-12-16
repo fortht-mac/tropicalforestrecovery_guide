@@ -9,7 +9,7 @@ use for the analysis.
 
 - Importantly, before running this script, [ensure that your Google
   Drive is set up
-  appropriately](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md).
+  appropriately](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/03_GoogleDriveStructure.md).
   The script will read and create files stored in subfolders of your
   project Parent Folder, so if you choose to make changes to the
   recommended structure, you must update the Colab code accordingly.
@@ -17,8 +17,8 @@ use for the analysis.
 1.  Open [this code
     link](https://colab.research.google.com/drive/1wS-8xJMoJv5QhnMSQDxW_PxQgs4JhCkA?usp=sharing).
 
-    - See the full code below if the link does not work ([jump to
-      section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md#full-code)).
+    - See the full code below if the link does not work ([*jump to
+      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md#full-code)).
 
 2.  Modify the lines marked with `>>>` near the top of the Colab
     script to set key conditions. Keep the condition you'd like enabled
