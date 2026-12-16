@@ -20,7 +20,7 @@ use for the analysis.
     - See the full code below if the link does not work ([jump to
       section](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md#full-code)).
 
-2.  Modify the lines marked with "\>\>\>" near the top of the Colab
+2.  Modify the lines marked with `>>>` near the top of the Colab
     script to set key conditions. Keep the condition you'd like enabled
     active, and comment out the rest.
 
