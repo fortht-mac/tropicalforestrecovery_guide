@@ -94,7 +94,9 @@
   footprint points.
 
 - **Linear Regression model:** Statistical model fitting a straight,
-  constant trend, calculated as: $$
+  constant trend, calculated as:
+
+  $$
   y(x) = mx + b
   $$
 
@@ -104,7 +106,9 @@
 
 - **Chapman-Richards Growth model:** Statistical model fitting a
   flexible, non-linear (sigmoid) curve applicable to forest growth
-  trends, calculated as: $$
+  trends, calculated as:
+
+  $$
   y(t) = A(1 - be^{-kt}) ^ {1/{1-m}}
   $$
 
