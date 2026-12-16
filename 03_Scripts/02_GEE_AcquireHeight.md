@@ -16,12 +16,12 @@ optional.
     link](https://code.earthengine.google.com/df8795960919d024fc6dd1542f484164).
 
     - See the full code below if the link does not work ([*jump to
-      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md#full-code)).
+      section*](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/02_GEE_AcquireHeight.md#full-code)).
     - Import the following asset to the top of the script:
       [**RESOLVE_Ecoregions_Tropical**](https://code.earthengine.google.com/?asset=projects/ee-tessaforth/assets/RESOLVE_Ecoregions_Tropical)**.**
       - *Note: this asset contains the same Ecoregion-level spatial data
         as in
-        [**ScaleUnits.zip**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnits.zip)**,**
+        [**ScaleUnits.zip**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnits.zip)**,**
         but the asset's table is an older version - still using
         currently during preliminary project phases. If you would like
         to modify the GEE code with cleaner Zone or Continent data
@@ -35,14 +35,14 @@ optional.
     - Ensure the export location is set appropriately in your Google
       Drive.
       - If you followed the [Google Drive setup
-        guidelines](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md)
+        guidelines](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/03_GoogleDriveStructure.md)
         (recommended), the folder location already exists as
         **ParentFolder/GEE/Exports_Height**, and there is no need
         to modify the code.
         - If there is no pre-existing Exports_Height folder, running the
           script in GEE will create a new folder, but this may have to
           be moved in order to run the [results processing
-          script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+          script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)
           in Colab.
 
     ```         
@@ -51,7 +51,7 @@ optional.
     ```
 
     - Select the Ecoregion you will run this script for by its ID (see
-      [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
+      [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv)
       for a complete list).
 
     ```         
