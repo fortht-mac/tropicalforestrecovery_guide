@@ -1,50 +1,41 @@
 # Google Drive Structure
 
-This workflow is based primarily through Google Cloud environments to
-enable in-browser, cloud/GPU-accelerated processing that is more
-accessible and reproducible across different computing resources and
-capabilities. As such, it is important to set up a script-compatible
-Google Drive structure to store your files in.
+This workflow leverages Google Cloud environments to
+enable in-browser, low setup, cloud/GPU-accelerated processing that is broadly
+accessible and reproducible. As such, it is important to set up a script-compatible
+Google Drive structure for storing and accessing files.
 
 ## Setting up your Drive folders
 
-1.  First, you should create a Parent Folder to house all subfolders and
-    files. Example:
-    MyDrive/Education/.McMaster/Thesis/TropicalForestRecovery
+1.  First, create a Parent Folder to house all subfolders and files. Example: MyDrive/Education/.McMaster/Thesis/TropicalForestRecovery
 
 2.  Within your Parent Folder, create the following subfolders:
 
-- Colab
-- GEE
-  - Exports_Biomass
-  - Exports_Height
-- ReferenceData
-- Results
-  - Figures
-  - Tables
+- **Colab**
+- **GEE**
+  - **Exports_Biomass**
+  - **Exports_Height**
+- **ReferenceData**
+- **Results**
 
 ## Storing files in each subfolder
 
-1.  When you have set up the bare folder structure, you can run the
-    [Biomass](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md)
+1.  When the bare folder structure is set up, you can run the
+    **[Biomass](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md)**
     and
-    [Height](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md)
+    **[Height](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md)**
     acquisition scripts in Google Earth Engine. Every time you repeat a
-    run for a new Ecoregion, the results for Primary Forests and
-    Tropical Moist Forest Regrowth will automatically save to the
-    GEE/Exports_Biomass or GEE/Exports_Height subfolders.
+    run for a new Ecoregion, the results will automatically save to
+    ***YourParentFolder*/GEE/Exports_Biomass** or ***YourParentFolder*/GEE/Exports_Height**.
 
-2.  Before moving to the in Google Colab, you must download
-    [ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)
-    and store it in the ReferenceData subfolder.
+2.  To process results, the next script will search your Parent Folder for files in the GEE export subfolders, as well as a Scale Unit reference table.
+    Therefore, before running this script, you must export GEE tables for at least
+    one Ecoregion (using the desired growth metric), and you must also download **[ScaleUnitReference.csv](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)** and store it as ***YourParentFolder*/ReferenceData/ScaleUnitReference.csv.**
 
-3.  Then, you can run the [result processing
-    script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
-    in Google Colab (save it in the Colab subfolder if desired) and
-    resultant tables and figures will store in Drive under the
-    Results/Tables and Results/Figures subfolders. The Colab script will
-    also create additional sub-folders, provided that Tables and Figures
-    are pre-established to contain them.
+4.  Then, you can run the **[result processing
+    script](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)**
+    in Google Colab (it is recommended to save the notebook in the Colab subfolder). There is an option to pre-establish your Parent Folder's location in this script. This script will generate new subfolders and files under ***YourParentFolder*/Results.**
+    It creates subfolders for figures and tables, each separated further by growth metric and (for figures) scale.
 
 ## Final folder structure
 
@@ -64,8 +55,10 @@ Google Drive structure to store your files in.
 #  ├── Results
 #  |   └── Figures
 #  |       └── Biomass
-#  |           └── ClimZone > ... **
-#  |           └── ContClimZone > ...
+#  |           └── ClimZone
+#  |               └── AllSCALE_Metric_Source_Model.png **
+#  |               └── SCALE_ScaleUnit_Metric_Source_Model.png ***
+#  |           └── ContClimZone > ... ****
 #  |           └── ContEcolZone > ...
 #  |           └── EcolZone > ...
 #  |           └── Ecoregion > ...
@@ -77,7 +70,7 @@ Google Drive structure to store your files in.
 #  |           └── Ecoregion > ...
 #  |   └── Tables
 #  |       └── Biomass
-#  |           └── SCALE_Biomass_Source_Results.csv ***
+#  |           └── SCALE_Biomass_Source_Results.csv *****
 #  |           └── SCALE_Biomass_Source_Sensitivity.csv
 #  |           └── SCALE_Biomass_Source_YearlyStats.csv
 #  |       └── Height
@@ -86,17 +79,12 @@ Google Drive structure to store your files in.
 #  |           └── SCALE_Height_Source_YearlyStats.csv
 ```
 
-*\* XXX is a placeholder for a 3-digit unique Ecoregion ID. There will
-be repeat files for each of many Ecoregions, as the GEE script is
-iteratively run.*
+*\* XXX represents any 3-digit Ecoregion ID. As you run the GEE script for more Ecoregions, more files with unique IDs will appear.*
 
-*\*\* Each folder, broken down by metric and scale, will contain many
-PNG images of results figures, following a naming structure that lists
-an an abbreviation for the scale (e.g. ECO for Ecoregion, CEZ for
-Continent/Ecological Zone), a unique identifier for a Scale Unit being
-processed, the metric (Biomass or Height), the source (e.g. GEDI or an
-Alternative source), and the statistical model used to generate trends
-and trajectory results.*
+*\*\* SCALE (in abbreviated/acronym form), Metric, Source, and Model will be replaced by the actual parameters set for each of those conditions, depending on the combination chosen. The preceding "All" signifies a cumulative figure showing all trajectories together (available for all scales except for Ecoregion.*
 
-*\*\*\* Will repeat for each unique permutation of scale, metric, and
-source (e.g. ECO_Biomass_GEDI_Results.csv)*
+*\*\*\* There will be a unique figure for each individual Scale Unit (names truncated to the first 3 letter of each word).*
+
+*\*\*\*\* Files within this subfolder will follow the same pattern as above in **ClimZone.***
+
+*\*\*\*\*  SCALE (in abbreviated/acronym form) and Source will be replaced by the actual parameters set for each of those conditions, depending on the combination chosen.
