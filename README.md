@@ -108,7 +108,9 @@ Items without numbers can be explored as needed, in any order.
 #  |   └── 03_Colab_ProcessResults.md
 #  ├── 04_OutputSamples
 #  |   └── Figures
+#  |       └── ...
 #  |   └── Tables
+#  |       └── ...
 #  ├── OtherContext
 #  |   └── DataDictionaries
 #  |       └── DataDictionaryGuide.md
@@ -120,6 +122,8 @@ Items without numbers can be explored as needed, in any order.
 #  |       └── Dictionary_ScaleUnitReference.csv
 #  |   └── Glossary.md
 #  |   └── RepositorySetup.md
+#  |   └── ScaleMaps.md
+#  |       └── ...
 #  |   └── ScaleUnitPreparation.md
 #  |   └── ScriptConventions.md
 #  ├── .gitignore
@@ -151,8 +155,8 @@ Below are all the required elements for following through this guide:
 
 Additional files include data dictionaries (useful for navigating
 tabular data), a glossary of terms, a reference of script conventions,
-notes on how the Scale Unit data was generated, and notes on how this
-repository was set up.
+maps showing the different scales of analysis, notes on how the Scale
+Unit data was generated, and notes on how this repository was set up.
 
 ### The Outcome
 
@@ -166,7 +170,13 @@ can be customized:
 - You can compare multiple data sources’ outputs for either metric.
 - You can generate results across different scales of analysis:
   Ecoregions, Global Ecological Zones, Ecological Zones by Continent,
-  Climate Zones, or Climate Zones by Continent.
+  Climate Zones, or Climate Zones by Continent
+
+![Ecoregions colored by their dominant Ecological
+Zones](OtherContext/ScaleMaps/Map_EcologicalZones.png)
+
+![Example figure of GEDI Biomass recovery trajectories across global
+Ecological Zones.](04_OutputSamples/Figures/AllEZ_Biomass_GEDI_CRG.png)
 
 ------------------------------------------------------------------------
 

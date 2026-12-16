@@ -1,0 +1,401 @@
+scriptconditions,scaleunit,yearsofregrowth,ref_year,yearly_footprintcount,yearly_median,yearly_ci95_lower,yearly_ci95_upper
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,1,2020,2150,79.43153,76.67949,81.95671
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,2,2019,2392,77.89137,75.91683,80.067726
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,3,2018,2753,88.92221,87.3641,90.32903
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,4,2017,854,76.71045,72.76584,80.060814
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,5,2016,499,77.892365,73.94865,82.08092
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,6,2015,262,74.63507,65.789825,82.78884
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,7,2014,211,68.750854,55.8169,79.40603
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,8,2013,97,63.41617,44.618244,78.15113
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,9,2012,242,75.855225,67.90242,84.69174
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,10,2011,101,85.60839,69.45258,103.62069
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,11,2010,70,48.70507,37.816845,81.77221
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,12,2009,184,75.993866,63.525864,85.02585
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,13,2008,96,66.74327,47.496544,94.3982
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,14,2007,83,54.023956,39.03579,73.29485
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,15,2006,79,85.62126,65.543015,106.445755
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,16,2005,58,73.959435,61.874817,90.97084
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,17,2004,56,52.600815,30.532207,85.121895
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,18,2003,35,84.20095,41.001705,103.79456
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,19,2002,53,95.20152,71.45381,122.32376
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical moist forest,20,2001,41,46.26552,25.926794,78.93755
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,1,2020,11658,64.89182,63.30613,66.50549
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,2,2019,9593,69.71822,67.82135,71.62462
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,3,2018,7199,81.1694,78.69099,83.05722
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,4,2017,3344,83.486145,80.57867,86.881325
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,5,2016,2982,82.36755,79.66727,85.571075
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,6,2015,859,85.14242,78.38103,91.74307
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,7,2014,1764,90.451706,86.01545,94.45109
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,8,2013,1210,87.2128,82.841774,92.64941
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,9,2012,591,84.86333,79.37744,91.0197
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,10,2011,836,92.52669,87.61164,97.62676
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,11,2010,771,81.42505,76.42762,88.6927
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,12,2009,525,97.97013,93.058876,106.0924
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,13,2008,269,96.32235,87.56578,106.28509
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,14,2007,722,90.27995,86.45919,97.50709
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,15,2006,565,101.63419,95.488434,108.82265
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,16,2005,338,99.17102,90.074356,111.01238
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,17,2004,254,107.99507,98.72654,121.59536
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,18,2003,208,109.98523,100.58834,120.98992
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,19,2002,250,103.543884,97.81467,112.643105
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical mountain system,20,2001,378,100.146065,91.06949,109.89184
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,1,2020,32730,39.441746,38.785107,40.01453
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,2,2019,30869,46.157513,45.499462,46.897366
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,3,2018,16249,50.474907,49.47358,51.50787
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,4,2017,17508,51.799797,50.92856,52.738884
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,5,2016,7039,54.399498,52.727734,56.054092
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,6,2015,5890,57.87381,56.194393,59.72548
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,7,2014,5528,65.160805,63.440933,66.91519
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,8,2013,3177,61.517178,58.919296,64.12548
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,9,2012,4051,66.43832,64.54322,68.85034
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,10,2011,3769,74.110565,72.01715,76.137215
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,11,2010,3159,71.18945,69.115265,73.337585
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,12,2009,3135,84.550995,82.0869,86.53587
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,13,2008,2767,77.953926,75.150314,80.21014
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,14,2007,1214,76.23889,73.35267,80.15947
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,15,2006,1660,80.39962,77.29581,84.8138
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,16,2005,1556,88.33681,84.620605,92.829475
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,17,2004,2768,86.87346,84.26918,89.568634
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,18,2003,1109,77.42409,72.77513,81.82655
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,19,2002,732,79.96231,75.018684,85.451485
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Africa: Tropical rainforest,20,2001,299,84.76445,77.72572,93.93288
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,1,2020,988,77.06341,70.06205,83.31705
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,2,2019,2377,91.349594,88.19753,95.24211
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,3,2018,1368,102.402756,97.56895,106.2861
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,4,2017,723,100.07048,94.56483,107.23906
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,5,2016,1087,104.10129,98.56154,111.695694
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,6,2015,72,82.70597,68.01918,105.44694
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,7,2014,574,114.761665,109.71284,120.35754
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,8,2013,78,105.08779,92.95115,133.8829
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,9,2012,548,112.2686,104.88863,120.13437
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,10,2011,999,110.27158,105.42536,114.680534
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,11,2010,230,111.41089,102.17652,125.58469
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,12,2009,347,114.61378,107.87873,122.287125
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,13,2008,680,106.6581,100.725945,111.862045
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,14,2007,154,109.01667,96.085815,122.74524
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,15,2006,177,114.58922,103.478676,129.25047
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,16,2005,290,118.44238,109.40755,125.88577
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,17,2004,174,116.16243,107.73918,126.86513
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,18,2003,72,115.086006,102.19574,135.03546
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,19,2002,66,116.12958,101.22917,131.78783
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical humid forest,20,2001,26,69.49025,38.74499,119.3689
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,1,2020,194,170.87006,150.79956,193.21666
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,2,2019,240,151.80554,142.11633,175.43123
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,3,2018,235,154.89763,140.30202,168.06355
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,4,2017,217,164.63008,154.4285,185.12459
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,5,2016,61,184.67096,146.12683,232.79301
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,6,2015,126,206.11833,173.39085,225.14348
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,7,2014,40,186.01389,140.01176,236.21904
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,8,2013,51,176.95909,147.90373,210.86801
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,9,2012,29,164.525,131.82727,256.78577
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,10,2011,45,167.7996,149.90096,211.93182
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,11,2010,57,194.0232,172.38116,245.08614
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,12,2009,29,207.76895,136.23872,279.61084
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,13,2008,18,220.9145,150.07245,294.64893
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,14,2007,11,160.62897,92.96493,345.4812
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,15,2006,17,162.58717,115.62632,290.36935
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,16,2005,13,198.64052,172.4167,386.72986
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,17,2004,12,256.36304,153.74019,322.34024
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,18,2003,23,128.44197,110.202385,172.7243
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,19,2002,16,172.10364,87.79203,257.31665
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Subtropical mountain system,20,2001,17,186.06735,138.97058,264.24954
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,1,2020,6094,114.60343,112.27173,116.75098
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,2,2019,2607,132.80072,129.93608,135.95155
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,3,2018,4661,129.39717,126.6507,131.94386
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,4,2017,4588,105.09091,102.82879,107.35407
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,5,2016,1170,122.56989,114.832535,129.22362
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,6,2015,404,119.097565,108.70986,126.19874
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,7,2014,808,102.86604,97.62571,110.11339
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,8,2013,406,144.5282,132.41025,154.03131
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,9,2012,484,114.106995,102.16454,122.82253
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,10,2011,448,84.333664,75.00185,94.50141
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,11,2010,354,101.20108,91.452324,107.31229
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,12,2009,404,95.995186,86.08783,105.78792
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,13,2008,323,94.76311,86.43058,100.77554
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,14,2007,359,89.979935,83.80658,99.489075
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,15,2006,420,98.02806,87.20674,105.46769
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,16,2005,201,118.534386,103.7488,132.96611
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,17,2004,181,93.911255,85.49407,101.602646
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,18,2003,214,97.2884,84.805214,108.960464
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,19,2002,74,98.429276,79.09591,109.580086
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical dry forest,20,2001,116,99.67978,86.465614,109.64718
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,1,2020,42884,104.56285,103.26268,105.75267
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,2,2019,15285,93.836845,92.03522,95.94035
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,3,2018,22881,119.735374,118.29699,121.17047
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,4,2017,21203,118.20563,116.532906,119.46039
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,5,2016,10878,127.878914,125.886116,130.20538
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,6,2015,8578,104.932434,102.79428,107.32723
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,7,2014,5257,117.52777,115.228836,120.08779
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,8,2013,4662,89.61987,86.39175,92.35944
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,9,2012,3778,121.53827,119.04666,125.068016
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,10,2011,7346,133.20306,131.03159,135.47758
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,11,2010,3422,122.76543,120.15406,126.05508
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,12,2009,3196,128.56763,125.40313,131.76015
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,13,2008,5504,132.4784,130.07799,134.98018
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,14,2007,2912,129.18958,126.17667,132.62846
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,15,2006,4233,121.89801,118.501785,124.63088
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,16,2005,3255,131.12352,127.77909,134.58029
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,17,2004,1439,122.69309,117.9672,127.27444
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,18,2003,2529,132.65535,128.09988,137.13893
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,19,2002,1055,125.10187,118.95842,129.14812
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical moist forest,20,2001,1123,135.46555,130.47672,142.30298
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,1,2020,44246,98.75656,97.8164,99.69699
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,2,2019,19495,104.005745,102.58538,105.450195
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,3,2018,24947,114.09526,112.74782,115.26693
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,4,2017,28389,114.914,113.7875,115.98476
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,5,2016,20784,114.6584,113.39606,115.8901
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,6,2015,13917,120.99847,119.520706,122.5019
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,7,2014,12029,127.79742,126.3639,129.67816
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,8,2013,13798,126.90172,125.19378,128.47316
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,9,2012,9663,125.557755,123.98148,127.37445
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,10,2011,10820,133.32509,131.63428,135.03159
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,11,2010,5385,130.19664,127.338745,132.39047
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,12,2009,4232,133.28973,130.33832,136.30852
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,13,2008,7560,136.27077,134.21642,138.07515
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,14,2007,4800,133.93542,130.94931,136.87695
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,15,2006,5988,142.70566,139.92587,145.29787
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,16,2005,3732,136.61868,134.08586,139.79924
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,17,2004,2203,140.55946,136.72945,144.33206
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,18,2003,2438,143.32166,139.48656,146.6961
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,19,2002,1508,142.33157,137.91916,146.76788
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical mountain system,20,2001,1470,140.88092,135.46112,145.91054
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,1,2020,165784,79.2106,78.608086,79.82757
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,2,2019,68127,73.95777,73.02034,74.89726
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,3,2018,54395,98.26582,97.320984,99.10641
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,4,2017,75415,84.57916,83.85578,85.30456
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,5,2016,93834,96.159546,95.38717,96.904
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,6,2015,30772,92.99214,91.708206,94.3436
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,7,2014,20188,99.98784,98.75632,101.43878
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,8,2013,15216,95.17485,93.70621,96.753235
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,9,2012,13125,98.79716,96.988716,100.53457
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,10,2011,19174,102.83317,101.57748,104.20193
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,11,2010,20021,97.189545,95.736374,98.61265
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,12,2009,10481,99.25332,97.64567,101.45649
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,13,2008,15381,106.57778,105.04017,107.92568
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,14,2007,19007,113.58735,111.89357,115.310776
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,15,2006,14819,110.28212,108.76333,111.90605
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,16,2005,13026,115.146576,113.0916,117.39585
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,17,2004,7352,112.20739,109.711586,114.64791
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,18,2003,10466,116.24791,114.15016,118.76413
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,19,2002,5538,111.69388,109.79966,114.307236
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical rainforest,20,2001,4879,108.17374,105.275,110.19037
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,1,2020,466,94.39555,87.88663,105.72095
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,2,2019,202,113.04993,96.149025,121.363976
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,3,2018,546,92.36087,85.48745,100.43268
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,4,2017,93,93.46026,78.521355,109.93883
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,5,2016,111,122.17287,116.30533,132.28055
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,6,2015,82,80.23341,58.30981,104.00916
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,7,2014,24,151.85297,106.9341,174.77626
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,8,2013,44,122.97661,109.10296,158.65369
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,9,2012,35,123.6742,109.96275,147.62465
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,10,2011,16,131.98114,94.74677,195.77652
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,11,2010,60,107.63552,89.49386,140.2995
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,12,2009,34,124.27882,96.988495,146.71758
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,13,2008,116,112.340126,97.256294,130.22539
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,14,2007,24,158.20587,123.15063,169.1342
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,15,2006,29,133.15723,90.86071,158.9533
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,16,2005,64,122.744644,110.929634,143.05121
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,17,2004,9,113.02663,109.39619,245.13814
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,18,2003,11,172.0017,78.864136,290.2307
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,19,2002,9,146.51447,95.86073,191.6256
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Asia: Tropical shrubland,20,2001,10,130.49991,99.515915,185.434
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,1,2020,3298,143.9701,139.86572,148.97586
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,2,2019,2481,158.50772,154.01375,164.68254
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,3,2018,3270,172.59552,168.17691,176.91104
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,4,2017,2068,154.91426,149.17847,160.63423
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,5,2016,715,161.08017,152.98224,168.83748
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,6,2015,1938,162.99585,157.62227,169.1517
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,7,2014,2939,166.72469,162.71922,171.95161
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,8,2013,786,171.69934,162.60043,181.66734
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,9,2012,2598,190.20755,184.79709,194.587
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,10,2011,433,179.39708,166.18646,191.10014
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,11,2010,959,183.47385,177.5786,193.27711
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,12,2009,804,209.13876,202.41872,214.73952
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,13,2008,502,199.86716,190.01385,207.49513
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,14,2007,763,198.67506,190.74902,208.67355
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,15,2006,855,203.98808,195.78291,211.02682
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,16,2005,281,206.76178,189.53445,220.19339
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,17,2004,793,208.56999,199.8025,219.45306
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,18,2003,322,219.266,203.90137,237.44847
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,19,2002,646,222.36107,216.58195,232.34679
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Subtropical mountain system,20,2001,913,224.51567,216.46526,234.07172
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,1,2020,4113,87.06347,83.79758,90.1842
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,2,2019,1442,82.452805,78.10225,89.74589
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,3,2018,2036,100.405075,95.95672,105.703186
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,4,2017,1945,84.54198,80.85276,89.26939
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,5,2016,505,81.50091,76.52866,91.187836
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,6,2015,626,98.97496,89.80761,106.5707
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,7,2014,793,92.29811,85.64968,100.32458
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,8,2013,426,88.02621,82.53341,95.986206
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,9,2012,1102,102.51828,97.02402,106.13274
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,10,2011,273,101.87396,93.10895,114.87435
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,11,2010,507,99.49453,94.56818,105.31361
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,12,2009,299,90.92202,82.040146,110.70526
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,13,2008,185,80.31559,70.26271,99.32096
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,14,2007,390,84.41138,74.57461,97.36029
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,15,2006,219,74.23836,63.96274,86.03022
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,16,2005,101,99.33887,74.62994,118.004486
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,17,2004,186,94.42035,77.62995,110.18821
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,18,2003,412,103.80676,99.274185,109.16951
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,19,2002,188,114.694176,100.296394,123.16497
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical dry forest,20,2001,215,117.411415,107.53052,133.52733
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,1,2020,16181,52.691986,51.87533,53.623238
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,2,2019,6202,50.758633,48.974476,53.13542
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,3,2018,12050,44.76813,43.558334,46.10208
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,4,2017,6028,71.94998,68.97998,74.52113
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,5,2016,5872,38.50688,37.313328,39.762463
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,6,2015,2466,55.764656,52.79715,59.217575
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,7,2014,4189,45.023808,43.00515,46.92949
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,8,2013,2305,42.305225,40.423294,44.520306
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,9,2012,5286,40.251663,38.820595,41.865673
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,10,2011,1421,60.926033,55.34886,64.85436
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,11,2010,3021,41.83487,40.40965,43.625923
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,12,2009,1702,48.027775,44.84784,51.618095
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,13,2008,1179,47.976074,45.840717,51.083916
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,14,2007,2254,46.945854,44.192017,49.809605
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,15,2006,1672,48.814377,45.779774,51.094173
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,16,2005,586,63.8135,53.520424,73.86896
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,17,2004,1468,101.847336,94.72061,108.546524
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,18,2003,1146,106.067924,97.01264,113.159065
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,19,2002,959,109.69926,100.903496,117.28419
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical moist forest,20,2001,727,103.04993,94.33118,113.557434
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,1,2020,6203,112.13705,109.109024,115.393364
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,2,2019,3769,150.66676,146.11234,155.75851
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,3,2018,4581,144.56207,140.23097,148.76462
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,4,2017,3176,125.349594,120.093956,131.03581
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,5,2016,2911,94.76979,89.900375,98.869675
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,6,2015,2939,138.20213,132.68558,144.17386
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,7,2014,3485,141.20308,137.29617,146.38159
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,8,2013,1910,159.22913,152.84601,164.30637
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,9,2012,3128,157.33595,152.68695,162.04701
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,10,2011,1580,124.04343,117.119774,131.0902
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,11,2010,2258,174.73822,168.17201,181.64212
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,12,2009,1915,163.40192,155.51497,168.56319
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,13,2008,862,173.9371,164.63544,184.80962
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,14,2007,1635,182.30217,175.38904,188.24942
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,15,2006,1549,177.06189,170.09685,185.41667
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,16,2005,675,149.99323,137.76378,167.50725
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,17,2004,2056,144.8636,136.86307,151.47041
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,18,2003,958,144.33014,135.93161,153.08313
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,19,2002,1385,174.48996,167.13492,182.9303
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical mountain system,20,2001,1294,200.44742,190.39937,213.05962
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,1,2020,45309,56.70156,55.802486,57.675922
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,2,2019,13693,54.741287,53.302296,56.452015
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,3,2018,34241,54.928062,53.963375,55.825436
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,4,2017,19117,67.95616,66.59672,69.53953
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,5,2016,14380,53.91999,52.466534,55.438538
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,6,2015,9423,68.20731,66.06993,70.543175
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,7,2014,7771,79.14977,76.5597,81.29082
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,8,2013,4612,75.82175,72.75135,79.19627
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,9,2012,6914,76.13995,74.18207,78.68068
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,10,2011,5619,80.290565,77.57715,83.03706
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,11,2010,6105,90.17545,87.41619,93.00212
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,12,2009,3647,77.663246,74.94091,80.42111
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,13,2008,2062,86.07512,81.28973,89.990456
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,14,2007,3190,84.58927,81.56547,88.32982
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,15,2006,3308,87.437874,83.956894,91.62983
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,16,2005,1958,91.83707,87.66603,95.549736
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,17,2004,3301,98.085754,94.22681,103.25936
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,18,2003,2500,102.10321,96.728226,105.98513
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,19,2002,3199,96.52907,93.08209,100.20321
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",North America: Tropical rainforest,20,2001,2362,97.28023,93.52954,101.23568
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,1,2020,6836,66.91656,65.12494,68.974754
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,2,2019,4854,87.871254,84.295334,91.73391
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,3,2018,2701,72.192184,68.482,76.71576
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,4,2017,1978,93.56645,88.090965,100.003944
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,5,2016,1683,112.432526,105.27109,118.51069
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,6,2015,1058,82.2723,74.44875,88.36895
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,7,2014,561,78.54122,67.16256,92.328766
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,8,2013,597,116.69416,107.86468,124.08263
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,9,2012,312,124.911575,111.89168,142.43942
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,10,2011,416,93.76804,82.4949,111.00128
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,11,2010,734,122.16987,111.76534,134.89067
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,12,2009,215,95.556526,79.75446,117.39433
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,13,2008,611,81.388016,70.81018,88.65644
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,14,2007,348,82.51221,73.25712,93.53852
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,15,2006,1042,98.48831,90.76038,106.381676
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,16,2005,759,102.786125,90.35378,111.51457
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,17,2004,593,123.61315,106.191635,132.6567
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,18,2003,191,109.36337,87.315735,129.4531
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,19,2002,46,122.18631,67.709526,165.65079
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",Oceania: Tropical rainforest,20,2001,25,94.1784,60.440083,137.08893
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,1,2020,54693,50.99859,50.354042,51.605083
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,2,2019,11691,50.161507,49.08869,51.579807
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,3,2018,12772,43.158005,42.027706,44.21094
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,4,2017,9856,44.580093,43.33421,45.67588
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,5,2016,4881,53.79745,51.61264,55.34776
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,6,2015,7978,51.355255,49.832188,52.72668
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,7,2014,28050,60.97734,60.211426,61.72619
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,8,2013,6157,56.039177,54.10839,57.752598
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,9,2012,7183,62.664272,60.748985,64.31915
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,10,2011,5811,61.546047,59.58291,63.07131
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,11,2010,6859,61.564133,59.915764,62.960697
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,12,2009,3642,63.12767,60.861538,65.53793
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,13,2008,10835,65.070526,63.728333,66.14695
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,14,2007,17540,66.63983,65.73063,67.63085
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,15,2006,4783,64.987076,63.415237,67.12729
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,16,2005,3648,66.28094,64.05853,68.83826
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,17,2004,4975,71.08849,69.07338,72.65313
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,18,2003,3355,69.086624,67.38743,70.73146
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,19,2002,1604,67.83764,63.70948,71.93045
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Subtropical humid forest,20,2001,9012,74.44183,73.16796,75.88324
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,1,2020,75984,41.63395,41.076355,42.18198
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,2,2019,41756,29.49442,28.888681,30.10808
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,3,2018,52825,33.373207,32.823765,33.84261
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,4,2017,38379,32.117977,31.467981,32.648693
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,5,2016,17399,43.291286,42.249283,44.43933
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,6,2015,12169,46.074,44.73609,47.65411
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,7,2014,19616,36.484344,35.651917,37.34421
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,8,2013,9708,39.71264,38.46382,41.22406
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,9,2012,7393,45.355515,43.761593,47.060974
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,10,2011,6872,42.733574,41.375977,44.23148
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,11,2010,8894,46.044014,44.568577,47.505802
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,12,2009,7807,48.08134,46.805557,49.719257
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,13,2008,8675,50.30771,49.210384,51.856976
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,14,2007,8344,51.597015,50.398262,52.94296
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,15,2006,6863,48.574265,47.21899,50.195873
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,16,2005,4310,50.185722,48.282288,52.02932
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,17,2004,5283,54.755535,52.87733,56.205727
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,18,2003,3519,51.81406,49.7337,54.450592
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,19,2002,3404,49.035988,47.003006,50.866592
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical moist forest,20,2001,4954,52.09217,50.252785,53.757454
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,1,2020,21484,44.01484,42.98904,45.209026
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,2,2019,15677,46.821396,45.13595,48.213326
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,3,2018,8899,45.505653,43.79237,47.215904
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,4,2017,18575,49.2992,48.0602,50.65354
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,5,2016,9257,53.29534,51.21232,55.56229
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,6,2015,5769,57.41926,55.30901,59.638573
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,7,2014,4495,64.85809,61.76348,67.69084
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,8,2013,4949,59.985615,57.180977,62.626305
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,9,2012,3437,64.06393,61.720093,66.32971
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,10,2011,5065,64.66206,61.740456,67.11321
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,11,2010,2331,64.14427,60.505527,69.688095
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,12,2009,1573,67.59594,62.536747,71.47297
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,13,2008,3874,64.066025,61.023148,66.68457
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,14,2007,3328,69.00496,64.953995,72.15085
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,15,2006,1499,74.02711,69.390076,77.78213
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,16,2005,2318,69.451614,65.59548,72.9301
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,17,2004,1732,61.188736,57.148315,65.29102
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,18,2003,1695,74.06223,69.61333,78.9546
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,19,2002,1381,72.404205,67.06897,78.338295
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical mountain system,20,2001,638,61.980183,56.287918,68.7931
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,1,2020,69856,18.85223,18.447182,19.294918
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,2,2019,67547,17.467342,17.029264,17.899385
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,3,2018,77516,19.72765,19.336246,20.15743
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,4,2017,68723,23.017517,22.55216,23.402012
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,5,2016,58455,27.158308,26.714977,27.64392
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,6,2015,21950,32.624557,31.840696,33.57869
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,7,2014,20458,37.285313,36.33079,38.265285
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,8,2013,27287,32.143787,31.305721,32.790115
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,9,2012,25565,41.93819,41.164757,42.701965
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,10,2011,27617,39.20156,38.370274,40.012238
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,11,2010,24385,35.235634,34.436165,35.924534
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,12,2009,21530,47.761986,46.89701,48.651672
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,13,2008,17361,47.09084,46.0264,48.285408
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,14,2007,19276,49.74312,48.79621,50.655857
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,15,2006,14303,44.97101,43.850735,46.247616
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,16,2005,13671,52.04096,50.86841,53.21417
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,17,2004,12003,45.50056,44.10229,46.720493
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,18,2003,11714,53.997776,52.528183,55.558453
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,19,2002,11794,51.456917,50.389065,52.439457
+"Continent/Ecological Zone, Biomass, GEDI L4A, AGBD",South America: Tropical rainforest,20,2001,5156,55.36664,53.698708,56.930824

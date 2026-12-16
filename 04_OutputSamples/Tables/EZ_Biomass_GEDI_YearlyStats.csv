@@ -1,0 +1,141 @@
+scriptconditions,scaleunit,yearsofregrowth,ref_year,yearly_footprintcount,yearly_median,yearly_ci95_lower,yearly_ci95_upper
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,1,2020,55681,51.30858,50.717915,51.940105
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,2,2019,14068,56.090546,54.79961,57.279675
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,3,2018,14140,47.558,46.488823,48.876415
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,4,2017,10579,46.916294,45.774788,48.199013
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,5,2016,5968,60.898438,59.164516,62.49991
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,6,2015,8050,51.697273,50.314823,52.97576
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,7,2014,28624,61.74297,61.02169,62.470097
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,8,2013,6235,56.66777,54.69139,58.49875
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,9,2012,7731,66.10527,64.0557,67.644264
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,10,2011,6810,67.19786,65.02289,69.07027
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,11,2010,7089,62.377453,61.028988,64.051186
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,12,2009,3989,67.59442,65.27964,70.31804
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,13,2008,11515,66.96494,65.63369,68.08456
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,14,2007,17694,66.99144,66.04727,67.97494
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,15,2006,4960,66.65692,64.70131,68.67478
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,16,2005,3938,70.17323,68.02366,71.89941
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,17,2004,5149,72.00505,70.57074,73.68018
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,18,2003,3427,69.57152,68.08853,71.55988
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,19,2002,1670,70.135155,65.969574,73.14086
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical humid forest,20,2001,9038,74.43176,73.11721,75.88006
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,1,2020,3492,145.7792,141.74426,150.16154
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,2,2019,2721,158.09065,153.8425,164.08804
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,3,2018,3505,171.5067,166.81866,175.2294
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,4,2017,2285,156.5514,151.85866,161.19987
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,5,2016,776,161.97311,154.9935,170.24364
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,6,2015,2064,164.62228,159.54346,170.75891
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,7,2014,2979,166.80597,162.97076,172.19705
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,8,2013,837,171.7025,162.79628,181.05745
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,9,2012,2627,189.94695,184.29683,194.2043
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,10,2011,478,179.13315,166.18646,190.21704
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,11,2010,1016,184.53418,178.80408,193.35039
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,12,2009,833,209.05551,202.41872,214.73952
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,13,2008,520,199.96722,193.81181,209.8815
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,14,2007,774,197.90756,189.77673,208.34094
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,15,2006,872,203.87735,195.4996,211.02682
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,16,2005,294,205.71301,189.7592,219.49782
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,17,2004,805,209.29266,200.77916,219.78864
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,18,2003,345,211.00835,200.08543,231.08076
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,19,2002,662,220.95956,214.96881,229.03
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Subtropical mountain system,20,2001,930,224.12747,216.2329,233.57164
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,1,2020,10207,104.17594,102.13324,106.16852
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,2,2019,4049,118.593575,115.66032,121.653275
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,3,2018,6697,121.717636,119.17473,124.326
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,4,2017,6533,99.86345,97.801155,101.87938
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,5,2016,1675,108.91537,103.21121,113.63276
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,6,2015,1030,107.45854,101.888885,113.02415
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,7,2014,1601,98.830505,94.549324,103.03816
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,8,2013,832,115.38666,104.71145,122.112854
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,9,2012,1586,104.34178,100.60494,109.14173
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,10,2011,721,92.08637,84.88072,98.605095
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,11,2010,861,99.67418,95.15585,104.784424
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,12,2009,703,93.64986,86.96026,104.295105
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,13,2008,508,90.43257,84.12234,98.81313
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,14,2007,749,88.44911,81.609,95.9566
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,15,2006,639,89.805374,81.887886,97.19508
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,16,2005,302,109.987854,98.38194,124.365265
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,17,2004,367,93.98812,85.918045,101.602646
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,18,2003,626,101.81128,97.666595,106.525505
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,19,2002,262,107.59527,98.201454,116.28548
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical dry forest,20,2001,331,109.11011,102.6328,117.41776
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,1,2020,137199,58.70376,58.19987,59.20347
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,2,2019,65635,43.8607,43.25702,44.435383
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,3,2018,90509,52.141953,51.58272,52.70936
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,4,2017,66464,56.279556,55.52132,57.0216
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,5,2016,34648,64.58804,63.239902,65.693245
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,6,2015,23475,67.001755,65.49224,68.23255
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,7,2014,29273,48.21176,47.302197,49.171993
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,8,2013,16772,51.38205,50.163853,52.719707
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,9,2012,16699,57.54577,56.148834,58.909878
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,10,2011,15740,85.96001,84.29413,87.502106
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,11,2010,15407,57.00783,55.669144,58.384434
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,12,2009,12889,65.29295,63.593903,66.823975
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,13,2008,15454,76.854996,75.069664,78.461334
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,14,2007,13593,63.172665,61.702927,64.60494
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,15,2006,12847,69.45585,67.7182,71.19225
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,16,2005,8209,79.96751,77.84463,82.07659
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,17,2004,8246,70.66565,68.93325,73.04194
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,18,2003,7229,83.17278,80.72001,85.71045
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,19,2002,5471,70.10752,67.665306,72.465034
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical moist forest,20,2001,6845,65.78987,64.04927,68.07426
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,1,2020,83591,80.68594,79.90488,81.37177
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,2,2019,48534,80.87073,79.91537,81.9682
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,3,2018,45626,98.35683,97.36663,99.34561
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,4,2017,53484,91.57544,90.74001,92.5099
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,5,2016,35934,95.702995,94.718796,96.693474
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,6,2015,23484,106.506226,105.31012,107.9329
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,7,2014,21773,115.519615,114.05672,116.903404
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,8,2013,21867,114.11001,112.696205,115.31897
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,9,2012,16819,117.37701,115.453865,118.87763
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,10,2011,18301,114.4719,113.0926,116.00669
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,11,2010,10745,120.4106,118.46252,122.48439
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,12,2009,8245,124.1578,121.845375,126.262314
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,13,2008,12565,118.610275,116.89563,120.29224
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,14,2007,10485,116.254326,114.24566,118.28803
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,15,2006,9601,135.67989,133.4178,137.71227
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,16,2005,7063,116.3068,114.46512,118.400764
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,17,2004,6245,117.78306,115.22095,120.921814
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,18,2003,5299,119.379105,116.57217,122.96051
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,19,2002,4524,127.72533,123.5442,131.10364
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical mountain system,20,2001,3780,137.25165,133.17834,142.39568
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,1,2020,320515,53.414215,53.02877,53.80021
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,2,2019,185090,42.384266,41.963436,42.784073
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,3,2018,185102,47.17845,46.738613,47.582977
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,4,2017,182741,52.256023,51.79108,52.66944
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,5,2016,175391,62.149582,61.652004,62.690628
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,6,2015,69093,63.493477,62.703304,64.27333
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,7,2014,54506,67.39764,66.53919,68.24569
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,8,2013,50889,53.68469,52.88282,54.43823
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,9,2012,49967,61.047775,60.23369,61.906128
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,10,2011,56595,64.484924,63.65812,65.32696
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,11,2010,54404,63.354908,62.471043,64.17811
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,12,2009,39008,65.6398,64.79914,66.5391
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,13,2008,38182,73.75705,72.807144,74.69597
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,14,2007,43035,77.56295,76.57028,78.474365
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,15,2006,35132,78.80368,77.740395,79.87289
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,16,2005,30970,80.18916,79.110504,81.3037
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,17,2004,26017,73.44324,72.2053,74.424805
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,18,2003,25980,82.09674,80.83664,83.22355
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,19,2002,21309,72.24582,71.05746,73.57404
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical rainforest,20,2001,12721,83.58584,81.85592,85.55371
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,1,2020,466,94.39555,87.88663,105.72095
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,2,2019,202,113.04993,96.149025,121.363976
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,3,2018,546,92.36087,85.48745,100.43268
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,4,2017,93,93.46026,78.521355,109.93883
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,5,2016,111,122.17287,116.30533,132.28055
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,6,2015,82,80.23341,58.30981,104.00916
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,7,2014,24,151.85297,106.9341,174.77626
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,8,2013,44,122.97661,109.10296,158.65369
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,9,2012,35,123.6742,109.96275,147.62465
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,10,2011,16,131.98114,94.74677,195.77652
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,11,2010,60,107.63552,89.49386,140.2995
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,12,2009,34,124.27882,96.988495,146.71758
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,13,2008,116,112.340126,97.256294,130.22539
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,14,2007,24,158.20587,123.15063,169.1342
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,15,2006,29,133.15723,90.86071,158.9533
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,16,2005,64,122.744644,110.929634,143.05121
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,17,2004,9,113.02663,109.39619,245.13814
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,18,2003,11,172.0017,78.864136,290.2307
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,19,2002,9,146.51447,95.86073,191.6256
+"Ecological Zone, Biomass, GEDI L4A, AGBD",Tropical shrubland,20,2001,10,130.49991,99.515915,185.434
