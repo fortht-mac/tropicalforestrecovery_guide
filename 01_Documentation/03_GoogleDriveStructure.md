@@ -20,7 +20,7 @@ Google Drive structure for storing and accessing files.
 - **Results**
 
 3.  Download
-    [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/AccompanyingFiles/ScaleUnitReference.csv)and
+    [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv)and
     store it under the **ReferenceData** subfolder in Google Drive. This
     can be done now by clicking the link here, or in the next step by
     proceeding to
@@ -35,9 +35,9 @@ through the steps in this repository's
 section.
 
 1.  When the bare folder structure is set up, you can run either of the
-    [**Biomass**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/01_GEE_AcquireBiomass.md)
+    [**Biomass**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/01_GEE_AcquireBiomass.md)
     and
-    [**Height**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/02_GEE_AcquireHeight.md)
+    [**Height**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/02_GEE_AcquireHeight.md)
     acquisition scripts in Google Earth Engine. Every time you repeat a
     run for a new Ecoregion, the results will automatically save to
     ***ParentFolder*****/GEE/Exports_Biomass** or
@@ -51,7 +51,7 @@ section.
     stored appropriately.
 
 3.  Then, you can run the [**results processing
-    script**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_Scripts/03_Colab_ProcessResults.md)
+    script**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/03_Colab_ProcessResults.md)
     (it is recommended to save the notebook in the Colab subfolder). The
     script includes a code block for you to indicate your Parent
     Folder's location as a starting point. The script will generate new
