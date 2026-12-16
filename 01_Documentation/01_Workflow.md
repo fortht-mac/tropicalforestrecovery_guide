@@ -14,7 +14,7 @@ notebook.
 
 When you have familiarized yourself with this project's conventions (by
 reading all the files in the
-[**01_Documentation**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation)folder),
+[**01_Documentation**](https://github.com/fortht-mac/tropicalforestrecovery_guide/tree/main/01_Documentation) folder),
 you may proceed to carry out the following workflow:
 
 ------------------------------------------------------------------------
