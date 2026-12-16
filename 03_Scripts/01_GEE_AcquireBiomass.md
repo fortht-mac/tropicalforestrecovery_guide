@@ -35,7 +35,7 @@ key variable in this project.
       - If you followed the [Google Drive setup
         guidelines](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/01_Documentation/04_GoogleDriveStructure.md)
         (recommended), the folder location already exists as
-        ***ParentFolder*****/GEE/Exports_Biomass**, and there is no need
+        **ParentFolder/GEE/Exports_Biomass**, and there is no need
         to modify the code.
         - If there is no pre-existing Exports_Biomass folder, running
           the script in GEE will create a new folder, but this may have
