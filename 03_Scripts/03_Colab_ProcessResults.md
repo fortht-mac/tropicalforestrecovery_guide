@@ -1117,28 +1117,45 @@ if scale != 'Ecoregion':
 
     # Set parameters based on scale
     if scale in ['Ecological Zone', 'Climate Zone']:
-      allsubplots = ['Global'] # Single placeholder to keep subplot logic consistent
+      ## List of all subplots to create: Single global plot for all Zones
+      allsubplots = ['Global']
+      ## Spatial arrangement of subplots/legend
       ncols = 1
       nrows = 1
-      figwidth = 18
       figheight = 6
+      axes_hspace = 0.4
+      axes_top = 0.86
+      axes_bottom = 0.1
+      if scale == 'Ecological Zone': legend_position = (0.5, -0.16)
+      if scale == 'Climate Zone': legend_position = (0.5, -0.185)
+      ## Visuals
       colors_unit = colors_zone
       colorsmuted_unit = colorsmuted_zone
       legendtitle = scale
     if scale in ['Continent/Ecological Zone', 'Continent/Climate Zone']:
-      allsubplots = sorted(Results['scaleunit'].str.split(': ').str[1].unique())
+      ## List of all subplots to create: One subplot per Zone with data quality-passing Scale Units (may return blank if model quality failed, but keeps consistent subplots across models)
+      allsubplots = sorted(Results[Results['data_quality'] == 'PASS']['scaleunit'].str.split(': ').str[1].unique())
+      ## Spatial arrangement of subplots/legend
       ncols = 3
-      nrows = (len(allsubplots) + ncols - 1) // ncols # Fit all zones into 3 columns
-      figwidth = 16
+      nrows = (len(allsubplots) + ncols - 1) // ncols # Fit all Zone subplots into 3 columns
       figheight = nrows * 4
+      axes_hspace = 0.4
+      axes_bottom = 0.08
+      if scale == 'Continent/Ecological Zone':
+        axes_top = 0.86
+        legend_position = (0.5, -0.12)
+      if scale == 'Continent/Climate Zone':
+        axes_top = 0.9
+        legend_position = (0.5, -0.052)
+      ## Visuals
       colors_unit = colors_continent
       colorsmuted_unit = colorsmuted_continent
       legendtitle = 'Continent'
 
     # Set up the overall figure
-    fig, axes = plt.subplots(nrows, ncols, figsize = (figwidth, figheight), squeeze = False)
+    fig, axes = plt.subplots(nrows, ncols, figsize = (18, figheight), squeeze = False)
     axes_flat = axes.flatten() # Make axes array 1D (was broken up into rows/columns)
-    fig.subplots_adjust(wspace = 0.25, hspace = 0.4, top = 0.9, bottom = (1/figheight)+0.03)
+    fig.subplots_adjust(wspace = 0.25, hspace = axes_hspace, top = axes_top, bottom = axes_bottom)
     fig.suptitle(f'{label_source}/TMF {label_metric} Trajectories at the {scale} Scale\nRegrowth Trajectories: {label_model}',
                  fontweight = 'bold', fontsize = 16, ha = 'center')
 
@@ -1294,7 +1311,7 @@ if scale != 'Ecoregion':
     if scale in ['Continent/Ecological Zone', 'Continent/Climate Zone']: legend_ncols = 5
     fig.legend(title = legendtitle, title_fontsize = 13,
                 handles = legend_handles, labels = legend_labels, fontsize = 11,
-                loc = 'lower center', ncol = legend_ncols, columnspacing = 3.5, borderpad = 1.2, bbox_to_anchor = (0.5, -0.03))
+                loc = 'lower center', ncol = legend_ncols, columnspacing = 3.5, borderpad = 1.2, bbox_to_anchor = legend_position)
 
     # ==========================================================================
     # Return the cumulative plot for all Zones

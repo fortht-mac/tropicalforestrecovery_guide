@@ -3,8 +3,8 @@
 Tessa Forth ([Remote Sensing Laboratory of
 McMaster](https://remotesensing-mcmaster.org/))
 
-Welcome! This is a guide for studying tropical forest recovery via
-remote sensing. This is part of an M.Sc. thesis project affiliated with
+This is a guide for studying tropical forest recovery via remote
+sensing. This is part of an M.Sc. thesis project affiliated with
 McMaster University’s School of Earth, Environment and Society. This
 repository and guide were created as the final deliverable for the
 course
@@ -36,8 +36,8 @@ This project leverages remote sensing to assess how biomass recovers
 across worldwide tropical forests. We integrate the best available
 biomass data, from 3D satellite laser scanning, in tandem with several
 cutting-edge forest maps that monitor disturbance from historical
-satellite records. Synthesizing these data, we can **model the
-relationship between biomass and forest age.**
+satellite records. Synthesizing these data, we can model the
+relationship between biomass and forest age.
 
 ##### Objectives
 
@@ -64,23 +64,32 @@ for conservation and restoration.
 
 ------------------------------------------------------------------------
 
+## Project Status
+
+As of Fall 2026, initial workflows for preprocessing and results
+generation have been developed. Data acquisition is in progress, but a
+majority of the necessary data points have been acquired. Analysis and
+interpretation are underway, but remain preliminary.
+
+------------------------------------------------------------------------
+
 ## Navigating this Guide
 
 This repository provides resources to replicate the study’s methods, as
 of Fall 2026. It starts with data acquisition, leads to data filtering
 and post-processing, and ends with generating preliminary results and
-visuals.
+visualizations.
 
 ### Getting Started
 
-The first step is to read through this README to learn about the project
-and how to navigate this guide. So, you’re in the right place to start!
+First, read this entire page to learn about the project and how to
+navigate this guide.
 
-Moving forward, this repository is designed for you to open numbered
-folders and files in order. Follow the order of outermost folders first,
-then if there are numbered items within, explore these in order before
-proceeding back out. Items without numbers can be explored as needed, in
-any order.
+Moving forward, this repository denotes all essential workflow
+components with numbers at the front. Numbered folders and files should
+be opened in order. Follow the order of outermost folders first, then
+follow any internal numbered files' order before proceeding back out.
+Items without numbers can be explored as needed, in any order.
 
 #### Repository Structure
 
@@ -89,8 +98,18 @@ any order.
 #  ├── 01_Documentation
 #  |   └── 01_Workflow.md
 #  |   └── 02_Datasets.md
-#  |   └── 03_ScriptConventions.md
-#  |   └── 04_GoogleDriveStructure.md
+#  |   └── 03_GoogleDriveStructure.md
+#  ├── 02_FilesToDownload
+#  |   └── ScaleUnits.csv
+#  |   └── ScaleUnits.zip
+#  ├── 03_Scripts
+#  |   └── 01_GEE_AcquireBiomass.md
+#  |   └── 02_GEE_AcquireHeight.md
+#  |   └── 03_Colab_ProcessResults.md
+#  ├── 04_OutputSamples
+#  |   └── Figures
+#  |   └── Tables
+#  ├── OtherContext
 #  |   └── DataDictionaries
 #  |       └── DataDictionaryGuide.md
 #  |       └── Dictionary_Colab_Results.csv
@@ -99,20 +118,10 @@ any order.
 #  |       └── Dictionary_GEE_Biomass.csv
 #  |       └── Dictionary_GEE_Height.csv
 #  |       └── Dictionary_ScaleUnitReference.csv
-#  ├── 02_Scripts
-#  |   └── 01_GEE_AcquireBiomass.md
-#  |   └── 02_GEE_AcquireHeight.md
-#  |   └── 03_Colab_ProcessResults.md
-#  ├── 03_OutputSamples
-#  |   └── Figures
-#  |   └── Tables
-#  ├── AccompanyingFiles
-#  |   └── ScaleUnits.csv
-#  |   └── ScaleUnits.zip
-#  ├── Notes
 #  |   └── Glossary.md
 #  |   └── RepositorySetup.md
 #  |   └── ScaleUnitPreparation.md
+#  |   └── ScriptConventions.md
 #  ├── .gitignore
 #  ├── README.md
 #  ├── tropicalforestrecovery_guide.Rproj
@@ -122,31 +131,35 @@ any order.
 
 Below are all the required elements for following through this guide:
 
-- README.md $\rightarrow$
-- **01_Documentation:** Get familiar with the workflow, datasets, and
-  how to navigate the scripts and set up file storage.
-  - $\rightarrow$ 01_Workflow.md $\rightarrow$ 02_Datasets.md
-    $\rightarrow$ 03_ScriptConventions.md $\rightarrow$
-    04_GoogleDriveStructure.md $\rightarrow$
-- **02_Scripts:** Read and run data acquisition scripts in Google Earth
-  Engine (GEE) and a results processing script in Google Colab.
-  - $\rightarrow$ 01_GEE_AcquireBiomass.md $\rightarrow$
-    02_GEE_AcquireHeight.md $\rightarrow$ 03_Colab_ProcessResults.md
-    $\rightarrow$
-- **03_OutputSamples:** Explore example figures and tables as desired.
+- **README.md** $\rightarrow$
+- **01_Documentation:** Get familiar with the workflow, datasets, how
+  set up file storage.
+  - $\rightarrow$ **01_Workflow.md** $\rightarrow$ **02_Datasets.md**
+    $\rightarrow$ **03_GoogleDriveStructure.md** $\rightarrow$
+- **02_FilesToDownload:**
+  - Download **ScaleUnits.csv** and store in Google Drive.
+  - **ScaleUnits.zip** is provided for context, and may be downloaded,
+    extracted, and uploaded to Google Earth Engine as an asset (or
+    another GIS software for visualization), but is not required.
+- $\rightarrow$ **02_Scripts:** Read and run data acquisition scripts in
+  Google Earth Engine (GEE) and a results processing script in Google
+  Colab.
+  - $\rightarrow$ **01_GEE_AcquireBiomass.md** $\rightarrow$
+    **02_GEE_AcquireHeight.md** $\rightarrow$
+    **03_Colab_ProcessResults.md** $\rightarrow$
+- **03_OutputSamples:** Explore example figures and tables.
 
 Additional files include data dictionaries (useful for navigating
-tabular data), a glossary of terms, accompanying files with spatial data
-and metadata for processing at different scales, notes on how the
-aforementioned data was prepared, and notes on how this repository was
-set up.
+tabular data), a glossary of terms, a reference of script conventions,
+notes on how the Scale Unit data was generated, and notes on how this
+repository was set up.
 
 ### The Outcome
 
-By following all the steps, you will produce report-worthy **statistical
+By following all the steps, you will produce report-worthy statistical
 tables and graphical figures describing the relationship between forest
-age and growth, across all pan-tropical forests.** The parameters you
-show can be customized:
+age and growth, across all pan-tropical forests. The parameters you show
+can be customized:
 
 - You can frame growth as Biomass or as Height.
 - You can compare multiple data sources’ outputs for either metric.

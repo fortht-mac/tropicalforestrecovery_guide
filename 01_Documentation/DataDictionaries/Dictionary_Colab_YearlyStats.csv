@@ -1,9 +1,0 @@
-Field,Description,Unit
-scriptconditions,"Scale of analysis (e.g. Ecoregion), Forest growth Metric (e.g. Biomass), Metric data source (e.g. GEDI), Metric parameter (e.g. AGBD)",Metadata
-scaleunit,"The Scale Unit (e.g. a given Ecoregion, a given Continent/Ecological Zone pair) that the following fields pertain to",Identifier
-yearsofregrowth,Number of years of continuous forest regrowth (via TMF),Years
-ref_year,"Reference year, earliest year of regrowth that continuously tracked out to 2020 (2020 - (yearsofregrowth - 1))",Year
-yearly_footprintcount,Count of points within each years-of-regrowth group,Count
-yearly_median,Median Metric value calculated for all points grouped in a given years-of-regrowth value,Mg/ha (for Biomass) or m (for Height)
-yearly_ci95_lower,Lower 95% Confidence Interval of the yearly median Metric value (calculated via the binomial order-statistic method),Mg/ha (for Biomass) or m (for Height)
-yearly_ci95_upper,Upper 95% Confidence Interval of the yearly median Metric value (calculated via the binomial order-statistic method),Mg/ha (for Biomass) or m (for Height)
