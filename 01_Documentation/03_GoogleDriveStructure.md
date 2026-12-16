@@ -20,7 +20,7 @@ Google Drive structure for storing and accessing files.
 - **Results**
 
 3.  Download
-    [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv)and
+    [**ScaleUnitReference.csv**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/02_FilesToDownload/ScaleUnitReference.csv) and
     store it under the **ReferenceData** subfolder in Google Drive. This
     can be done now by clicking the link here, or in the next step by
     proceeding to
