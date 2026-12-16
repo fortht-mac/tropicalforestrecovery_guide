@@ -40,14 +40,14 @@ section.
     [**Height**](https://github.com/fortht-mac/tropicalforestrecovery_guide/blob/main/03_Scripts/02_GEE_AcquireHeight.md)
     acquisition scripts in Google Earth Engine. Every time you repeat a
     run for a new Ecoregion, the results will automatically save to
-    ***ParentFolder*****/GEE/Exports_Biomass** or
-    ***ParentFolder*****/GEE/Exports_Height**.
+    **ParentFolder/GEE/Exports_Biomass** or
+    **ParentFolder/GEE/Exports_Height**.
 
 2.  To process results, the Colab script will search your Parent Folder
     for files in the GEE export subfolders, as well as a Scale Unit
     reference table. Therefore, before running this script, ensure that
     GEE tables have been exported for at least one Ecoregion, and that
-    ***ParentFolder*****/ReferenceData/ScaleUnitReference.csv** is
+    **ParentFolder/ReferenceData/ScaleUnitReference.csv** is
     stored appropriately.
 
 3.  Then, you can run the [**results processing
@@ -55,7 +55,7 @@ section.
     (it is recommended to save the notebook in the Colab subfolder). The
     script includes a code block for you to indicate your Parent
     Folder's location as a starting point. The script will generate new
-    subfolders and files under ***ParentFolder*****/Results.** It
+    subfolders and files under **ParentFolder/Results.** It
     creates subfolders for figures and tables, each separated further by
     growth metric and (for figures) scale.
 
