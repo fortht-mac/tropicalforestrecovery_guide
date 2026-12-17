@@ -109,7 +109,7 @@
   trends, calculated as:
 
   $$
-  y(t) = A(1 - be^{-kt}) ^ {1/{1-m}}
+  y(t) = A\left(1 - be^{-kt}\right)^{\frac{1}{1-m}}
   $$
 
   - y(t): Growth metric value after t years
