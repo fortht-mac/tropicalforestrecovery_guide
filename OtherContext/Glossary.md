@@ -102,6 +102,7 @@ $$
 
 <div align="center">
   y: Growth metric value after x years
+
   
   m: Slope, growth rate
   
@@ -120,6 +121,7 @@ $$
 
 <div align="center">
   y(t): Growth metric value after t years
+
   
   A: Maximum asymptote value to converge towards (set as the Primary Forest Median)
   
