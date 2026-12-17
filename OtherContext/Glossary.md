@@ -96,9 +96,9 @@
 - **Linear Regression model:** Statistical model fitting a straight,
   constant trend, calculated as:
 
-  $$
-  y(x) = mx + b
-  $$
+$$
+y(x) = mx + b
+$$
 
   - y: Growth metric value after x years
   - m: Slope, growth rate
@@ -108,9 +108,9 @@
   flexible, non-linear (sigmoid) curve applicable to forest growth
   trends, calculated as:
 
-  $$
-  y(t) = A\left(1 - be^{-kt}\right)^{\frac{1}{1-m}}
-  $$
+$$
+y(t) = A\left(1 - be^{-kt}\right)^{\frac{1}{1-m}}
+$$
 
   - y(t): Growth metric value after t years
   - A: Maximum asymptote value to converge towards (set as the Primary
