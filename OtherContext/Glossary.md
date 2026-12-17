@@ -101,10 +101,14 @@ y(x) = mx + b
 $$
 
 <div align="center">
-  $y$: Growth metric value after x years
-  $m$: Slope, growth rate
-  $b$: Intercept
+  y: Growth metric value after x years
+  
+  m: Slope, growth rate
+  
+  b: Intercept
+  
 </div>
+
 
 - **Chapman-Richards Growth model:** Statistical model fitting a
   flexible, non-linear (sigmoid) curve applicable to forest growth
@@ -115,12 +119,18 @@ y(t) = A\left(1 - be^{-kt}\right)^{\frac{1}{1-m}}
 $$
 
 <div align="center">
-  $y(t)$: Growth metric value after t years
-  $A$: Maximum asymptote value to converge towards (set as the Primary Forest Median)
-  $b$: Biological constraint, influenced by the size at the beginning (similar to the intercept)
-  $k$: Rate parameter, influences how quickly the curve reaches the maximum
-  $m$: Allometric constant, influences the shape of the curve and its inflection point
+  y(t): Growth metric value after t years
+  
+  A: Maximum asymptote value to converge towards (set as the Primary Forest Median)
+  
+  b: Biological constraint, influenced by the size at the beginning (similar to the intercept)
+  
+  k: Rate parameter, influences how quickly the curve reaches the maximum
+  
+  m: Allometric constant, influences the shape of the curve and its inflection point
+  
 </div>
+
 
 - **Trajectory:** Model-based predictions of forest recovery progress
   and timelines, characterized as recovery progress after 20
