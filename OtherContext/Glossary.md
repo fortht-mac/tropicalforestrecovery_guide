@@ -101,13 +101,9 @@ y(x) = mx + b
 $$
 
 <div align="center">
-  y: Growth metric value after x years
-
-  
-  m: Slope, growth rate
-  
-  b: Intercept
-  
+  <p>y: Growth metric value after x years</p>
+  <p>m: Slope, growth rate</p>
+  <p>b: Intercept</p>
 </div>
 
 
@@ -120,17 +116,11 @@ y(t) = A\left(1 - be^{-kt}\right)^{\frac{1}{1-m}}
 $$
 
 <div align="center">
-  y(t): Growth metric value after t years
-
-  
-  A: Maximum asymptote value to converge towards (set as the Primary Forest Median)
-  
-  b: Biological constraint, influenced by the size at the beginning (similar to the intercept)
-  
-  k: Rate parameter, influences how quickly the curve reaches the maximum
-  
-  m: Allometric constant, influences the shape of the curve and its inflection point
-  
+  <p>y(t): Growth metric value after t years</p>
+  <p>A: Maximum asymptote value to converge towards (set as the Primary Forest Median)</p>
+  <p>b: Biological constraint, influenced by the size at the beginning (similar to the intercept)</p>
+  <p>k: Rate parameter, influences how quickly the curve reaches the maximum</p>
+  <p>m: Allometric constant, influences the shape of the curve and its inflection point</p>
 </div>
 
 
